@@ -9,7 +9,7 @@ export const metadata: Metadata = {
   alternates: alternates('es', '/privacy'),
 }
 
-const EFFECTIVE_DATE = '20 de noviembre de 2026'
+const EFFECTIVE_DATE = '4 de diciembre de 2026'
 
 function H2({ children }: { children: React.ReactNode }) {
   return <h2 className="font-serif text-heading text-night mt-12 mb-4">{children}</h2>
@@ -45,8 +45,8 @@ export default function Privacy() {
             es la oficial.
           </p>
           <p className="font-body text-body text-night/40">
-            Abarca: The Book of Questions: The Socratic Year of the Soul (app para iOS)
-            y este sitio web. Publicado por The 8th Fire, Inc., una sociedad de Ontario,
+            Abarca: The Book of Questions: The Socratic Year of the Soul (app para iOS y
+            Android) y este sitio web. Publicado por The 8th Fire, Inc., una sociedad de Ontario,
             Canadá. Obra de Miskwa Kimiwan.
           </p>
           <div className="divider-cool my-8" />
@@ -63,9 +63,10 @@ export default function Privacy() {
 
           <H2>La versión corta</H2>
           <P>
-            Todo lo que escribes en la app se guarda en tu dispositivo y en tu propio
-            iCloud. La app no tiene cuentas, ni analíticas, ni publicidad, ni código de
-            rastreo de terceros. No recibimos las entradas de tu diario. No podríamos
+            Todo lo que escribes en la app se guarda en tu dispositivo. En el iPhone, la
+            app también guarda una copia en tu propio iCloud; en Android, tu diario viaja
+            dentro de la copia de seguridad de Google de tu propio teléfono. La app no
+            tiene cuentas, ni analíticas, ni publicidad, ni código de rastreo de terceros. No recibimos las entradas de tu diario. No podríamos
             leerlas aunque quisiéramos, porque nunca nos llegan.
           </P>
 
@@ -91,14 +92,15 @@ export default function Privacy() {
             código de rastreo de terceros de ningún tipo. No te pide tu nombre, tu correo
             electrónico, tu ubicación, tus contactos, tus fotos ni los identificadores de
             tu dispositivo. No hay cuenta que crear ni inicio de sesión. Su etiqueta de
-            privacidad en la App Store dice &laquo;Datos no recopilados&raquo; porque así
-            está construida la app.
+            privacidad en la App Store dice &laquo;Datos no recopilados&raquo; y su sección
+            de Seguridad de los datos en Google Play dice que no se recopila ni se
+            comparte ningún dato, porque así está construida la app.
           </P>
           <P>
             No vendemos información personal y no la compartimos con terceros con fines
             de marketing. Tu escritura nunca se usa para entrenar ni mejorar ningún sistema
             de inteligencia artificial, ni nuestro ni de nadie. Y no podría usarse, porque
-            nunca sale de tu dispositivo ni de tu propio iCloud.
+            nunca sale de tu dispositivo ni de tus propias copias de seguridad.
           </P>
           <P>
             Si algo de esto llega a cambiar, esta política se actualizará antes de que el
@@ -109,7 +111,7 @@ export default function Privacy() {
           <P>La app protege tu diario de dos maneras, y ninguna pasa por un servidor nuestro:</P>
           <ul className="list-disc pl-6 mb-4">
             <LI>
-              <strong className="text-night/80">Una copia en tu propio iCloud.</strong>{' '}
+              <strong className="text-night/80">Una copia en tu propio iCloud (iPhone).</strong>{' '}
               La app guarda una copia de seguridad de tu diario en tu almacenamiento
               privado de iCloud, el espacio vinculado a tu cuenta de Apple. Esa copia vive
               en tu cuenta de Apple, no en ningún servidor nuestro. No tenemos ninguna
@@ -118,10 +120,13 @@ export default function Privacy() {
               Ajustes de iOS (tu nombre → iCloud).
             </LI>
             <LI>
-              <strong className="text-night/80">La copia de seguridad de tu iPhone.</strong>{' '}
+              <strong className="text-night/80">La copia de seguridad de tu propio teléfono.</strong>{' '}
               Como pasa con la mayoría de las apps, el almacenamiento del diario en el
               dispositivo también se incluye en la copia de seguridad normal de tu iPhone,
-              en tu propia cuenta de Apple.
+              en tu propia cuenta de Apple; y en Android, en la copia de seguridad de
+              Google de tu teléfono (Ajustes → Google → Copia de seguridad), en tu propia
+              cuenta de Google. En Android, la app no agrega ninguna copia propia en la
+              nube.
             </LI>
           </ul>
           <P>
@@ -130,9 +135,11 @@ export default function Privacy() {
             de Apple), los datos de iCloud se cifran en tránsito y en los servidores de
             Apple, pero Apple tiene las llaves. Si quieres que tu diario tenga cifrado de
             extremo a extremo, para que solo tus dispositivos de confianza puedan leerlo,
-            activa la Protección de datos avanzada en tus ajustes de iCloud. A nosotros no
-            nos beneficia ni una cosa ni la otra. Simplemente deberías saber que la opción
-            existe.
+            activa la Protección de datos avanzada en tus ajustes de iCloud. En Android,
+            Google cifra la copia de seguridad de tu teléfono, y cuando hay un bloqueo de
+            pantalla configurado, Google afirma que esa copia queda cifrada de extremo a
+            extremo con él. A nosotros no nos beneficia ni una cosa ni la otra.
+            Simplemente deberías saber que las opciones existen.
           </P>
           <P>
             También puedes guardar un archivo de copia de seguridad completo de tu diario
@@ -142,19 +149,22 @@ export default function Privacy() {
 
           <H2>Cómo se protege tu diario en el dispositivo</H2>
           <P>
-            En iOS, los archivos que están dentro del almacenamiento privado de una app
-            quedan cifrados en reposo por el sistema operativo, vinculados al código de
-            tu dispositivo. Esa protección es real, y es la que hace la mayor parte del
-            trabajo aquí. La advertencia honesta: depende de que tengas un código
-            configurado. Un iPhone sin código, o uno que le entregas desbloqueado a otra
-            persona, es el riesgo real para un diario. No nosotros, y no Apple.
+            Tanto en el iPhone como en Android, los archivos que están dentro del
+            almacenamiento privado de una app quedan cifrados en reposo por el sistema
+            operativo, vinculados al código de tu dispositivo o a tu bloqueo de pantalla.
+            Esa protección es real, y es la que hace la mayor parte del trabajo aquí. La
+            advertencia honesta: depende de que tengas uno configurado. Un teléfono sin
+            código, o uno que le entregas desbloqueado a otra persona, es el riesgo real
+            para un diario. No nosotros, y no Apple ni Google.
           </P>
 
           <H2>App Lock</H2>
           <P>
-            Puedes exigir Face ID, Touch ID o el código de tu dispositivo para abrir la
-            app. Esa verificación la hace el sistema operativo de tu dispositivo. La app
-            nunca ve, guarda ni transmite tus datos biométricos ni tu código. App Lock es
+            Puedes exigir el propio desbloqueo de tu dispositivo para abrir la app: Face
+            ID o Touch ID en el iPhone, la huella digital o el desbloqueo facial en
+            Android, o tu código. Esa verificación la hace el sistema operativo de tu
+            dispositivo. La app nunca ve, guarda ni transmite tus datos biométricos ni tu
+            código. App Lock es
             una puerta en la pantalla. No es lo que cifra tu diario, y eso es a propósito:
             así un Face ID fallido, un sensor roto o un ajuste olvidado nunca pueden
             costarte lo que has escrito.
@@ -162,10 +172,11 @@ export default function Privacy() {
 
           <H2>Recordatorios</H2>
           <P>
-            Los recordatorios diarios son notificaciones locales que iOS programa en tu
-            dispositivo. No interviene ningún servidor y nada sale de tu teléfono. La app
-            solo pide dos permisos, Notificaciones y Face ID, y puedes retirar ambos en
-            cualquier momento en los Ajustes de iOS.
+            Los recordatorios diarios son notificaciones locales que el sistema operativo
+            programa en tu dispositivo. No interviene ningún servidor y nada sale de tu
+            teléfono. La app solo pide dos permisos, las notificaciones y la verificación
+            de desbloqueo del dispositivo para App Lock, y puedes retirar ambos en
+            cualquier momento en los Ajustes de tu teléfono.
           </P>
 
           <H2>Exportar y compartir</H2>
@@ -180,17 +191,18 @@ export default function Privacy() {
           <P>
             La Temporada Uno de la app es gratuita. El año completo se vende como
             suscripción anual o como compra única, vendida y procesada por completo por
-            Apple a través de la App Store, bajo los términos de Apple. Nunca vemos ni
-            guardamos tus datos de pago, tu tarjeta ni tu dirección de facturación. Apple
-            nos da informes de ventas que muestran totales, no clientes. Cómo se verifica
-            tu compra: la app le pregunta a StoreKit de Apple, en tu dispositivo, si esta
-            cuenta de Apple tiene la compra. No interviene ningún servicio de verificación
-            de terceros y no se nos envía nada. La respuesta se recuerda como una pequeña
-            marca en tu dispositivo para que la app funcione sin conexión; esa marca se
-            queda en tu dispositivo y no se incluye en las copias de seguridad de tu
-            diario. Puedes ver, cambiar o cancelar una suscripción en los ajustes de tu
-            cuenta de Apple. Nosotros no podemos hacerlo por ti, y no podemos ver si lo
-            hiciste.
+            Apple a través de la App Store en el iPhone, y por Google a través de Google
+            Play en Android, bajo sus términos. Nunca vemos ni guardamos tus datos de
+            pago, tu tarjeta ni tu dirección de facturación. Apple y Google nos dan
+            informes de ventas que muestran totales, no clientes. Cómo se verifica tu
+            compra: la app le pregunta a StoreKit de Apple o a Google Play Billing, en tu
+            dispositivo, si esta cuenta tiene la compra. No interviene ningún servicio de
+            verificación de terceros y no se nos envía nada. La respuesta se recuerda como
+            una pequeña marca en tu dispositivo para que la app funcione sin conexión; esa
+            marca se queda en tu dispositivo y no se incluye en las copias de seguridad de
+            tu diario. Puedes ver, cambiar o cancelar una suscripción en los ajustes de tu
+            cuenta de Apple o en Google Play. Nosotros no podemos hacerlo por ti, y no
+            podemos ver si lo hiciste.
           </P>
 
           <h2 id="ella-rae" className="font-serif text-heading text-night mt-12 mb-4 scroll-mt-28">
@@ -235,9 +247,15 @@ export default function Privacy() {
               guardó en tu dispositivo.
             </LI>
             <LI>
-              <strong className="text-night/80">En iCloud:</strong> abre los Ajustes de
-              iOS → tu nombre → iCloud → administra el almacenamiento de tu cuenta, busca
-              The Book of Questions y borra sus datos.
+              <strong className="text-night/80">En iCloud (iPhone):</strong> abre los
+              Ajustes de iOS → tu nombre → iCloud → administra el almacenamiento de tu
+              cuenta, busca The Book of Questions y borra sus datos.
+            </LI>
+            <LI>
+              <strong className="text-night/80">En Android:</strong> si eliminas la app,
+              sus datos se borran de tu teléfono. La copia de seguridad de Google de tu
+              teléfono la administra Android y se reemplaza según su propio calendario, en
+              Ajustes → Google → Copia de seguridad.
             </LI>
             <LI>
               <strong className="text-night/80">Archivos que guardaste:</strong> los
@@ -282,6 +300,21 @@ export default function Privacy() {
                 rel="noopener noreferrer"
               >
                 la política de privacidad de Apple
+              </a>
+              .
+            </LI>
+            <LI>
+              <strong className="text-night/80">Google</strong> proporciona el
+              almacenamiento del dispositivo, las notificaciones, el desbloqueo
+              biométrico, la copia de seguridad de Android y el procesamiento de pagos en
+              Android, bajo{' '}
+              <a
+                href="https://policies.google.com/privacy"
+                className="text-bridge underline"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                la política de privacidad de Google
               </a>
               .
             </LI>

@@ -9,7 +9,7 @@ export const metadata: Metadata = {
   alternates: alternates('de', '/privacy'),
 }
 
-const EFFECTIVE_DATE = '20. November 2026'
+const EFFECTIVE_DATE = '4. Dezember 2026'
 
 function H2({ children }: { children: React.ReactNode }) {
   return <h2 className="font-serif text-heading text-night mt-12 mb-4">{children}</h2>
@@ -46,7 +46,7 @@ export default function Privacy() {
           </p>
           <p className="font-body text-body text-night/40">
             Geltungsbereich: The Book of Questions: The Socratic Year of the Soul
-            (iOS-App) und diese Website. Herausgegeben von The 8th Fire, Inc., einer
+            (iOS- und Android-App) und diese Website. Herausgegeben von The 8th Fire, Inc., einer
             Gesellschaft aus Ontario, Kanada. Verfasst von Miskwa Kimiwan.
           </p>
           <div className="divider-cool my-8" />
@@ -63,8 +63,10 @@ export default function Privacy() {
 
           <H2>Die Kurzfassung</H2>
           <P>
-            Alles, was Sie in der App schreiben, wird auf Ihrem Gerät und in Ihrer eigenen
-            iCloud gespeichert. Die App hat keine Konten, keine Analyse, keine Werbung und
+            Alles, was Sie in der App schreiben, wird auf Ihrem Gerät gespeichert. Auf dem
+            iPhone legt die App zusätzlich eine Kopie in Ihrer eigenen iCloud ab; auf
+            Android ist Ihr Tagebuch im eigenen Google-Backup Ihres Telefons enthalten.
+            Die App hat keine Konten, keine Analyse, keine Werbung und
             keinen Tracking-Code von Dritten. Wir erhalten Ihre Tagebucheinträge nicht. Wir
             könnten sie nicht lesen, selbst wenn wir wollten, denn sie erreichen uns nie.
           </P>
@@ -90,14 +92,16 @@ export default function Privacy() {
             fragt nicht nach Ihrem Namen, Ihrer E-Mail-Adresse, Ihrem Standort, Ihren
             Kontakten, Ihren Fotos oder Ihren Gerätekennungen. Es gibt kein Konto, das
             angelegt werden muss, und keine Anmeldung. Ihr Datenschutzetikett im App Store
-            lautet „Keine Daten erfasst“, weil die App genau so gebaut ist.
+            lautet „Keine Daten erfasst“, und ihr Abschnitt „Datensicherheit“ bei Google
+            Play gibt an, dass keine Daten erhoben oder weitergegeben werden, weil die App
+            genau so gebaut ist.
           </P>
           <P>
             Wir verkaufen keine personenbezogenen Daten und geben sie nicht zu
             Marketingzwecken an Dritte weiter. Ihr Geschriebenes wird nie verwendet, um ein
             System künstlicher Intelligenz zu trainieren oder zu verbessern, weder unseres
             noch das von irgendjemand anderem. Das wäre auch gar nicht möglich, denn es
-            verlässt nie Ihr Gerät und Ihre eigene iCloud.
+            verlässt nie Ihr Gerät und Ihre eigenen Backups.
           </P>
           <P>
             Sollte sich daran je etwas ändern, wird diese Erklärung aktualisiert, bevor die
@@ -108,7 +112,7 @@ export default function Privacy() {
           <P>Die App schützt Ihr Tagebuch auf zwei Wegen, und keiner davon berührt einen Server von uns:</P>
           <ul className="list-disc pl-6 mb-4">
             <LI>
-              <strong className="text-night/80">Eine Kopie in Ihrer eigenen iCloud.</strong>{' '}
+              <strong className="text-night/80">Eine Kopie in Ihrer eigenen iCloud (iPhone).</strong>{' '}
               Die App legt eine Sicherungskopie Ihres Tagebuchs in Ihrem privaten
               iCloud-Speicher ab, dem Speicherplatz, der zu Ihrem Apple Account gehört.
               Diese Kopie liegt in Ihrem Apple Account, nicht auf einem Server von uns. Wir
@@ -117,9 +121,12 @@ export default function Privacy() {
               iOS-Einstellungen ausschalten (Ihr Name → iCloud).
             </LI>
             <LI>
-              <strong className="text-night/80">Das eigene Backup Ihres iPhones.</strong>{' '}
+              <strong className="text-night/80">Das eigene Backup Ihres Telefons.</strong>{' '}
               Wie bei den meisten Apps ist der Gerätespeicher des Tagebuchs auch in Ihrem
-              normalen iPhone-Backup enthalten, unter Ihrem eigenen Apple Account.
+              normalen iPhone-Backup enthalten, unter Ihrem eigenen Apple Account, und auf
+              Android im Google-Backup Ihres Telefons (Einstellungen → Google → Backup),
+              unter Ihrem eigenen Google-Konto. Auf Android legt die App keine eigene
+              Cloud-Kopie an.
             </LI>
           </ul>
           <P>
@@ -129,8 +136,11 @@ export default function Privacy() {
             verschlüsselt, aber Apple hält die Schlüssel. Wenn Sie Ihr Tagebuch
             Ende-zu-Ende-verschlüsselt haben möchten, sodass nur Ihre vertrauenswürdigen
             Geräte es lesen können, aktivieren Sie in Ihren iCloud-Einstellungen den
-            Erweiterten Datenschutz (Advanced Data Protection). Wir haben in keinem Fall
-            einen Vorteil davon. Sie sollten einfach wissen, dass es diese Option gibt.
+            Erweiterten Datenschutz (Advanced Data Protection). Auf Android verschlüsselt
+            Google das Backup Ihres Telefons, und wenn eine Displaysperre eingerichtet
+            ist, ist das Backup nach Angaben von Google damit Ende-zu-Ende-verschlüsselt.
+            Wir haben in keinem Fall
+            einen Vorteil davon. Sie sollten einfach wissen, dass es diese Optionen gibt.
           </P>
           <P>
             Sie können außerdem jederzeit eine vollständige Sicherungsdatei Ihres Tagebuchs
@@ -140,18 +150,21 @@ export default function Privacy() {
 
           <H2>Wie Ihr Tagebuch auf dem Gerät geschützt ist</H2>
           <P>
-            Unter iOS werden Dateien im privaten Speicher einer App vom Betriebssystem im
-            Ruhezustand verschlüsselt, gebunden an den Code Ihres Geräts. Dieser Schutz ist
+            Sowohl auf dem iPhone als auch auf Android werden Dateien im privaten Speicher
+            einer App vom Betriebssystem im Ruhezustand verschlüsselt, gebunden an den
+            Code oder die Displaysperre Ihres Geräts. Dieser Schutz ist
             echt, und er leistet hier den größten Teil der Arbeit. Die ehrliche
-            Einschränkung: Er setzt voraus, dass Sie einen Code eingerichtet haben. Ein
-            iPhone ohne Code, oder eines, das entsperrt jemand anderem in die Hand gegeben
-            wird, ist das eigentliche Risiko für ein Tagebuch. Nicht wir, und nicht Apple.
+            Einschränkung: Er setzt voraus, dass Sie eines von beidem eingerichtet haben.
+            Ein Telefon ohne Code, oder eines, das entsperrt jemand anderem in die Hand
+            gegeben wird, ist das eigentliche Risiko für ein Tagebuch. Nicht wir, und
+            nicht Apple oder Google.
           </P>
 
           <H2>App-Sperre</H2>
           <P>
-            Sie können festlegen, dass zum Öffnen der App Face ID, Touch ID oder der Code
-            Ihres Geräts nötig ist. Diese Prüfung übernimmt das Betriebssystem Ihres
+            Sie können festlegen, dass zum Öffnen der App die eigene Entsperrung Ihres
+            Geräts nötig ist: Face ID oder Touch ID auf dem iPhone, Fingerabdruck oder
+            Gesichtsentsperrung auf Android, oder Ihr Code. Diese Prüfung übernimmt das Betriebssystem Ihres
             Geräts. Die App sieht, speichert oder übermittelt Ihre biometrischen Daten oder
             Ihren Code nie. Die App-Sperre ist ein Tor vor dem Bildschirm. Sie ist nicht
             das, was Ihr Tagebuch verschlüsselt, und das mit Absicht: So können eine
@@ -161,10 +174,11 @@ export default function Privacy() {
 
           <H2>Erinnerungen</H2>
           <P>
-            Tägliche Erinnerungen sind lokale Mitteilungen, die iOS auf Ihrem Gerät plant.
-            Kein Server ist beteiligt, und nichts verlässt Ihr Telefon. Die App fragt nur
-            nach zwei Berechtigungen, Mitteilungen und Face ID, und Sie können beide
-            jederzeit in den iOS-Einstellungen widerrufen.
+            Tägliche Erinnerungen sind lokale Mitteilungen, die das Betriebssystem auf
+            Ihrem Gerät plant. Kein Server ist beteiligt, und nichts verlässt Ihr Telefon.
+            Die App fragt nur nach zwei Berechtigungen, Mitteilungen und der
+            Entsperrprüfung des Geräts für die App-Sperre, und Sie können beide jederzeit
+            in den Einstellungen Ihres Telefons widerrufen.
           </P>
 
           <H2>Export und Teilen</H2>
@@ -178,17 +192,20 @@ export default function Privacy() {
           <H2>Käufe</H2>
           <P>
             Season One der App ist kostenlos. Das ganze Jahr wird als Jahresabonnement oder
-            als einmaliger Kauf angeboten, vollständig von Apple über den App Store
-            verkauft und abgewickelt, zu den Bedingungen von Apple. Wir sehen oder
+            als einmaliger Kauf angeboten, vollständig verkauft und abgewickelt von Apple
+            über den App Store auf dem iPhone und von Google über Google Play auf Android,
+            zu deren Bedingungen. Wir sehen oder
             speichern nie Ihre Zahlungsdaten, Ihre Karte oder Ihre Rechnungsadresse. Apple
-            stellt uns Verkaufsberichte zur Verfügung, die Summen zeigen, keine Kundinnen
-            und Kunden. So wird Ihr Kauf überprüft: Die App fragt auf Ihrem Gerät bei
-            Apples StoreKit nach, ob dieser Apple Account den Kauf besitzt. Kein
+            und Google stellen uns Verkaufsberichte zur Verfügung, die Summen zeigen, keine
+            Kundinnen und Kunden. So wird Ihr Kauf überprüft: Die App fragt auf Ihrem Gerät
+            bei Apples StoreKit oder Google Play Billing nach, ob dieses Konto den Kauf
+            besitzt. Kein
             Prüfdienst von Dritten ist beteiligt, und nichts wird an uns gesendet. Die
             Antwort wird als kleine Markierung auf Ihrem Gerät gespeichert, damit die App
             offline funktioniert. Diese Markierung bleibt auf Ihrem Gerät und ist nicht in
             Ihren Tagebuch-Backups enthalten. Sie können ein Abonnement in den
-            Einstellungen Ihres Apple Accounts ansehen, ändern oder kündigen. Wir können
+            Einstellungen Ihres Apple Accounts oder in Google Play ansehen, ändern oder
+            kündigen. Wir können
             das nicht für Sie tun, und wir können nicht sehen, ob Sie es getan haben.
           </P>
 
@@ -237,9 +254,15 @@ export default function Privacy() {
               sie auf Ihrem Gerät gespeichert hat.
             </LI>
             <LI>
-              <strong className="text-night/80">In iCloud:</strong> Öffnen Sie die
+              <strong className="text-night/80">In iCloud (iPhone):</strong> Öffnen Sie die
               iOS-Einstellungen → Ihr Name → iCloud → Accountspeicher verwalten, suchen
               Sie The Book of Questions und löschen Sie dessen Daten.
+            </LI>
+            <LI>
+              <strong className="text-night/80">Auf Android:</strong> Wenn Sie die App
+              löschen, werden ihre Daten von Ihrem Telefon entfernt. Das eigene
+              Google-Backup Ihres Telefons verwaltet Android und ersetzt es nach eigenem
+              Zeitplan, unter Einstellungen → Google → Backup.
             </LI>
             <LI>
               <strong className="text-night/80">Dateien, die Sie gespeichert haben:</strong>{' '}
@@ -286,6 +309,20 @@ export default function Privacy() {
                 rel="noopener noreferrer"
               >
                 Datenschutzrichtlinie von Apple
+              </a>
+              .
+            </LI>
+            <LI>
+              <strong className="text-night/80">Google</strong> stellt Gerätespeicher,
+              Mitteilungen, die biometrische Entsperrung, das Backup von Android und die
+              Zahlungsabwicklung auf Android bereit, gemäß der{' '}
+              <a
+                href="https://policies.google.com/privacy"
+                className="text-bridge underline"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Datenschutzerklärung von Google
               </a>
               .
             </LI>

@@ -9,7 +9,7 @@ export const metadata: Metadata = {
   alternates: alternates('fr', '/privacy'),
 }
 
-const EFFECTIVE_DATE = '20 novembre 2026'
+const EFFECTIVE_DATE = '4 décembre 2026'
 
 function H2({ children }: { children: React.ReactNode }) {
   return <h2 className="font-serif text-heading text-night mt-12 mb-4">{children}</h2>
@@ -46,7 +46,7 @@ export default function Privacy() {
           </p>
           <p className="font-body text-body text-night/40">
             Champ d’application : The Book of Questions: The Socratic Year of the Soul
-            (application iOS) et ce site web. Publié par The 8th Fire, Inc., une société
+            (application iOS et Android) et ce site web. Publié par The 8th Fire, Inc., une société
             de l’Ontario, Canada. Une œuvre de Miskwa Kimiwan.
           </p>
           <div className="divider-cool my-8" />
@@ -63,8 +63,10 @@ export default function Privacy() {
 
           <H2>En bref</H2>
           <P>
-            Tout ce que vous écrivez dans l’application est stocké sur votre appareil et
-            dans votre propre iCloud. L’application n’a ni compte, ni analyse d’audience,
+            Tout ce que vous écrivez dans l’application est stocké sur votre appareil.
+            Sur iPhone, l’application en conserve aussi une copie dans votre propre
+            iCloud ; sur Android, votre journal voyage dans la sauvegarde Google de
+            votre téléphone. L’application n’a ni compte, ni analyse d’audience,
             ni publicité, ni code de pistage tiers. Nous ne recevons pas les entrées de
             votre journal. Nous ne pourrions pas les lire même si nous le voulions, parce
             qu’elles ne nous parviennent jamais.
@@ -93,15 +95,17 @@ export default function Privacy() {
             demande ni votre nom, ni votre adresse courriel, ni votre position, ni vos
             contacts, ni vos photos, ni les identifiants de votre appareil. Il n’y a aucun
             compte à créer et aucune connexion. Son étiquette de confidentialité sur
-            l’App Store indique « Data Not Collected » (aucune donnée collectée), parce
-            que c’est ainsi que l’application est construite.
+            l’App Store indique « Data Not Collected » (aucune donnée collectée), et sa
+            section « Sécurité des données » sur Google Play indique qu’aucune donnée
+            n’est collectée ni partagée, parce que c’est ainsi que l’application est
+            construite.
           </P>
           <P>
             Nous ne vendons pas de renseignements personnels et nous ne les communiquons
             pas à des tiers à des fins de marketing. Vos écrits ne servent jamais à
             entraîner ni à améliorer un système d’intelligence artificielle, le nôtre ou
             celui de quiconque. Ils ne le pourraient pas, puisqu’ils ne quittent jamais
-            votre appareil et votre propre iCloud.
+            votre appareil et vos propres sauvegardes.
           </P>
           <P>
             Si quoi que ce soit change un jour, cette politique sera mise à jour avant la
@@ -112,7 +116,7 @@ export default function Privacy() {
           <P>L’application protège votre journal de deux façons, et aucune ne passe par un serveur à nous :</P>
           <ul className="list-disc pl-6 mb-4">
             <LI>
-              <strong className="text-night/80">Une copie dans votre propre iCloud.</strong>{' '}
+              <strong className="text-night/80">Une copie dans votre propre iCloud (iPhone).</strong>{' '}
               L’application conserve une copie de sauvegarde de votre journal dans votre
               stockage iCloud privé, l’espace rattaché à votre compte Apple. Cette copie
               se trouve dans votre compte Apple, et non sur un serveur à nous. Nous n’en
@@ -121,10 +125,13 @@ export default function Privacy() {
               l’application à iCloud dans les Réglages d’iOS (votre nom → iCloud).
             </LI>
             <LI>
-              <strong className="text-night/80">La sauvegarde de votre iPhone.</strong>{' '}
+              <strong className="text-night/80">La sauvegarde de votre téléphone.</strong>{' '}
               Comme pour la plupart des applications, le stockage du journal sur
               l’appareil est aussi inclus dans la sauvegarde habituelle de votre iPhone,
-              sous votre propre compte Apple.
+              sous votre propre compte Apple, et, sur Android, dans la sauvegarde Google
+              de votre téléphone (Paramètres → Google → Sauvegarde), sous votre propre
+              compte Google. Sur Android, l’application n’ajoute aucune copie en nuage
+              de son côté.
             </LI>
           </ul>
           <P>
@@ -134,8 +141,11 @@ export default function Privacy() {
             serveurs d’Apple, mais c’est Apple qui détient les clés. Si vous voulez que
             votre journal soit chiffré de bout en bout, afin que seuls vos appareils de
             confiance puissent le lire, activez la protection avancée des données dans
-            vos réglages iCloud. Nous n’y gagnons rien dans un cas comme dans l’autre :
-            vous devriez simplement savoir que cette option existe.
+            vos réglages iCloud. Sur Android, Google chiffre la sauvegarde de votre
+            téléphone et, lorsqu’un verrouillage d’écran est défini, Google déclare que
+            la sauvegarde est chiffrée de bout en bout avec celui-ci. Nous n’y gagnons
+            rien dans un cas comme dans l’autre : vous devriez simplement savoir que ces
+            options existent.
           </P>
           <P>
             Vous pouvez aussi enregistrer un fichier de sauvegarde complet de votre
@@ -145,20 +155,21 @@ export default function Privacy() {
 
           <H2>Comment votre journal est protégé sur l’appareil</H2>
           <P>
-            Sur iOS, les fichiers situés dans le stockage privé d’une application sont
-            chiffrés au repos par le système d’exploitation, en lien avec le code
-            d’accès de votre appareil. Cette protection est réelle, et c’est elle qui
-            fait l’essentiel du travail ici. La réserve honnête : elle suppose que vous
-            ayez défini un code d’accès. Un iPhone sans code d’accès, ou remis
-            déverrouillé à quelqu’un d’autre, est le vrai risque pour un journal. Pas
-            nous, et pas Apple.
+            Sur iPhone comme sur Android, les fichiers situés dans le stockage privé
+            d’une application sont chiffrés au repos par le système d’exploitation, en
+            lien avec le code d’accès ou le verrouillage d’écran de votre appareil.
+            Cette protection est réelle, et c’est elle qui fait l’essentiel du travail
+            ici. La réserve honnête : elle suppose que vous en ayez défini un. Un
+            téléphone sans code d’accès, ou remis déverrouillé à quelqu’un d’autre, est
+            le vrai risque pour un journal. Pas nous, ni Apple ni Google.
           </P>
 
           <H2>App Lock</H2>
           <P>
-            Vous pouvez exiger Face ID, Touch ID ou le code d’accès de votre appareil pour
-            ouvrir l’application. Cette vérification est effectuée par le système
-            d’exploitation de votre appareil. L’application ne voit, ne stocke et ne
+            Vous pouvez exiger le déverrouillage propre à votre appareil pour ouvrir
+            l’application : Face ID ou Touch ID sur iPhone, empreinte digitale ou
+            déverrouillage par le visage sur Android, ou votre code d’accès. Cette
+            vérification est effectuée par le système d’exploitation de votre appareil. L’application ne voit, ne stocke et ne
             transmet jamais vos données biométriques ni votre code d’accès. App Lock est
             une barrière à l’écran. Ce n’est pas lui qui chiffre votre journal, et c’est
             voulu : ainsi, un Face ID qui échoue, un capteur cassé ou un réglage oublié
@@ -168,10 +179,11 @@ export default function Privacy() {
           <H2>Rappels</H2>
           <P>
             Les rappels quotidiens sont des notifications locales, programmées sur votre
-            appareil par iOS. Aucun serveur n’intervient et rien ne quitte votre
-            téléphone. L’application ne demande jamais que deux autorisations,
-            Notifications et Face ID, et vous pouvez retirer l’une comme l’autre à tout
-            moment dans les Réglages d’iOS.
+            appareil par son système d’exploitation. Aucun serveur n’intervient et rien
+            ne quitte votre téléphone. L’application ne demande jamais que deux
+            autorisations, les notifications et la vérification du déverrouillage de
+            l’appareil pour App Lock, et vous pouvez retirer l’une comme l’autre à tout
+            moment dans les réglages de votre téléphone.
           </P>
 
           <H2>Exportation et partage</H2>
@@ -186,18 +198,19 @@ export default function Privacy() {
           <P>
             La première saison de l’application est gratuite. L’année complète est vendue sous
             forme d’abonnement annuel ou d’achat unique, vendu et traité entièrement par
-            Apple sur l’App Store, selon les conditions d’Apple. Nous ne voyons ni ne
-            stockons jamais vos informations de paiement, votre carte ou votre adresse de
-            facturation. Apple nous fournit des rapports de ventes qui montrent des
-            totaux, pas des clients. Comment votre achat est vérifié : l’application
-            demande à StoreKit d’Apple, sur votre appareil, si ce compte Apple possède
+            Apple via l’App Store sur iPhone, et par Google via Google Play sur Android,
+            selon leurs conditions. Nous ne voyons ni ne stockons jamais vos informations
+            de paiement, votre carte ou votre adresse de facturation. Apple et Google
+            nous fournissent des rapports de ventes qui montrent des totaux, pas des
+            clients. Comment votre achat est vérifié : l’application demande à StoreKit
+            d’Apple ou à Google Play Billing, sur votre appareil, si ce compte possède
             l’achat. Aucun service de vérification tiers n’intervient et rien ne nous est
             envoyé. La réponse est mémorisée sous la forme d’un petit indicateur sur votre
             appareil, pour que l’application fonctionne hors ligne. Cet indicateur reste
             sur votre appareil et n’est pas inclus dans les sauvegardes de votre journal.
             Vous pouvez consulter, modifier ou résilier un abonnement dans les réglages de
-            votre compte Apple. Nous ne pouvons pas le faire à votre place, et nous ne
-            pouvons pas voir que vous l’avez fait.
+            votre compte Apple ou dans Google Play. Nous ne pouvons pas le faire à votre
+            place, et nous ne pouvons pas voir que vous l’avez fait.
           </P>
 
           <h2 id="ella-rae" className="font-serif text-heading text-night mt-12 mb-4 scroll-mt-28">
@@ -247,9 +260,15 @@ export default function Privacy() {
               efface tout ce qu’elle a stocké sur votre appareil.
             </LI>
             <LI>
-              <strong className="text-night/80">Dans iCloud :</strong> ouvrez les Réglages
+              <strong className="text-night/80">Dans iCloud (iPhone) :</strong> ouvrez les Réglages
               d’iOS → votre nom → iCloud → gérer le stockage du compte, trouvez The Book of
               Questions et supprimez ses données.
+            </LI>
+            <LI>
+              <strong className="text-night/80">Sur Android :</strong> supprimer
+              l’application efface ses données de votre téléphone. La sauvegarde Google
+              de votre téléphone est gérée par Android et remplacée selon son propre
+              calendrier, sous Paramètres → Google → Sauvegarde.
             </LI>
             <LI>
               <strong className="text-night/80">Les fichiers que vous avez enregistrés :</strong>{' '}
@@ -296,6 +315,20 @@ export default function Privacy() {
                 rel="noopener noreferrer"
               >
                 politique de confidentialité d’Apple
+              </a>
+              .
+            </LI>
+            <LI>
+              <strong className="text-night/80">Google</strong> fournit le stockage sur
+              l’appareil, les notifications, le déverrouillage biométrique, la sauvegarde
+              d’Android et le traitement des paiements sur Android, selon la{' '}
+              <a
+                href="https://policies.google.com/privacy"
+                className="text-bridge underline"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                politique de confidentialité de Google
               </a>
               .
             </LI>

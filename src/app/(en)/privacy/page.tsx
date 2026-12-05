@@ -8,7 +8,7 @@ export const metadata: Metadata = {
     'Privacy policy for The Book of Questions app and MiskwaKimiwan.com. Your journal stays on your device — no accounts, no analytics, no tracking, nothing collected.',
 }
 
-const EFFECTIVE_DATE = 'November 20, 2026'
+const EFFECTIVE_DATE = 'December 4, 2026'
 
 function H2({ children }: { children: React.ReactNode }) {
   return <h2 className="font-serif text-heading text-night mt-12 mb-4">{children}</h2>
@@ -37,8 +37,8 @@ export default function Privacy() {
             Effective date: {EFFECTIVE_DATE}
           </p>
           <p className="font-body text-body text-night/40">
-            Covers: The Book of Questions — The Socratic Year of the Soul (iOS app)
-            and this website. Published by The 8th Fire, Inc., an Ontario, Canada
+            Covers: The Book of Questions — The Socratic Year of the Soul (iOS and
+            Android app) and this website. Published by The 8th Fire, Inc., an Ontario, Canada
             corporation. Written by Miskwa Kimiwan.
           </p>
           <div className="divider-cool my-8" />
@@ -55,9 +55,10 @@ export default function Privacy() {
 
           <H2>The short version</H2>
           <P>
-            Everything you write in the app is stored on your device and in your own
-            iCloud. The app has no accounts, no analytics, no advertising, and no
-            third-party tracking code. We do not receive your journal entries. We
+            Everything you write in the app is stored on your device. On iPhone, the
+            app also keeps a copy in your own iCloud; on Android, your journal rides
+            inside your phone&rsquo;s own Google backup. The app has no accounts, no
+            analytics, no advertising, and no third-party tracking code. We do not receive your journal entries. We
             could not read them if we wanted to, because they never reach us.
           </P>
 
@@ -81,13 +82,15 @@ export default function Privacy() {
             of any kind. It does not ask for your name, your email address, your
             location, your contacts, your photos, or your device identifiers. There
             is no account to create and no sign-in. Its App Store privacy label reads
-            &ldquo;Data Not Collected&rdquo; because that is how the app is built.
+            &ldquo;Data Not Collected&rdquo; and its Google Play Data safety section
+            says no data is collected or shared, because that is how the app is
+            built.
           </P>
           <P>
             We do not sell personal information and we do not share it with third
             parties for marketing. Your writing is never used to train or improve any
             artificial intelligence system, ours or anyone else’s — and it could not
-            be, because it never leaves your device and your own iCloud.
+            be, because it never leaves your device and your own backups.
           </P>
           <P>
             If any of this ever changes, this policy will be updated before the
@@ -98,7 +101,7 @@ export default function Privacy() {
           <P>The app protects your journal in two ways, and neither involves any server of ours:</P>
           <ul className="list-disc pl-6 mb-4">
             <LI>
-              <strong className="text-night/80">A copy in your own iCloud.</strong>{' '}
+              <strong className="text-night/80">A copy in your own iCloud (iPhone).</strong>{' '}
               The app keeps a backup copy of your journal in your private iCloud
               storage — the space attached to your Apple Account. That copy lives in
               your Apple Account, not on any server of ours. We hold no keys to it
@@ -106,9 +109,12 @@ export default function Privacy() {
               turn off the app’s iCloud access in iOS Settings (your name → iCloud).
             </LI>
             <LI>
-              <strong className="text-night/80">Your iPhone’s own backup.</strong>{' '}
+              <strong className="text-night/80">Your phone’s own backup.</strong>{' '}
               Like most apps, the journal’s on-device storage is also included in
-              your normal iPhone backup, under your own Apple Account.
+              your normal iPhone backup, under your own Apple Account — and on
+              Android, in your phone’s Google backup (Settings → Google → Backup),
+              under your own Google Account. The app adds no cloud copy of its own
+              on Android.
             </LI>
           </ul>
           <P>
@@ -117,8 +123,10 @@ export default function Privacy() {
             data is encrypted in transit and on Apple’s servers, but Apple holds the
             keys. If you want your journal end-to-end encrypted so that only your
             trusted devices can read it, turn on Advanced Data Protection in your
-            iCloud settings. We do not benefit either way — you should simply know
-            the option exists.
+            iCloud settings. On Android, Google encrypts your phone&rsquo;s backup, and
+            when a screen lock is set, Google states the backup is end-to-end
+            encrypted with it. We do not benefit either way — you should simply know
+            the options exist.
           </P>
           <P>
             You can also save a complete backup file of your journal whenever you
@@ -128,18 +136,19 @@ export default function Privacy() {
 
           <H2>How your journal is protected on the device</H2>
           <P>
-            On iOS, files inside an app’s private storage are encrypted at rest by
-            the operating system, tied to your device passcode. That protection is
-            real, and it is doing most of the work here. The honest caveat: it
-            depends on you having a passcode set. An iPhone with no passcode, or one
-            handed unlocked to someone else, is the actual risk to a journal — not
-            us, and not Apple.
+            On both iPhone and Android, files inside an app’s private storage are
+            encrypted at rest by the operating system, tied to your device passcode
+            or screen lock. That protection is real, and it is doing most of the
+            work here. The honest caveat: it depends on you having one set. A phone
+            with no passcode, or one handed unlocked to someone else, is the actual
+            risk to a journal — not us, and not Apple or Google.
           </P>
 
           <H2>App Lock</H2>
           <P>
-            You can require Face ID, Touch ID, or your device passcode to open the
-            app. That check is performed by your device’s operating system. The app
+            You can require your device’s own unlock to open the app — Face ID or
+            Touch ID on iPhone, fingerprint or face unlock on Android, or your
+            passcode. That check is performed by your device’s operating system. The app
             never sees, stores, or transmits your biometric data or your passcode.
             App Lock is a gate on the screen. It is not what encrypts your journal —
             deliberately, so a failed Face ID, a broken sensor, or a forgotten
@@ -148,10 +157,11 @@ export default function Privacy() {
 
           <H2>Reminders</H2>
           <P>
-            Daily reminders are local notifications, scheduled on your device by
-            iOS. No server is involved and nothing leaves your phone. The app only
-            ever asks for two permissions — Notifications and Face ID — and you can
-            withdraw both at any time in iOS Settings.
+            Daily reminders are local notifications, scheduled on your device by its
+            operating system. No server is involved and nothing leaves your phone.
+            The app only ever asks for two permissions — notifications and the
+            device unlock check for App Lock — and you can withdraw both at any
+            time in your phone’s Settings.
           </P>
 
           <H2>Export and sharing</H2>
@@ -166,17 +176,18 @@ export default function Privacy() {
           <P>
             Season One of the app is free. The full year is sold as a yearly
             subscription or a one-time purchase — sold and processed entirely by
-            Apple through the App Store, under Apple’s terms. We never see or
-            store your payment details, your card, or your billing address. Apple
-            provides us with sales reports that show totals, not customers. How
-            your purchase is verified: the app asks Apple’s StoreKit, on your
-            device, whether this Apple Account owns the purchase — no third-party
-            verification service is involved and nothing is sent to us. The answer
-            is remembered as a small flag on your device so the app works offline;
-            that flag stays on your device and is not included in your journal
-            backups. You can view, change, or cancel a subscription in your Apple
-            Account settings — we cannot do it for you, and we cannot see that you
-            have.
+            Apple through the App Store on iPhone, and by Google through Google
+            Play on Android, under their terms. We never see or store your payment
+            details, your card, or your billing address. Apple and Google provide
+            us with sales reports that show totals, not customers. How your
+            purchase is verified: the app asks Apple’s StoreKit or Google Play
+            Billing, on your device, whether this account owns the purchase — no
+            third-party verification service is involved and nothing is sent to
+            us. The answer is remembered as a small flag on your device so the app
+            works offline; that flag stays on your device and is not included in
+            your journal backups. You can view, change, or cancel a subscription
+            in your Apple Account settings or in Google Play — we cannot do it for
+            you, and we cannot see that you have.
           </P>
 
           <h2 id="ella-rae" className="font-serif text-heading text-night mt-12 mb-4 scroll-mt-28">
@@ -221,9 +232,15 @@ export default function Privacy() {
               on your device.
             </LI>
             <LI>
-              <strong className="text-night/80">In iCloud:</strong> open iOS Settings
-              → your name → iCloud → manage your account storage, find The Book of
-              Questions, and delete its data.
+              <strong className="text-night/80">In iCloud (iPhone):</strong> open iOS
+              Settings → your name → iCloud → manage your account storage, find The
+              Book of Questions, and delete its data.
+            </LI>
+            <LI>
+              <strong className="text-night/80">On Android:</strong> deleting the app
+              removes its data from your phone. Your phone’s own Google backup is
+              managed by Android and replaced on its own schedule, under Settings →
+              Google → Backup.
             </LI>
             <LI>
               <strong className="text-night/80">Files you saved:</strong> exported
@@ -268,6 +285,20 @@ export default function Privacy() {
                 rel="noopener noreferrer"
               >
                 Apple’s privacy policy
+              </a>
+              .
+            </LI>
+            <LI>
+              <strong className="text-night/80">Google</strong> provides device
+              storage, notifications, biometric unlock, Android’s backup, and
+              payment processing on Android, under{' '}
+              <a
+                href="https://policies.google.com/privacy"
+                className="text-bridge underline"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Google’s privacy policy
               </a>
               .
             </LI>

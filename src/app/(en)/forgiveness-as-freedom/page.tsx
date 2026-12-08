@@ -205,7 +205,7 @@ export default function ForgivenessAsFreedom() {
             We all live in glass houses.
           </p>
           <Link
-            href="/about"
+            href="/the-one-who-fell-first"
             className="font-display text-xs tracking-[0.2em] uppercase text-ember hover:text-heartfire transition-colors"
           >
             About the Author &rarr;

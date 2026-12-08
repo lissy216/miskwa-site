@@ -235,7 +235,7 @@ export default function TheReMembering() {
             Nothing here asks to be believed. Check it against your own breath.
           </p>
           <Link
-            href="/about"
+            href="/the-one-who-fell-first"
             className="font-display text-xs tracking-[0.2em] uppercase text-ember hover:text-heartfire transition-colors"
           >
             About the Author &rarr;

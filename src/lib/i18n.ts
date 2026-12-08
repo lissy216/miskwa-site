@@ -6,7 +6,9 @@
 
 export type Locale = 'en' | 'es' | 'fr' | 'de'
 
-export const LOCALES: Locale[] = ['en', 'es', 'fr', 'de']
+// The storybook launched in English only (Dec 2026). The other languages
+// return once the new pages are translated; their text below is kept for that.
+export const LOCALES: Locale[] = ['en']
 
 export const SITE_URL = 'https://www.miskwakimiwan.com'
 
@@ -42,9 +44,6 @@ export function alternates(locale: Locale, path: string) {
     canonical: `${SITE_URL}${href(locale, path)}`,
     languages: {
       en: `${SITE_URL}${path}`,
-      es: `${SITE_URL}${href('es', path)}`,
-      fr: `${SITE_URL}${href('fr', path)}`,
-      de: `${SITE_URL}${href('de', path)}`,
       'x-default': `${SITE_URL}${path}`,
     },
   }

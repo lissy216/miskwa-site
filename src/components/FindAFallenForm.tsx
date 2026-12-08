@@ -1,0 +1,91 @@
+'use client'
+
+import { useEffect, useState } from 'react'
+
+// The Find a Fallen form. Name, email and message only. It posts to
+// /api/contact, which sends the message on to miskwa@miskwakimiwan.com.
+// /find-a-fallen?subject=circles arrives from Circles and Ceremony and sends
+// the message with the subject "The Circles".
+
+const field =
+  'w-full bg-charcoal border border-ash/60 text-bone font-body text-body px-4 py-3 rounded-sm focus:outline-none focus:border-glow/70'
+const label = 'block font-display text-xs tracking-[0.2em] uppercase text-bone/70 mb-2'
+
+export default function FindAFallenForm() {
+  const [name, setName] = useState('')
+  const [email, setEmail] = useState('')
+  const [message, setMessage] = useState('')
+  const [subject, setSubject] = useState('')
+  const [website, setWebsite] = useState('') // honeypot
+  const [status, setStatus] = useState<'idle' | 'sending' | 'sent' | 'error'>('idle')
+  const [error, setError] = useState('')
+
+  useEffect(() => {
+    if (new URLSearchParams(window.location.search).get('subject') === 'circles') setSubject('The Circles')
+  }, [])
+
+  async function submit(e: React.FormEvent) {
+    e.preventDefault()
+    setStatus('sending')
+    setError('')
+    try {
+      const res = await fetch('/api/contact', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ name, email, message, subject: subject || 'Find a Fallen', website }),
+      })
+      if (!res.ok) {
+        const data = await res.json().catch(() => ({}))
+        setError(data.error ?? 'Your message could not be sent.')
+        setStatus('error')
+        return
+      }
+      setStatus('sent')
+    } catch {
+      setError('Your message could not be sent. Please check your connection.')
+      setStatus('error')
+    }
+  }
+
+  if (status === 'sent') {
+    return (
+      <div className="border border-glow/30 rounded-sm p-8 bg-charcoal/60">
+        <p className="font-serif text-subheading text-bone mb-2">Your message has arrived.</p>
+        <p className="font-body text-body text-bone/75">Someone who knows the dark will read it, and will write back.</p>
+      </div>
+    )
+  }
+
+  return (
+    <form onSubmit={submit} className="space-y-6">
+      {subject && (
+        <p className="font-display text-xs tracking-[0.2em] uppercase text-glow/85">About: {subject}</p>
+      )}
+      <div>
+        <label htmlFor="ff-name" className={label}>Your name</label>
+        <input id="ff-name" required value={name} onChange={(e) => setName(e.target.value)} className={field} autoComplete="name" />
+      </div>
+      <div>
+        <label htmlFor="ff-email" className={label}>Your email</label>
+        <input id="ff-email" type="email" required value={email} onChange={(e) => setEmail(e.target.value)} className={field} autoComplete="email" />
+      </div>
+      <div>
+        <label htmlFor="ff-message" className={label}>What you want to say</label>
+        <textarea id="ff-message" required rows={6} value={message} onChange={(e) => setMessage(e.target.value)} className={field} />
+      </div>
+      {/* Hidden from people; bots fill it in. */}
+      <div className="hidden" aria-hidden>
+        <label htmlFor="ff-website">Website</label>
+        <input id="ff-website" tabIndex={-1} autoComplete="off" value={website} onChange={(e) => setWebsite(e.target.value)} />
+      </div>
+      {status === 'error' && <p className="font-body text-caption text-heartfire" role="alert">{error}</p>}
+      <button
+        type="submit"
+        disabled={status === 'sending'}
+        className="font-display text-sm tracking-[0.25em] uppercase border border-glow text-glow px-8 py-3 hover:bg-glow/10 transition-colors disabled:opacity-60"
+      >
+        {status === 'sending' ? 'Sending' : 'Send'}
+      </button>
+    </form>
+  )
+}

@@ -1,34 +1,24 @@
 import type { MetadataRoute } from 'next'
-import { SITE_URL, href } from '@/lib/i18n'
+import { SITE_URL } from '@/lib/i18n'
+import { CHAPTERS, DOORS } from '@/content/storybook'
 
-// Every page in English, with its twins at /es, /fr and /de.
-const PAGES: { path: string; priority: number }[] = [
-  { path: '/', priority: 1.0 },
-  { path: '/bookstore', priority: 0.9 },
-  { path: '/the-re-membering', priority: 0.9 },
-  { path: '/forgiveness-as-freedom', priority: 0.9 },
-  { path: '/the-signal', priority: 0.9 },
-  { path: '/red-rain', priority: 0.8 },
-  { path: '/book-of-questions', priority: 0.8 },
-  { path: '/wholesale', priority: 0.6 },
-  { path: '/about', priority: 0.5 },
-  { path: '/contact', priority: 0.5 },
-]
+// The storybook in reading order, then the book and practical pages.
+// English only until the translations return.
+const BOOK_PAGES = ['/the-re-membering', '/forgiveness-as-freedom', '/the-signal', '/red-rain', '/book-of-questions']
+const PRACTICAL = ['/bookstore', '/wholesale', '/privacy']
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const now = new Date()
-  return PAGES.flatMap(({ path, priority }) => {
-    const languages = {
-      en: `${SITE_URL}${path}`,
-      es: `${SITE_URL}${href('es', path)}`,
-      fr: `${SITE_URL}${href('fr', path)}`,
-      de: `${SITE_URL}${href('de', path)}`,
-    }
-    return [
-      { url: languages.en, lastModified: now, changeFrequency: 'monthly' as const, priority, alternates: { languages } },
-      { url: languages.es, lastModified: now, changeFrequency: 'monthly' as const, priority: Math.round(priority * 8) / 10, alternates: { languages } },
-      { url: languages.fr, lastModified: now, changeFrequency: 'monthly' as const, priority: Math.round(priority * 8) / 10, alternates: { languages } },
-      { url: languages.de, lastModified: now, changeFrequency: 'monthly' as const, priority: Math.round(priority * 8) / 10, alternates: { languages } },
-    ]
+  const entry = (path: string, priority: number) => ({
+    url: `${SITE_URL}${path === '/' ? '' : path}`,
+    lastModified: now,
+    changeFrequency: 'monthly' as const,
+    priority,
   })
+  return [
+    ...CHAPTERS.map((c) => entry(c.path, c.path === '/' ? 1.0 : 0.9)),
+    ...DOORS.map((d) => entry(d.path, 0.8)),
+    ...BOOK_PAGES.map((p) => entry(p, 0.8)),
+    ...PRACTICAL.map((p) => entry(p, 0.4)),
+  ]
 }

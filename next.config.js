@@ -15,6 +15,13 @@ const nextConfig = {
     return [
       { source: '/programs', destination: '/', permanent: true },
       { source: '/programs/:path*', destination: '/', permanent: true },
+      // The storybook (Dec 2026) renamed two pages and paused the translations.
+      { source: '/about', destination: '/the-one-who-fell-first', permanent: true },
+      { source: '/contact', destination: '/find-a-fallen', permanent: true },
+      { source: '/:lang(es|fr|de)', destination: '/', permanent: false },
+      { source: '/:lang(es|fr|de)/about', destination: '/the-one-who-fell-first', permanent: false },
+      { source: '/:lang(es|fr|de)/contact', destination: '/find-a-fallen', permanent: false },
+      { source: '/:lang(es|fr|de)/:path*', destination: '/:path*', permanent: false },
     ]
   },
 }

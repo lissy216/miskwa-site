@@ -8,20 +8,20 @@ export const metadata: Metadata = {
   alternates: alternates('en', '/the-signal'),
   title: 'The Signal',
   description:
-    'You are broadcasting something right now, and it has been quietly assembling your life around you. A new book by Miskwa Kimiwan.',
+    'You are broadcasting something right now, and it has been quietly assembling your life around you. A book by Miskwa Kimiwan.',
   openGraph: {
     type: 'book',
     url: 'https://www.miskwakimiwan.com/the-signal',
     siteName: 'Miskwa Kimiwan',
     title: 'The Signal: Why Life and People Keep Happening to You',
     description:
-      'You are broadcasting something right now, and it has been quietly assembling your life around you. A new book by Miskwa Kimiwan.',
+      'You are broadcasting something right now, and it has been quietly assembling your life around you. A book by Miskwa Kimiwan.',
     images: [
       {
         url: '/images/the-signal-cover.jpg',
         width: 1600,
         height: 2560,
-        alt: 'The Signal — Front Cover',
+        alt: 'The Signal, Front Cover',
       },
     ],
   },
@@ -29,7 +29,7 @@ export const metadata: Metadata = {
     card: 'summary_large_image',
     title: 'The Signal: Why Life and People Keep Happening to You',
     description:
-      'A new book by Miskwa Kimiwan on the frequency the body carries, and the life it assembles.',
+      'A book by Miskwa Kimiwan on the frequency the body carries, and the life it assembles.',
     images: ['/images/the-signal-cover.jpg'],
   },
 }
@@ -44,7 +44,7 @@ const bookJsonLd = {
   bookFormat: 'https://schema.org/Paperback',
   image: 'https://www.miskwakimiwan.com/images/the-signal-cover.jpg',
   description:
-    'You are broadcasting something right now, and it has been quietly assembling your life around you. A new book by Miskwa Kimiwan.',
+    'You are broadcasting something right now, and it has been quietly assembling your life around you. A book by Miskwa Kimiwan.',
   url: 'https://www.miskwakimiwan.com/the-signal',
   offers: {
     '@type': 'Offer',
@@ -71,7 +71,7 @@ export default function TheSignal() {
         <div className="section-container grid grid-cols-1 md:grid-cols-2 gap-12 lg:gap-20 items-center">
           <div className="order-2 md:order-1">
             <p className="font-display text-xs tracking-[0.25em] uppercase text-glow/80 mb-6">
-              Now Available in Paperback and Ebook
+              For What We Find There
             </p>
             <h1 className="font-serif text-display-sm md:text-display text-bone mb-2">
               The Signal
@@ -100,7 +100,7 @@ export default function TheSignal() {
                 rel="noopener noreferrer"
                 className="btn-primary inline-flex items-center gap-3 w-fit"
               >
-                Buy on Amazon &mdash; Paperback and Ebook
+                Paperback and Ebook, on Amazon
               </a>
               <a
                 href="https://books.by/miskwa-kimiwan/the-signal"
@@ -184,7 +184,7 @@ export default function TheSignal() {
             &ldquo;You are broadcasting something right now. This book is about the life it has been quietly assembling around you.&rdquo;
           </p>
           <p className="font-display text-caption text-glow/85 mt-6 tracking-[0.2em] uppercase">
-            &mdash; from <em>The Signal</em>
+            From <em>The Signal</em>
           </p>
         </div>
       </section>
@@ -302,7 +302,7 @@ export default function TheSignal() {
             The Signal
           </h2>
           <p className="font-body text-body-lg text-bone/70 mb-10">
-            Available now in paperback and ebook.
+            For when the same story keeps finding you.
           </p>
           <div className="flex flex-col items-center gap-3">
             <a
@@ -311,7 +311,7 @@ export default function TheSignal() {
               rel="noopener noreferrer"
               className="btn-primary inline-flex items-center gap-3 w-fit"
             >
-              Buy on Amazon &mdash; Paperback and Ebook
+              Paperback and Ebook, on Amazon
             </a>
             <a
               href="https://books.by/miskwa-kimiwan/the-signal"
@@ -332,6 +332,12 @@ export default function TheSignal() {
             <p className="font-serif italic text-caption text-bone/70 mt-4 max-w-md">
               Not on your local bookstore&rsquo;s shelf? Ask them to order it. They can source it through IngramSpark.
             </p>
+            <a
+              href="/what-we-find-there"
+              className="font-display text-xs tracking-[0.2em] uppercase text-glow/85 hover:text-glow transition-colors mt-6 inline-block"
+            >
+              What We Find There, the chapter this book keeps company &rarr;
+            </a>
           </div>
         </div>
       </section>

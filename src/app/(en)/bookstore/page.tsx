@@ -26,6 +26,7 @@ type Book = {
   title: string
   subtitle: string
   cover: string
+  chapter: string
   blurb: string
   retailers: Retailer[]
   comingSoon?: boolean
@@ -34,51 +35,17 @@ type Book = {
 }
 
 // Every link here is carried over from the individual book pages. If a retailer
-// changes, change it there and here together.
+// changes, change it there and here together. The books are listed in the order
+// of the story, from the Fall to the Mending.
 const books: Book[] = [
-  {
-    slug: '/the-re-membering',
-    title: 'The Re-Membering',
-    subtitle: 'Six Turns Back to the Part of You That Never Forgot',
-    cover: '/images/the-re-membering-cover.jpg',
-    blurb:
-      'For the part of you that suspects it used to know something, and cannot find it now. Six turns through the places where the Forgetting lives.',
-    retailers: [
-      { label: 'Amazon, paperback and ebook', href: 'https://www.amazon.ca/dp/1777747872', primary: true },
-      { label: 'Audible, audiobook', href: 'https://www.audible.ca/pd/B0HNC297KK' },
-    ],
-  },
-  {
-    slug: '/forgiveness-as-freedom',
-    title: 'Forgiveness as Freedom',
-    subtitle: 'A Self Process for Release, Boundary, and Return',
-    cover: '/images/forgiveness-as-freedom-cover.jpg',
-    blurb:
-      'Telling the truth about what happened. Drawing the line. Setting down the rope. Coming back to your own life. None of it needs them.',
-    retailers: [],
-    comingSoon: true,
-    release: 'Winter Solstice · December 21, 2026',
-  },
-  {
-    slug: '/the-signal',
-    title: 'The Signal',
-    subtitle: 'Why Life and People Keep Happening to You',
-    cover: '/images/the-signal-cover.jpg',
-    blurb:
-      'You are broadcasting something right now, and it has been quietly assembling your life around you.',
-    retailers: [
-      { label: 'Amazon, paperback and ebook', href: 'https://a.co/d/020dzwrJ', primary: true },
-      { label: 'Books.by', href: 'https://books.by/miskwa-kimiwan/the-signal' },
-      { label: 'Apple, Kobo, Barnes and Noble', href: 'https://books2read.com/u/4NMJaz' },
-    ],
-  },
   {
     slug: '/red-rain',
     title: 'Red Rain',
     subtitle: 'A Soul Shattered',
     cover: '/images/red-rain-cover.png',
+    chapter: 'For the Fall',
     blurb:
-      'A boy survives the traumas that should have broken him. Not a tale of easy redemption. A field guide for walking through darkness with dignity.',
+      'A life told from the bottom of the fall, without polish and without pretending. Not a tale of easy redemption. A field guide for walking through darkness with dignity.',
     retailers: [
       { label: 'Amazon', href: 'https://a.co/d/6qsyT4d', primary: true },
       {
@@ -97,8 +64,9 @@ const books: Book[] = [
     title: 'The Book of Questions',
     subtitle: 'The Socratic Year of the Soul',
     cover: '/images/book-of-questions-cover.png',
+    chapter: 'For the Dark',
     blurb:
-      'Most books hand you answers. This one hands you back to yourself. 365 questions across twelve months of soul territory.',
+      'In the dark, answers rarely help. One question a day, for a year, across twelve months of soul territory. Most books hand you answers. This one hands you back to yourself.',
     retailers: [
       { label: 'Amazon, Kindle edition', href: 'https://a.co/d/04ofbHp4', primary: true },
       {
@@ -107,6 +75,45 @@ const books: Book[] = [
       },
       { label: 'Apple, Kobo, Barnes and Noble', href: 'https://books2read.com/u/mBWDNA' },
     ],
+  },
+  {
+    slug: '/the-signal',
+    title: 'The Signal',
+    subtitle: 'Why Life and People Keep Happening to You',
+    cover: '/images/the-signal-cover.jpg',
+    chapter: 'For What We Find There',
+    blurb:
+      'The same kind of person. The same kind of night. The same ending, again. You are broadcasting something right now, and it has been quietly assembling your life around you.',
+    retailers: [
+      { label: 'Amazon, paperback and ebook', href: 'https://a.co/d/020dzwrJ', primary: true },
+      { label: 'Books.by', href: 'https://books.by/miskwa-kimiwan/the-signal' },
+      { label: 'Apple, Kobo, Barnes and Noble', href: 'https://books2read.com/u/4NMJaz' },
+    ],
+  },
+  {
+    slug: '/the-re-membering',
+    title: 'The Re-Membering',
+    subtitle: 'Six Turns Back to the Part of You That Never Forgot',
+    cover: '/images/the-re-membering-cover.jpg',
+    chapter: 'For What We Find There',
+    blurb:
+      'You have not been broken. You have been living. For the part of you that suspects it used to know something, and cannot find it now. Six turns through the places where the Forgetting lives.',
+    retailers: [
+      { label: 'Amazon, paperback and ebook', href: 'https://www.amazon.ca/dp/1777747872', primary: true },
+      { label: 'Audible, audiobook', href: 'https://www.audible.ca/pd/B0HNC297KK' },
+    ],
+  },
+  {
+    slug: '/forgiveness-as-freedom',
+    title: 'Forgiveness as Freedom',
+    subtitle: 'A Self Process for Release, Boundary, and Return',
+    cover: '/images/forgiveness-as-freedom-cover.jpg',
+    chapter: 'For the Mending',
+    blurb:
+      'Telling the truth about what happened. Drawing the line. Setting down the rope. Coming back to your own life. None of it needs them.',
+    retailers: [],
+    comingSoon: true,
+    release: 'Coming Soon · Winter Solstice · December 21, 2026',
   },
 ]
 
@@ -133,14 +140,15 @@ export default function Bookstore() {
           ============================================ */}
       <section className="mood-shadow py-section-sm md:py-section">
         <div className="section-narrow">
-          <p className="text-label mb-4">Where to Buy</p>
+          <p className="text-label mb-4">Where the Books Live</p>
           <h1 className="font-serif text-[2.25rem] sm:text-display-sm md:text-display text-bone mb-6">
             Bookstore
           </h1>
           <div className="divider-warm mb-8" />
           <p className="font-body text-body-lg text-bone/70 leading-relaxed">
-            Every book, and every place it can be bought. Nothing is sold here. Each link
-            below takes you to a bookseller who handles the order themselves.
+            Each book keeps you company in one chapter of the story. Here is every one of
+            them, in the order the story walks, and every place it can be found. Nothing is
+            sold on this site. Each link takes you to a bookseller who handles the order.
           </p>
         </div>
       </section>
@@ -170,6 +178,7 @@ export default function Bookstore() {
 
               {/* Details */}
               <div className="text-center md:text-left">
+                <p className="font-serif italic text-body text-glow/75 mb-3">{book.chapter}</p>
                 {book.comingSoon && (
                   <p className="font-display text-xs tracking-[0.2em] uppercase text-glow/85 mb-3">
                     {book.release

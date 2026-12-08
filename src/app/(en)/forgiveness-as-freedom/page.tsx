@@ -62,7 +62,7 @@ export default function ForgivenessAsFreedom() {
       <section className="mood-shadow py-section-sm md:py-section">
         <div className="section-container grid grid-cols-1 md:grid-cols-2 gap-12 lg:gap-20 items-center">
           <div className="order-2 md:order-1">
-            <p className="text-label mb-4">Winter Solstice &middot; <span className="whitespace-nowrap">December 21, 2026</span></p>
+            <p className="text-label mb-4">Coming Soon &middot; Winter Solstice &middot; <span className="whitespace-nowrap">December 21, 2026</span></p>
             {/* "Forgiveness" is one long unbreakable word, so it must fit the column at every
                 width. It needs about 7.7px per pixel of font size. Measured columns: 263px at
                 320, 318px at 375, 305px at 768 (where the two column split starts, so md steps
@@ -208,7 +208,7 @@ export default function ForgivenessAsFreedom() {
             href="/the-one-who-fell-first"
             className="font-display text-xs tracking-[0.2em] uppercase text-ember hover:text-heartfire transition-colors"
           >
-            About the Author &rarr;
+            The One Who Fell First &rarr;
           </Link>
         </div>
       </section>

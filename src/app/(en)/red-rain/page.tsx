@@ -7,7 +7,7 @@ import { alternates } from '@/lib/i18n'
 export const metadata: Metadata = {
   alternates: alternates('en', '/red-rain'),
   title: 'Red Rain: A Soul Shattered',
-  description: 'A story of a fall from grace, the shattering to pieces of a young soul, and the journey to find humanity in the dark places. Not a tale of easy redemption. A field guide for walking through darkness with dignity.',
+  description: 'A life told from the bottom of the fall, without polish and without pretending. Not a tale of easy redemption. A field guide for walking through darkness with dignity.',
   openGraph: {
     type: 'book',
     url: 'https://www.miskwakimiwan.com/red-rain',
@@ -42,7 +42,7 @@ export default function RedRain() {
       <section className="mood-shadow py-section-sm md:py-section">
         <div className="section-container grid grid-cols-1 md:grid-cols-2 gap-12 lg:gap-20 items-center">
           <div className="order-2 md:order-1">
-            <p className="text-label mb-4">Available Now</p>
+            <p className="text-label mb-4">For the Fall</p>
             <h1 className="font-serif text-display-sm md:text-display text-bone mb-2">
               Red Rain
             </h1>
@@ -51,13 +51,13 @@ export default function RedRain() {
             </p>
             <div className="divider-warm mb-8" />
             <p className="font-body text-body-lg text-bone/70 leading-relaxed mb-6">
-              A boy survives the traumas that should have broken him: a hospital bed lit like a furnace, skin splitting like bark. A family history heavy with silence. Nights visited by dreams that feel like warnings. He grows up in the shadow of intergenerational trauma and the aching questions it leaves behind.
+              Some of us are not born into Grace. We are born crawling in a darkness we do not understand. This is the story of one of us: a boy who survived what should have broken him. A hospital bed lit like a furnace. Skin splitting like bark. A family heavy with silence, and nights visited by dreams that felt like warnings.
             </p>
             <p className="font-body text-body text-bone/70 leading-relaxed mb-6">
-              What is real? Where does pain go when no one will hold it? Who do we become when the world forgets to see us?
+              He grew up carrying wounds that were handed down before he had words for them, and questions no one would answer. What is real? Where does pain go when no one will hold it? Who do we become when the world forgets to see us?
             </p>
             <p className="font-body text-body text-bone/70 leading-relaxed mb-10">
-              From the long corridors of missing memory, he learns the fiercest medicine he has: presence. The courage to stay with what hurts long enough to let it change.
+              In the long corridors of missing memory, he found the fiercest medicine he would ever carry: presence. The courage to stay with what hurts long enough to let it change.
             </p>
 
             {/* Purchase Links */}
@@ -128,17 +128,23 @@ export default function RedRain() {
       <section className="bg-night py-section-sm md:py-section">
         <div className="section-narrow">
           <h2 className="font-serif text-heading text-bone mb-10">
-            About the Book
+            What the Book Holds
           </h2>
           <div className="space-y-6 font-body text-body-lg text-bone/70 leading-relaxed">
             <p>
               Along the way are moments that sear and sanctify: a stranger&rsquo;s kindness in a hospital, the weight of fallen friends, a father searching for Heaven, and the quiet vow to end what has hunted his bloodline.
             </p>
             <p>
-              If you have ever felt unseen, scattered by forces larger than you, this book offers a hand on your shoulder and a path through the forest. Not to erase the past, but to alchemize it into choice, compassion, and a fire that finally ignites your name.
+              If you have ever felt unseen, scattered by forces larger than you, this book is a hand on your shoulder in the forest. It will not erase your past. It will sit with you while the past becomes something you can choose from: compassion, presence, and a fire that finally knows your name.
             </p>
             <p className="text-bone/70">
               <em>Red Rain: A Soul Shattered</em> is not a tale of easy redemption. It is a field guide for walking through darkness with dignity.
+            </p>
+            <p>
+              It is also where the name was given. Red Rain honours every part of a person, the ones that are loved and the ones others would throw away.{' '}
+              <a href="/the-name" className="text-glow/90 hover:text-glow underline underline-offset-4 decoration-glow/40">
+                The Name
+              </a>
             </p>
           </div>
         </div>
@@ -151,10 +157,10 @@ export default function RedRain() {
         <div className="section-narrow text-center">
           <div className="divider-warm mx-auto mb-10" />
           <p className="pull-quote text-bone max-w-2xl mx-auto">
-            &ldquo;Healing is not about escaping the thing that is hurting you. It is about becoming conscious of it.&rdquo;
+            &ldquo;Healing is not about escaping the thing that is hurting you, but about being conscious of it.&rdquo;
           </p>
           <p className="font-display text-caption text-bone/70 mt-6 tracking-wide">
-            &mdash; from <em>Red Rain: A Soul Shattered</em>
+            From <em>Red Rain: A Soul Shattered</em>
           </p>
         </div>
       </section>
@@ -284,10 +290,14 @@ export default function RedRain() {
       <section className="mood-shadow py-16 border-t border-ash/20">
         <div className="section-narrow text-center">
           <p className="font-display text-xs tracking-[0.25em] uppercase text-glow/85 mb-4">
-            About the Author
+            Who Is Speaking
           </p>
           <p className="font-body text-body text-bone/60 leading-relaxed max-w-xl mx-auto">
-            Miskwa Kimiwan is an author, healer, and teacher of spiritual healing and energy medicine. As a carrier of intergenerational memory and medicine, their work bridges trauma, presence, and the unseen world. They help others remember who they are beneath the pain.
+            Miskwa Kimiwan is one of the Fallen. This book was written from inside the dark, for whoever is in it now.
+          </p>
+          <p className="mt-6 flex flex-col sm:flex-row gap-4 sm:gap-8 justify-center font-display text-xs tracking-[0.2em] uppercase">
+            <a href="/the-one-who-fell-first" className="text-glow/85 hover:text-glow transition-colors">The One Who Fell First &rarr;</a>
+            <a href="/the-books" className="text-glow/85 hover:text-glow transition-colors">The Other Books &rarr;</a>
           </p>
         </div>
       </section>

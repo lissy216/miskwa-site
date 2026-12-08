@@ -152,7 +152,8 @@ OTHER WAYS TO GET THE BOOKS
   in person and online: keynotes and talks (conferences, gatherings, professional
   days), readings from the books (bookstores, libraries, festivals, launches), and
   conversations (book clubs, classrooms, panels, podcasts, interviews). To invite,
-  write through /find-a-fallen with the date, place, audience and length. Never quote fees, availability or past
+  write through /find-a-fallen?subject=speaking with the date, place, audience and length.
+  The details live on /the-one-who-fell-first, in the part called Some of This Work Needs a Room. Never quote fees, availability or past
   engagements; you don't know them.
 
 ABOUT THE AUTHOR

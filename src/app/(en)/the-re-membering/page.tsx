@@ -22,7 +22,7 @@ export const metadata: Metadata = {
         url: '/images/the-re-membering-cover.jpg',
         width: 1600,
         height: 2560,
-        alt: 'The Re-Membering — Front Cover',
+        alt: 'The Re-Membering, Front Cover',
       },
     ],
   },
@@ -106,7 +106,7 @@ export default function TheReMembering() {
       <section className="mood-shadow py-section-sm md:py-section">
         <div className="section-container grid grid-cols-1 md:grid-cols-2 gap-12 lg:gap-20 items-center">
           <div className="order-2 md:order-1">
-            <p className="text-label mb-4">Now Available in Paperback, Ebook and Audiobook</p>
+            <p className="text-label mb-4">For What We Find There</p>
             {/* The hyphen is the point of the title, so it must not become a line
                 break. Re-Membering is held on one line and "The" wraps instead.
 
@@ -145,7 +145,7 @@ export default function TheReMembering() {
                 rel="noopener noreferrer"
                 className="btn-primary inline-flex items-center gap-3 w-fit"
               >
-                Buy on Amazon &mdash; Paperback and Ebook
+                Paperback and Ebook, on Amazon
               </a>
               <a
                 href="https://www.audible.ca/pd/B0HNC297KK"
@@ -153,7 +153,7 @@ export default function TheReMembering() {
                 rel="noopener noreferrer"
                 className="btn-secondary inline-flex items-center gap-3 w-fit"
               >
-                Listen on Audible &mdash; Audiobook
+                Audiobook, on Audible
               </a>
               <p className="font-serif italic text-caption text-bone/70 max-w-md">
                 Narrated by Omar Abou. Two hours and thirty minutes, unabridged.
@@ -238,7 +238,7 @@ export default function TheReMembering() {
             href="/the-one-who-fell-first"
             className="font-display text-xs tracking-[0.2em] uppercase text-ember hover:text-heartfire transition-colors"
           >
-            About the Author &rarr;
+            The One Who Fell First &rarr;
           </Link>
         </div>
       </section>
@@ -305,6 +305,12 @@ export default function TheReMembering() {
       <section className="mood-shadow py-16 border-t border-ash/20">
         <div className="section-narrow text-center">
           <p className="font-serif italic text-subheading text-bone/60">Go gently.</p>
+          <a
+            href="/what-we-find-there"
+            className="font-display text-xs tracking-[0.2em] uppercase text-glow/85 hover:text-glow transition-colors mt-8 inline-block"
+          >
+            What We Find There, the chapter this book keeps company &rarr;
+          </a>
         </div>
       </section>
     </>

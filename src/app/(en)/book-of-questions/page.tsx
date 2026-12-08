@@ -8,7 +8,7 @@ import { alternates } from '@/lib/i18n'
 export const metadata: Metadata = {
   alternates: alternates('en', '/book-of-questions'),
   title: 'The Book of Questions: The Socratic Year of the Soul',
-  description: '372 questions. Twelve months of territory. One full year of learning to trust what is already alive in you. In paperback, ebook, and now as an iPhone app — Season One is free.',
+  description: '372 questions. Twelve months of territory. One full year of learning to trust what is already alive in you. In paperback, ebook, and as an iPhone app, with Season One free.',
   openGraph: {
     type: 'book',
     url: 'https://www.miskwakimiwan.com/book-of-questions',
@@ -59,7 +59,7 @@ export default function BookOfQuestions() {
         <div className="section-container grid grid-cols-1 md:grid-cols-2 gap-12 lg:gap-20 items-center">
           <div>
             <p className="font-display text-xs tracking-[0.25em] uppercase text-bridge mb-6">
-              Available Now
+              For the Dark
             </p>
             <h1 className="font-serif text-display-sm md:text-display text-night mb-2">
               The Book of Questions
@@ -68,9 +68,12 @@ export default function BookOfQuestions() {
               The Socratic Year of the Soul
             </p>
             <p className="font-serif italic text-body-lg text-night/70 mb-8">
-              A Year-Long Journey Into You
+              A Year of Being Asked
             </p>
             <div className="divider-cool mb-8" />
+            <p className="font-body text-body-lg text-night/75 leading-relaxed mb-6">
+              In the dark, answers rarely help. The right question, carried long enough, becomes a small light you can hold in your hand.
+            </p>
             <p className="font-body text-body-lg text-night/75 leading-relaxed mb-6">
               Most books hand you answers. This one hands you back to yourself.
             </p>
@@ -85,7 +88,7 @@ export default function BookOfQuestions() {
                 rel="noopener noreferrer"
                 className="btn-light inline-flex items-center gap-3 w-fit"
               >
-                The App for iPhone &mdash; Season One Free
+                The App for iPhone, Season One Free
               </a>
               <a
                 href="https://a.co/d/04ofbHp4"
@@ -93,7 +96,7 @@ export default function BookOfQuestions() {
                 rel="noopener noreferrer"
                 className="btn-light inline-flex items-center gap-3 w-fit"
               >
-                Kindle Edition &mdash; Order on Amazon
+                Kindle Edition, on Amazon
               </a>
               <a
                 href="https://www.indigo.ca/products/the-book-of-questions-the-socratic-year-of-the-soul-1?variant=46804502675666"
@@ -101,7 +104,7 @@ export default function BookOfQuestions() {
                 rel="noopener noreferrer"
                 className="btn-light inline-flex items-center gap-3 w-fit"
               >
-                Paperback &mdash; Order on Chapters Indigo
+                Paperback, at Chapters Indigo
               </a>
               <a
                 href="https://books2read.com/u/mBWDNA"
@@ -152,13 +155,13 @@ export default function BookOfQuestions() {
           </h2>
           <div className="space-y-6 font-body text-body-lg text-bone/70 leading-relaxed">
             <p>
-              The full year now lives as an app. Each dawn, the day&rsquo;s question is waiting &mdash; on your home screen, on your lock screen, before you open anything else. Read it in the morning. Let it walk with you. In the evening, write. Even one honest sentence counts, and it saves by itself.
+              The full year now lives as an app. Each dawn, the day&rsquo;s question is waiting: on your home screen, on your lock screen, before you open anything else. Read it in the morning. Let it walk with you. In the evening, write. Even one honest sentence counts, and it saves by itself.
             </p>
             <p>
-              When a season closes, the Mirror reflects your own words back to you. No AI reads your journal. No summary is written by a machine. Everything you write lives on your phone and in your own iCloud &mdash; never on a server of ours, because we don&rsquo;t have any. No accounts, no analytics, no ads.
+              When a season closes, the Mirror reflects your own words back to you. No AI reads your journal. No summary is written by a machine. Everything you write lives on your phone and in your own iCloud. There is no server of ours for it to go to. No accounts, no analytics, no ads.
             </p>
             <p>
-              Season One &mdash; thirty-one days and your first Mirror &mdash; is free. No card, no clock. The paperback and the app are two doors into the same year.
+              Season One, thirty-one days and your first Mirror, is free. No card, no clock. The paperback and the app are two doors into the same year.
             </p>
           </div>
           <div className="mt-10">
@@ -318,7 +321,7 @@ export default function BookOfQuestions() {
               rel="noopener noreferrer"
               className="btn-primary"
             >
-              Kindle Edition &mdash; Order on Amazon
+              Kindle Edition, on Amazon
             </a>
             <a
               href="https://www.indigo.ca/products/the-book-of-questions-the-socratic-year-of-the-soul-1?variant=46804502675666"
@@ -326,7 +329,7 @@ export default function BookOfQuestions() {
               rel="noopener noreferrer"
               className="btn-primary border-bone/30 hover:border-bone hover:bg-bone hover:text-night"
             >
-              Paperback &mdash; Order on Chapters Indigo
+              Paperback, at Chapters Indigo
             </a>
             <a
               href="https://books2read.com/u/mBWDNA"
@@ -339,6 +342,12 @@ export default function BookOfQuestions() {
             <p className="font-serif italic text-caption text-bone/70 mt-4 max-w-md">
               Not on your local bookstore&rsquo;s shelf? Ask them to order it. They can source it through IngramSpark.
             </p>
+            <a
+              href="/in-the-dark"
+              className="font-display text-xs tracking-[0.2em] uppercase text-glow/85 hover:text-glow transition-colors mt-6 inline-block"
+            >
+              In the Dark, the chapter this book keeps company &rarr;
+            </a>
           </div>
         </div>
       </section>

@@ -5,7 +5,8 @@ import { useEffect, useState } from 'react'
 // The Find a Fallen form. Name, email and message only. It posts to
 // /api/contact, which sends the message on to miskwa@miskwakimiwan.com.
 // /find-a-fallen?subject=circles arrives from Circles and Ceremony and sends
-// the message with the subject "The Circles".
+// the message with the subject "The Circles". ?subject=speaking arrives from The
+// One Who Fell First and sends it as "An Invitation to Speak".
 
 const field =
   'w-full bg-charcoal border border-ash/60 text-bone font-body text-body px-4 py-3 rounded-sm focus:outline-none focus:border-glow/70'
@@ -21,7 +22,9 @@ export default function FindAFallenForm() {
   const [error, setError] = useState('')
 
   useEffect(() => {
-    if (new URLSearchParams(window.location.search).get('subject') === 'circles') setSubject('The Circles')
+    const asked = new URLSearchParams(window.location.search).get('subject')
+    if (asked === 'circles') setSubject('The Circles')
+    if (asked === 'speaking') setSubject('An Invitation to Speak')
   }, [])
 
   async function submit(e: React.FormEvent) {

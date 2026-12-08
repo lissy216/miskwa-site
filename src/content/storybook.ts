@@ -647,7 +647,27 @@ I do not fully know what I am now. Only that it is something new, and that I am 
 
 This work grew out of that becoming. Everything here, every book, every circle, every ceremony, was made from the inside of the dark, for whoever is in it now.
 
-### V. For the Road
+### V. Some of This Work Needs a Room
+
+A book is usually read alone. Some of what these books carry lands differently when it is spoken aloud, in a room full of people who came to hear it.
+
+I accept invitations to speak and to read, in person and online.
+
+Do not expect a stage with answers handed down from it. It is closer to sitting at a fire with people you have just met. A story. A silence that is allowed to last. And the question underneath every one of the books: what does it take to become more than what happened to you?
+
+People tend to leave still holding it.
+
+**Talks.** Conferences, gatherings and professional days. Trauma and what the body keeps, the memory carried through families, presence, and the slow work of coming back to yourself.
+
+**Readings.** From any of the books, with time afterward for questions. Bookstores, libraries, festivals and launches.
+
+**Conversations.** Book clubs, classrooms, panels, podcasts and interviews. Groups reading one of the books together are especially welcome.
+
+To invite me, write with the date, the place, who will be in the room, and how much time there is. Every invitation is read.
+
+-> [Send an Invitation](/find-a-fallen?subject=speaking)
+
+### VI. For the Road
 
 The whole story is in *Red Rain: A Soul Shattered*.
 

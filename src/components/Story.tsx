@@ -85,24 +85,24 @@ export default function Story({ page }: { page: StoryPage }) {
   const parts = parse(page.body)
   return (
     <article className="bg-night text-bone">
-      <header className="story-screen min-h-[60vh] flex flex-col items-center justify-center text-center px-6 border-b border-ash/30">
+      <header className="story-screen flex flex-col items-center justify-center text-center px-6 pt-14 pb-10 md:pt-20 md:pb-14 border-b border-ash/30">
         {page.kicker && (
           <p className="font-display text-xs tracking-[0.35em] uppercase text-glow/85 mb-6">{page.kicker}</p>
         )}
         <h1 className="font-display text-display-sm md:text-display uppercase text-bone">{page.title}</h1>
-        <div className="mt-10 h-px w-24 bg-gradient-to-r from-transparent via-heartfire/70 to-transparent" aria-hidden />
+        <div className="mt-8 h-px w-24 bg-gradient-to-r from-transparent via-heartfire/70 to-transparent" aria-hidden />
       </header>
 
       {parts.map((part, idx) => (
         <section
           key={idx}
-          className={`story-screen min-h-[70vh] flex items-center py-section-sm ${
+          className={`story-screen flex items-center ${idx === 0 ? 'pt-10 md:pt-14' : 'pt-16 md:pt-24'} pb-16 md:pb-24 ${
             idx % 2 === 1 ? 'bg-charcoal' : 'bg-night'
           }`}
         >
           <div className="section-narrow w-full">
             {(part.numeral || part.title) && (
-              <div className="mb-10 text-center">
+              <div className="mb-8 text-center">
                 {part.numeral && (
                   <p className="font-display text-xl tracking-[0.3em] text-glow/80">{part.numeral}</p>
                 )}

@@ -66,7 +66,7 @@ const books: Book[] = [
     cover: '/images/book-of-questions-cover.png',
     chapter: 'For the Dark',
     blurb:
-      'In the dark, answers rarely help. One question a day, for a year, across twelve months of soul territory. Most books hand you answers. This one hands you back to yourself.',
+      'In the dark, answers rarely help. 372 questions, one a day for a year, across twelve months of soul territory. Most books hand you answers. This one hands you back to yourself.',
     retailers: [
       { label: 'Amazon, Kindle edition', href: 'https://a.co/d/04ofbHp4', primary: true },
       {

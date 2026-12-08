@@ -69,8 +69,8 @@ export async function POST(request: Request) {
         to,
         reply_to: email,
         subject: topic
-          ? `[miskwakimiwan.com] ${topic} — ${name}`
-          : `[miskwakimiwan.com] New message — ${name}`,
+          ? `[miskwakimiwan.com] ${topic}: ${name}`
+          : `[miskwakimiwan.com] New message: ${name}`,
         html: `
           <h2 style="font-family: Georgia, serif;">New message from miskwakimiwan.com</h2>
           <p><strong>From:</strong> ${escapeHtml(name)} &lt;${escapeHtml(email)}&gt;</p>

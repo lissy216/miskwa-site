@@ -145,7 +145,7 @@ export default function Wholesale() {
       </section>
 
       {/* ============================================
-          INQUIRY (mailto — no backend, opens your email app)
+          INQUIRY (mailto, no backend, opens your email app)
           ============================================ */}
       <section className="bg-night py-section-sm md:py-section">
         <div className="section-narrow text-center">

@@ -5,7 +5,7 @@ export const metadata: Metadata = {
   alternates: alternates('en', '/privacy'),
   title: 'Privacy Policy',
   description:
-    'Privacy policy for The Book of Questions app and MiskwaKimiwan.com. Your journal stays on your device — no accounts, no analytics, no tracking, nothing collected.',
+    'Privacy policy for The Book of Questions app and MiskwaKimiwan.com. Your journal stays on your device. No accounts, no analytics, no tracking, nothing collected.',
 }
 
 const EFFECTIVE_DATE = 'December 4, 2026'
@@ -37,7 +37,7 @@ export default function Privacy() {
             Effective date: {EFFECTIVE_DATE}
           </p>
           <p className="font-body text-body text-night/40">
-            Covers: The Book of Questions — The Socratic Year of the Soul (iOS and
+            Covers: The Book of Questions: The Socratic Year of the Soul (iOS and
             Android app) and this website. Published by The 8th Fire, Inc., an Ontario, Canada
             corporation. Written by Miskwa Kimiwan.
           </p>
@@ -67,7 +67,7 @@ export default function Privacy() {
             Your journal entries, Mirror reflections, reminder preferences, App Lock
             setting, start date, and writing streak are saved in the app’s private
             storage on your device. Mirror reflections and season reviews are
-            generated entirely on your device from your own words — no network call,
+            generated entirely on your device from your own words, with no network call,
             no analysis service, no AI.
           </P>
           <P>
@@ -89,7 +89,7 @@ export default function Privacy() {
           <P>
             We do not sell personal information and we do not share it with third
             parties for marketing. Your writing is never used to train or improve any
-            artificial intelligence system, ours or anyone else’s — and it could not
+            artificial intelligence system, ours or anyone else’s, and it could not
             be, because it never leaves your device and your own backups.
           </P>
           <P>
@@ -103,7 +103,7 @@ export default function Privacy() {
             <LI>
               <strong className="text-night/80">A copy in your own iCloud (iPhone).</strong>{' '}
               The app keeps a backup copy of your journal in your private iCloud
-              storage — the space attached to your Apple Account. That copy lives in
+              storage, the space attached to your Apple Account. That copy lives in
               your Apple Account, not on any server of ours. We hold no keys to it
               and no way to reach it. If you prefer no iCloud copy at all, you can
               turn off the app’s iCloud access in iOS Settings (your name → iCloud).
@@ -111,7 +111,7 @@ export default function Privacy() {
             <LI>
               <strong className="text-night/80">Your phone’s own backup.</strong>{' '}
               Like most apps, the journal’s on-device storage is also included in
-              your normal iPhone backup, under your own Apple Account — and on
+              your normal iPhone backup, under your own Apple Account, and on
               Android, in your phone’s Google backup (Settings → Google → Backup),
               under your own Google Account. The app adds no cloud copy of its own
               on Android.
@@ -125,7 +125,7 @@ export default function Privacy() {
             trusted devices can read it, turn on Advanced Data Protection in your
             iCloud settings. On Android, Google encrypts your phone&rsquo;s backup, and
             when a screen lock is set, Google states the backup is end-to-end
-            encrypted with it. We do not benefit either way — you should simply know
+            encrypted with it. We do not benefit either way. You should simply know
             the options exist.
           </P>
           <P>
@@ -141,16 +141,16 @@ export default function Privacy() {
             or screen lock. That protection is real, and it is doing most of the
             work here. The honest caveat: it depends on you having one set. A phone
             with no passcode, or one handed unlocked to someone else, is the actual
-            risk to a journal — not us, and not Apple or Google.
+            risk to a journal, not us, and not Apple or Google.
           </P>
 
           <H2>App Lock</H2>
           <P>
-            You can require your device’s own unlock to open the app — Face ID or
+            You can require your device’s own unlock to open the app: Face ID or
             Touch ID on iPhone, fingerprint or face unlock on Android, or your
             passcode. That check is performed by your device’s operating system. The app
             never sees, stores, or transmits your biometric data or your passcode.
-            App Lock is a gate on the screen. It is not what encrypts your journal —
+            App Lock is a gate on the screen. It is not what encrypts your journal,
             deliberately, so a failed Face ID, a broken sensor, or a forgotten
             setting can never cost you your writing.
           </P>
@@ -159,8 +159,8 @@ export default function Privacy() {
           <P>
             Daily reminders are local notifications, scheduled on your device by its
             operating system. No server is involved and nothing leaves your phone.
-            The app only ever asks for two permissions — notifications and the
-            device unlock check for App Lock — and you can withdraw both at any
+            The app only ever asks for two permissions, notifications and the
+            device unlock check for App Lock, and you can withdraw both at any
             time in your phone’s Settings.
           </P>
 
@@ -175,18 +175,18 @@ export default function Privacy() {
           <H2>Purchases</H2>
           <P>
             Season One of the app is free. The full year is sold as a yearly
-            subscription or a one-time purchase — sold and processed entirely by
+            subscription or a one-time purchase, sold and processed entirely by
             Apple through the App Store on iPhone, and by Google through Google
             Play on Android, under their terms. We never see or store your payment
             details, your card, or your billing address. Apple and Google provide
             us with sales reports that show totals, not customers. How your
             purchase is verified: the app asks Apple’s StoreKit or Google Play
-            Billing, on your device, whether this account owns the purchase — no
+            Billing, on your device, whether this account owns the purchase. No
             third-party verification service is involved and nothing is sent to
             us. The answer is remembered as a small flag on your device so the app
             works offline; that flag stays on your device and is not included in
             your journal backups. You can view, change, or cancel a subscription
-            in your Apple Account settings or in Google Play — we cannot do it for
+            in your Apple Account settings or in Google Play. We cannot do it for
             you, and we cannot see that you have.
           </P>
 
@@ -249,7 +249,7 @@ export default function Privacy() {
             </LI>
             <LI>
               <strong className="text-night/80">Messages you sent us:</strong>{' '}
-              covered above — ask, and they are gone.
+              covered above. Ask, and they are gone.
             </LI>
           </ul>
           <P>We retain nothing else, because we have nothing else.</P>
@@ -261,8 +261,8 @@ export default function Privacy() {
             Quebec’s Law 25, the EU and UK GDPR, and California’s CCPA/CPRA all
             work along those lines. For the app, every one of those rights is
             already in your hands: your journal is on your device, export gives you
-            a complete copy on demand, and deletion is yours alone to perform —
-            there is nothing on our side to request deletion of. For email
+            a complete copy on demand, and deletion is yours alone to perform.
+            There is nothing on our side to request deletion of. For email
             correspondence, the rights are ordinary ones and we honour them. In
             Quebec, the CEO of The 8th Fire, Inc. is the person in charge of the
             protection of personal information. If you are in Canada and unsatisfied with how we
@@ -347,8 +347,8 @@ export default function Privacy() {
           <P>
             Any change will be posted here with a new effective date, and earlier
             versions will remain available so you can see what was promised and
-            when. If a change is material — affecting what is collected, where your
-            writing goes, or who can reach it — the app will tell you before the
+            when. If a change is material, affecting what is collected, where your
+            writing goes, or who can reach it, the app will tell you before the
             change takes effect. No change will ever apply backwards to reduce the
             privacy of what you have already written.
           </P>

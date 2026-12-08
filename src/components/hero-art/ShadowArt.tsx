@@ -90,7 +90,7 @@ export default function ShadowArt({ className = '' }: { className?: string }) {
         <ellipse cx="350" cy="518" rx="22" ry="12" />
       </g>
 
-      {/* Ember heart glow — sits in the chest */}
+      {/* Ember heart glow, sits in the chest */}
       <circle cx="300" cy="420" r="95" fill="url(#ember-core)" />
       <circle cx="300" cy="420" r="22" fill="#F5D66B" opacity="0.9" />
       <circle cx="300" cy="420" r="10" fill="#FFFFFF" opacity="0.8" />

@@ -88,7 +88,7 @@ export default function LightArt({ className = '' }: { className?: string }) {
         opacity="0.18"
       />
 
-      {/* River — flowing horizontally, 3 layered curves */}
+      {/* River, flowing horizontally, 3 layered curves */}
       <g fill="none" strokeLinecap="round">
         <path
           d="M-50 540 Q80 515 180 540 Q280 570 380 530 Q480 495 600 520 Q680 535 720 520"

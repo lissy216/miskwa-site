@@ -10,7 +10,7 @@ const linkClass = 'font-display text-xs tracking-[0.25em] uppercase text-bone/70
 // eslint-disable-next-line @typescript-eslint/no-unused-vars
 export default function Footer({ locale = 'en' }: { locale?: Locale }) {
   return (
-    <footer className="bg-night text-bone/70 border-t border-ash/30">
+    <footer className="relative z-10 bg-night text-bone/70 border-t border-ash/30">
       <div className="section-narrow py-section-sm text-center">
         <p className="font-serif italic text-subheading text-bone/85">Love and only love.</p>
         <p className="font-serif italic text-subheading text-bone/85 mt-1">We are Miskwa Kimiwan, Red Rain.</p>

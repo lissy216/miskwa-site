@@ -1,6 +1,7 @@
 import Link from 'next/link'
 import type { StoryPage } from '@/content/storybook'
 import FindAFallenForm from '@/components/FindAFallenForm'
+import RedRain from '@/components/RedRain'
 
 // Renders one storybook page. Each "### " part is its own screen: a numeral,
 // an optional title, and short paragraphs with room to breathe. The format of
@@ -84,8 +85,9 @@ function Door({ label, href }: { label: string; href: string }) {
 export default function Story({ page }: { page: StoryPage }) {
   const parts = parse(page.body)
   return (
-    <article className="bg-night text-bone">
-      <header className="story-screen flex flex-col items-center justify-center text-center px-6 pt-14 pb-10 md:pt-20 md:pb-14 border-b border-ash/30">
+    <article className="relative isolate bg-night text-bone">
+      <RedRain />
+      <header className="story-screen relative z-10 flex flex-col items-center justify-center text-center px-6 pt-14 pb-10 md:pt-20 md:pb-14 border-b border-ash/30">
         {page.kicker && (
           <p className="font-display text-xs tracking-[0.35em] uppercase text-glow/85 mb-6">{page.kicker}</p>
         )}
@@ -96,8 +98,8 @@ export default function Story({ page }: { page: StoryPage }) {
       {parts.map((part, idx) => (
         <section
           key={idx}
-          className={`story-screen flex items-center ${idx === 0 ? 'pt-10 md:pt-14' : 'pt-16 md:pt-24'} pb-16 md:pb-24 ${
-            idx % 2 === 1 ? 'bg-charcoal' : 'bg-night'
+          className={`story-screen relative z-10 flex items-center ${idx === 0 ? 'pt-10 md:pt-14' : 'pt-16 md:pt-24'} pb-16 md:pb-24 ${
+            idx % 2 === 1 ? 'bg-charcoal/45' : 'bg-transparent'
           }`}
         >
           <div className="section-narrow w-full">

@@ -62,12 +62,12 @@ export default function RedRain() {
       if (inMargin) {
         const side = Math.random() < 0.5
         x = side ? Math.random() * left : left + col + Math.random() * left
-        alpha = 0.55 + Math.random() * 0.35
+        alpha = 0.7 + Math.random() * 0.3
       } else {
         x = Math.random() * W
-        alpha = 0.18 + Math.random() * 0.15
+        alpha = 0.22 + Math.random() * 0.16
       }
-      drops.push({ x, y: -20, v: 120 + Math.random() * 120, len: 12 + Math.random() * 10, alpha })
+      drops.push({ x, y: -20, v: 120 + Math.random() * 120, len: 6 + Math.random() * 4, alpha })
     }
 
     function land(x: number, alpha: number) {
@@ -87,25 +87,40 @@ export default function RedRain() {
       }
     }
 
+    // A true teardrop: a fine point above, a full round belly below.
     function drawTear(d: Drop) {
       const [r, g, b] = RED
-      const grad = ctx!.createLinearGradient(d.x, d.y - d.len * 2.2, d.x, d.y)
-      grad.addColorStop(0, `rgba(${r},${g},${b},0)`)
-      grad.addColorStop(1, `rgba(${r},${g},${b},${d.alpha * 0.5})`)
-      ctx!.strokeStyle = grad
+      const rad = d.len // belly radius
+      const h = rad * 3.4 // tip to bottom
+      const x = d.x
+      const y = d.y // the bottom of the drop
+      const cy = y - rad
+      // a faint wake above the drop
+      const wake = ctx!.createLinearGradient(x, y - h - rad * 4, x, y - h)
+      wake.addColorStop(0, `rgba(${r},${g},${b},0)`)
+      wake.addColorStop(1, `rgba(${r},${g},${b},${d.alpha * 0.25})`)
+      ctx!.strokeStyle = wake
       ctx!.lineWidth = 1
       ctx!.beginPath()
-      ctx!.moveTo(d.x, d.y - d.len * 2.2)
-      ctx!.lineTo(d.x, d.y - d.len * 0.4)
+      ctx!.moveTo(x, y - h - rad * 4)
+      ctx!.lineTo(x, y - h)
       ctx!.stroke()
-      // the teardrop: a point above, a round belly below
-      const w = 3
-      ctx!.fillStyle = `rgba(${r},${g},${b},${d.alpha})`
+      // the body, darker at the tip and fuller at the belly
+      const body = ctx!.createLinearGradient(x, y - h, x, y)
+      body.addColorStop(0, `rgba(${r},${g},${b},${d.alpha * 0.55})`)
+      body.addColorStop(1, `rgba(${r},${g},${b},${d.alpha})`)
+      ctx!.fillStyle = body
       ctx!.beginPath()
-      ctx!.moveTo(d.x, d.y - d.len * 0.6)
-      ctx!.quadraticCurveTo(d.x + w, d.y - w * 0.6, d.x + w, d.y)
-      ctx!.arc(d.x, d.y, w, 0, Math.PI)
-      ctx!.quadraticCurveTo(d.x - w, d.y - w * 0.6, d.x, d.y - d.len * 0.6)
+      ctx!.moveTo(x, y - h)
+      ctx!.bezierCurveTo(x + rad * 0.15, y - h * 0.62, x + rad, cy - rad * 0.9, x + rad, cy)
+      ctx!.arc(x, cy, rad, 0, Math.PI)
+      ctx!.bezierCurveTo(x - rad, cy - rad * 0.9, x - rad * 0.15, y - h * 0.62, x, y - h)
+      ctx!.closePath()
+      ctx!.fill()
+      // a small light caught in the drop
+      ctx!.fillStyle = `rgba(245,220,200,${d.alpha * 0.35})`
+      ctx!.beginPath()
+      ctx!.ellipse(x - rad * 0.35, cy - rad * 0.2, rad * 0.22, rad * 0.4, -0.3, 0, Math.PI * 2)
       ctx!.fill()
     }
 

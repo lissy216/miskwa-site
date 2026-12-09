@@ -46,8 +46,8 @@ export default function Privacy() {
           <H2>What this policy covers</H2>
           <P>
             Two things, and they work differently. The app itself, which runs on your
-            device and sends nothing to us. And this website, where writing to us by
-            email shares what you choose to send, and where Ella Rae, the website’s
+            device and sends nothing to us. And this website, where writing to us through
+            the contact form shares what you choose to send, and where Ella Rae, the website’s
             AI chatbot, answers questions about the books. Most of this policy is
             about the app. The sections headed <em>Ella Rae</em> and{' '}
             <em>When you contact us</em> cover the website.
@@ -212,12 +212,12 @@ export default function Privacy() {
 
           <H2>When you contact us</H2>
           <P>
-            Email is the one place we receive information about you, and only
-            because you chose to send it. Messages sent to{' '}
-            <a href="mailto:miskwa@miskwakimiwan.com" className="text-bridge underline">
-              miskwa@miskwakimiwan.com
+            A message is the one place we receive information about you, and only
+            because you chose to send it. Messages sent through the{' '}
+            <a href="/find-a-fallen" className="text-bridge underline">
+              Find a Fallen
             </a>{' '}
-            contain your email address and whatever you write. We keep them for up
+            form contain your name, your email address and whatever you write. We keep them for up
             to 24 months, then delete them. We use them to answer you. We do not add
             you to a mailing list from a support message, we do not sell them, and
             we do not share them. Ask, and we will tell you what we hold, send you a
@@ -262,8 +262,8 @@ export default function Privacy() {
             work along those lines. For the app, every one of those rights is
             already in your hands: your journal is on your device, export gives you
             a complete copy on demand, and deletion is yours alone to perform.
-            There is nothing on our side to request deletion of. For email
-            correspondence, the rights are ordinary ones and we honour them. In
+            There is nothing on our side to request deletion of. For messages
+            you send us, the rights are ordinary ones and we honour them. In
             Quebec, the CEO of The 8th Fire, Inc. is the person in charge of the
             protection of personal information. If you are in Canada and unsatisfied with how we
             handled a request, you may complain to the Office of the Privacy
@@ -355,11 +355,11 @@ export default function Privacy() {
 
           <H2>Contact</H2>
           <P>
-            Privacy questions and everything else:{' '}
-            <a href="mailto:miskwa@miskwakimiwan.com" className="text-bridge underline">
-              miskwa@miskwakimiwan.com
-            </a>
-            .
+            Privacy questions and everything else: write through the{' '}
+            <a href="/find-a-fallen?subject=privacy" className="text-bridge underline">
+              Find a Fallen
+            </a>{' '}
+            form. Every message is read and answered.
           </P>
         </div>
       </section>

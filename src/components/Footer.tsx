@@ -35,10 +35,10 @@ export default function Footer({ locale = 'en' }: { locale?: Locale }) {
         <p className="mt-12 font-body text-caption text-bone/60 leading-relaxed">
           &copy; 2026 Miskwa Kimiwan. All rights reserved. No part of this site may be reproduced, shared or sold in
           any form without written permission from the author, except for educational or spiritual studies that
-          honour the spirit of the work. For permissions, write to{' '}
-          <a href="mailto:miskwa@miskwakimiwan.com" className="underline decoration-bone/30 hover:text-bone">
-            miskwa@miskwakimiwan.com
-          </a>
+          honour the spirit of the work. For permissions, write through{' '}
+          <Link href="/find-a-fallen?subject=permissions" className="underline decoration-bone/30 hover:text-bone">
+            Find a Fallen
+          </Link>
           .
         </p>
       </div>

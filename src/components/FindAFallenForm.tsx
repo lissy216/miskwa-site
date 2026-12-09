@@ -6,7 +6,27 @@ import { useEffect, useState } from 'react'
 // /api/contact, which sends the message on to miskwa@miskwakimiwan.com.
 // /find-a-fallen?subject=circles arrives from Circles and Ceremony and sends
 // the message with the subject "The Circles". ?subject=speaking arrives from The
-// One Who Fell First and sends it as "An Invitation to Speak".
+// One Who Fell First and sends it as "An Invitation to Speak". ?subject=wholesale
+// arrives from Wholesale with the order details ready to fill in, and
+// ?subject=permissions and ?subject=privacy arrive from the footer and Privacy.
+// The address itself is never shown on the site.
+
+const WHOLESALE_TEMPLATE = `I would like to inquire about wholesale ordering. Please quote me for the following.
+
+Business or organisation:
+Phone (optional):
+
+Books and quantities:
+    The Re-Membering:
+    The Signal:
+    Red Rain:
+    The Book of Questions:
+
+Shipping address:
+
+Timing (when needed):
+
+Notes:`
 
 const field =
   'w-full bg-charcoal border border-ash/60 text-bone font-body text-body px-4 py-3 rounded-sm focus:outline-none focus:border-glow/70'
@@ -25,6 +45,12 @@ export default function FindAFallenForm() {
     const asked = new URLSearchParams(window.location.search).get('subject')
     if (asked === 'circles') setSubject('The Circles')
     if (asked === 'speaking') setSubject('An Invitation to Speak')
+    if (asked === 'permissions') setSubject('Permissions')
+    if (asked === 'privacy') setSubject('Privacy')
+    if (asked === 'wholesale') {
+      setSubject('Wholesale Inquiry')
+      setMessage(WHOLESALE_TEMPLATE)
+    }
   }, [])
 
   async function submit(e: React.FormEvent) {

@@ -18,33 +18,6 @@ const books = [
 
 const fmt = (n: number) => `$${n.toFixed(2)}`
 
-// Pre-filled mailto template for the wholesale inquiry button. Opens the
-// visitor's default mail client with subject and body ready to fill in.
-const mailtoBody = `Hello Miskwa,
-
-I would like to inquire about wholesale ordering. Please quote me for the following.
-
-Contact name:
-Business or organisation:
-Email:
-Phone (optional):
-
-Books and quantities:
-    The Re-Membering:
-    The Signal:
-    Red Rain:
-    The Book of Questions:
-
-Shipping address:
-
-Timing (when needed):
-
-Notes:
-
-Thank you.`
-
-const mailtoUrl = `mailto:miskwa@miskwakimiwan.com?subject=${encodeURIComponent('Wholesale inquiry')}&body=${encodeURIComponent(mailtoBody)}`
-
 export default function Wholesale() {
   return (
     <>
@@ -145,7 +118,7 @@ export default function Wholesale() {
       </section>
 
       {/* ============================================
-          INQUIRY (mailto, no backend, opens your email app)
+          INQUIRY (through the Find a Fallen form, with the order details ready)
           ============================================ */}
       <section className="bg-night py-section-sm md:py-section">
         <div className="section-narrow text-center">
@@ -155,16 +128,13 @@ export default function Wholesale() {
           <h2 className="font-serif text-heading text-bone mb-4">Send your inquiry</h2>
           <div className="divider-warm mx-auto mb-10" />
           <p className="font-body text-body-lg text-bone/70 leading-relaxed mb-10 max-w-xl mx-auto">
-            The button below opens your email app with a message ready to fill in.
-            Add your details and hit send. We reply with a quote including shipping
-            within a few business days.
+            The button below opens a short form with the order details ready to fill in.
+            Add your books, quantities and shipping address, and send it. A quote
+            including shipping comes back within a few business days.
           </p>
-          <a href={mailtoUrl} className="btn-primary inline-flex items-center gap-3">
-            Email Your Wholesale Inquiry
+          <a href="/find-a-fallen?subject=wholesale" className="btn-primary inline-flex items-center gap-3">
+            Send Your Wholesale Inquiry
           </a>
-          <p className="font-serif italic text-caption text-bone/70 mt-6">
-            Or write to <a href="mailto:miskwa@miskwakimiwan.com?subject=Wholesale%20inquiry" className="text-glow hover:text-sun underline decoration-glow/40 underline-offset-4">miskwa@miskwakimiwan.com</a> directly.
-          </p>
         </div>
       </section>
 

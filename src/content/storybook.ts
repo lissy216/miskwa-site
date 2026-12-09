@@ -865,8 +865,6 @@ Someone who has been in the dark will read what you send, and will write back.
 
 [[form]]
 
-Or write directly to **miskwa@miskwakimiwan.com**.
-
 ### III. If You Are in Danger Tonight
 
 A message here cannot reach you as fast as you may need tonight.

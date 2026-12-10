@@ -58,9 +58,15 @@ function inline(text: string) {
   return out
 }
 
+// The first plain paragraph of a part opens with a raised initial on the
+// illuminated pages.
+function firstProse(part: Part): number {
+  return part.blocks.findIndex((b) => b.kind === 'p')
+}
+
 function Door({ label, href }: { label: string; href: string }) {
   const cls =
-    'inline-flex items-center gap-3 font-display text-sm tracking-[0.25em] uppercase text-glow border-b border-glow/40 pb-1 hover:text-sun hover:border-sun transition-colors'
+    'story-door inline-flex items-center gap-3 font-display text-sm tracking-[0.25em] uppercase border-b pb-1 transition-colors'
   const content = (
     <>
       {label}
@@ -82,34 +88,56 @@ function Door({ label, href }: { label: string; href: string }) {
   )
 }
 
+// Each page wears the light of where it sits in the story (styles in
+// globals.css, under STORY THEMES). The chapters move from night to dawn: the
+// fall is crimson, the dark is cold, what we find there is ember, and becoming
+// human opens on gold. The lineage and contact pages carry a steady ember glow.
+// The reading pages are illuminated, with parchment leaves between dark ones.
+const THEMES: Record<string, string> = {
+  '/': 'fall',
+  '/the-fall': 'fall',
+  '/still-falling': 'falling',
+  '/in-the-dark': 'dark',
+  '/what-we-find-there': 'ember',
+  '/becoming-human': 'dawn',
+  '/the-lineage': 'hearth',
+  '/the-name': 'hearth',
+  '/the-one-who-fell-first': 'hearth',
+  '/circles-and-ceremony': 'hearth',
+  '/find-a-fallen': 'hearth',
+  '/the-books': 'illuminated',
+  '/the-first-reading': 'illuminated',
+}
+
 export default function Story({ page }: { page: StoryPage }) {
   const parts = parse(page.body)
+  const theme = THEMES[page.slug] ?? 'hearth'
   return (
-    <article className="relative isolate bg-night text-bone">
+    <article data-story={theme} className="story relative isolate bg-night text-bone">
       <RedRain />
-      <header className="story-screen relative z-10 flex flex-col items-center justify-center text-center px-6 pt-14 pb-10 md:pt-20 md:pb-14 border-b border-ash/30">
+      <header className="story-head story-screen relative z-10 flex flex-col items-center justify-center text-center px-6 pt-14 pb-10 md:pt-20 md:pb-14 border-b border-ash/30">
         {page.kicker && (
-          <p className="font-display text-xs tracking-[0.35em] uppercase text-glow/85 mb-6">{page.kicker}</p>
+          <p className="story-kicker font-display text-xs tracking-[0.4em] uppercase mb-6">{page.kicker}</p>
         )}
-        <h1 className="font-display text-display-sm md:text-display uppercase text-bone">{page.title}</h1>
-        <div className="mt-8 h-px w-24 bg-gradient-to-r from-transparent via-heartfire/70 to-transparent" aria-hidden />
+        <h1 className="story-h1 font-display text-display-sm md:text-display uppercase">{page.title}</h1>
+        <div className="story-rule mt-8" aria-hidden />
       </header>
 
       {parts.map((part, idx) => (
         <section
           key={idx}
-          className={`story-screen relative z-10 flex items-center ${idx === 0 ? 'pt-10 md:pt-14' : 'pt-16 md:pt-24'} pb-16 md:pb-24 ${
-            idx % 2 === 1 ? 'bg-charcoal/45' : 'bg-transparent'
+          className={`story-part story-screen relative z-10 flex items-center ${idx === 0 ? 'pt-10 md:pt-14' : 'pt-16 md:pt-24'} pb-16 md:pb-24 ${
+            idx % 2 === 1 ? 'story-alt' : ''
           }`}
         >
           <div className="section-narrow w-full">
             {(part.numeral || part.title) && (
               <div className="mb-8 text-center">
                 {part.numeral && (
-                  <p className="font-display text-xl tracking-[0.3em] text-glow/80">{part.numeral}</p>
+                  <p className="story-numeral font-display tracking-[0.3em]">{part.numeral}</p>
                 )}
                 {part.title && (
-                  <h2 className="font-serif italic normal-case tracking-normal text-subheading text-bone/85 mt-3">{part.title}</h2>
+                  <h2 className="story-title font-serif italic normal-case tracking-normal mt-3">{part.title}</h2>
                 )}
               </div>
             )}
@@ -123,13 +151,13 @@ export default function Story({ page }: { page: StoryPage }) {
                   )
                 if (b.kind === 'note')
                   return (
-                    <p key={j} className="font-body italic text-caption text-bone/70 border-l border-heartfire/50 pl-5">
+                    <p key={j} className="story-note font-body italic text-caption pl-5">
                       {inline(b.text)}
                     </p>
                   )
                 if (b.kind === 'form') return <FindAFallenForm key={j} />
                 return (
-                  <p key={j} className="font-body text-body-lg text-bone/90">
+                  <p key={j} className={`story-p font-body text-body-lg${j === firstProse(part) ? ' story-lead' : ''}`}>
                     {inline(b.text)}
                   </p>
                 )

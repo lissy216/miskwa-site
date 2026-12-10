@@ -49,7 +49,7 @@ export default function Navigation() {
 
   return (
     <>
-    <nav className="fixed top-0 left-0 right-0 z-50 bg-night/95 backdrop-blur-sm border-b border-ash/30">
+    <nav className="fixed top-0 left-0 right-0 z-50 bg-night/70 backdrop-blur-md border-b border-ash/30">
       <div className="section-container flex items-center justify-between h-16 md:h-20">
         <Link href="/" className="font-display text-base md:text-lg tracking-[0.25em] uppercase text-bone">
           Miskwa Kimiwan

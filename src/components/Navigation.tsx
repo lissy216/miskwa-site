@@ -40,7 +40,7 @@ export default function Navigation() {
         className={`group block py-2 ${pathname === path ? 'text-glow' : 'text-bone/80 hover:text-bone'}`}
       >
         {kicker && (
-          <span className="block font-display text-[11px] tracking-[0.3em] uppercase text-heartfire/80">{kicker}</span>
+          <span className="block font-display text-xs tracking-[0.3em] uppercase text-heartfire">{kicker}</span>
         )}
         <span className="font-serif text-xl">{label}</span>
       </Link>
@@ -57,7 +57,7 @@ export default function Navigation() {
         <div className="flex items-center gap-6 md:gap-10">
           <Link
             href="/find-a-fallen"
-            className="hidden sm:inline font-display text-xs md:text-sm tracking-[0.25em] uppercase text-bone/70 hover:text-bone"
+            className="hidden sm:inline-block py-2 font-display text-xs md:text-sm tracking-[0.25em] uppercase text-bone/70 hover:text-bone"
           >
             Find a Fallen
           </Link>

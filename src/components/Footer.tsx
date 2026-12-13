@@ -5,7 +5,7 @@ import { NEWSLETTER_URL } from '@/components/NewsletterSignup'
 // The same footer closes every page: the closing words, the copyright, and
 // the quiet doors back into the story.
 
-const linkClass = 'font-display text-xs tracking-[0.25em] uppercase text-bone/70 hover:text-bone transition-colors'
+const linkClass = 'inline-block py-2 font-display text-sm tracking-[0.22em] uppercase text-bone/70 hover:text-bone transition-colors'
 
 // eslint-disable-next-line @typescript-eslint/no-unused-vars
 export default function Footer({ locale = 'en' }: { locale?: Locale }) {
@@ -17,14 +17,14 @@ export default function Footer({ locale = 'en' }: { locale?: Locale }) {
 
         <div className="mx-auto my-10 h-px w-24 bg-gradient-to-r from-transparent via-heartfire/60 to-transparent" aria-hidden />
 
-        <nav aria-label="Footer" className="flex flex-wrap justify-center gap-x-8 gap-y-4">
+        <nav aria-label="Footer" className="flex flex-wrap justify-center gap-x-8 gap-y-1">
           <Link href="/find-a-fallen" className={linkClass}>Find a Fallen</Link>
           <Link href="/the-books" className={linkClass}>The Books</Link>
           <Link href="/the-first-reading" className={linkClass}>The First Reading</Link>
           <a href={NEWSLETTER_URL} target="_blank" rel="noopener noreferrer" className={linkClass}>The Rainfall Newsletter</a>
         </nav>
 
-        <div className="mt-6 flex flex-wrap justify-center gap-x-6 gap-y-3">
+        <div className="mt-2 flex flex-wrap justify-center gap-x-6 gap-y-1">
           <Link href="/bookstore" className={linkClass}>Bookstore</Link>
           <Link href="/wholesale" className={linkClass}>Wholesale</Link>
           <Link href="/privacy" className={linkClass}>Privacy</Link>
@@ -32,7 +32,7 @@ export default function Footer({ locale = 'en' }: { locale?: Locale }) {
           <a href="https://www.instagram.com/miskwakimiwan" target="_blank" rel="noopener noreferrer" className={linkClass}>Instagram</a>
         </div>
 
-        <p className="mt-12 font-body text-caption text-bone/60 leading-relaxed">
+        <p className="mt-12 mx-auto max-w-[62ch] font-body text-caption text-bone/70 leading-relaxed">
           &copy; 2026 Miskwa Kimiwan. All rights reserved. No part of this site may be reproduced, shared or sold in
           any form without written permission from the author, except for educational or spiritual studies that
           honour the spirit of the work. For permissions, write through{' '}

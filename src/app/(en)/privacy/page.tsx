@@ -15,11 +15,11 @@ function H2({ children }: { children: React.ReactNode }) {
 }
 
 function P({ children }: { children: React.ReactNode }) {
-  return <p className="font-body text-body text-night/75 leading-relaxed mb-4">{children}</p>
+  return <p className="max-w-[50ch] font-body text-body text-night/75 leading-relaxed mb-4">{children}</p>
 }
 
 function LI({ children }: { children: React.ReactNode }) {
-  return <li className="font-body text-body text-night/75 leading-relaxed mb-3">{children}</li>
+  return <li className="max-w-[48ch] font-body text-body text-night/75 leading-relaxed mb-3">{children}</li>
 }
 
 export default function Privacy() {
@@ -27,16 +27,16 @@ export default function Privacy() {
     <>
       <section className="bg-parchment py-section-sm md:py-section">
         <div className="section-narrow">
-          <p className="font-display text-xs tracking-[0.25em] uppercase text-bridge mb-6">
+          <p className="font-display text-xs tracking-[0.25em] uppercase text-ember mb-6">
             Privacy Policy
           </p>
           <h1 className="font-serif text-display-sm md:text-display text-night mb-4">
             Your journal is yours.
           </h1>
-          <p className="font-body text-body text-night/40 mb-2">
+          <p className="font-body text-body text-night/70 mb-2">
             Effective date: {EFFECTIVE_DATE}
           </p>
-          <p className="font-body text-body text-night/40">
+          <p className="font-body text-body text-night/70">
             Covers: The Book of Questions: The Socratic Year of the Soul (iOS and
             Android app) and this website. Published by The 8th Fire, Inc., an Ontario, Canada
             corporation. Written by Miskwa Kimiwan.
@@ -214,7 +214,7 @@ export default function Privacy() {
           <P>
             A message is the one place we receive information about you, and only
             because you chose to send it. Messages sent through the{' '}
-            <a href="/find-a-fallen" className="text-bridge underline">
+            <a href="/find-a-fallen" className="text-ember underline">
               Find a Fallen
             </a>{' '}
             form contain your name, your email address and whatever you write. We keep them for up
@@ -280,7 +280,7 @@ export default function Privacy() {
               under{' '}
               <a
                 href="https://www.apple.com/legal/privacy/"
-                className="text-bridge underline"
+                className="text-ember underline"
                 target="_blank"
                 rel="noopener noreferrer"
               >
@@ -294,7 +294,7 @@ export default function Privacy() {
               payment processing on Android, under{' '}
               <a
                 href="https://policies.google.com/privacy"
-                className="text-bridge underline"
+                className="text-ember underline"
                 target="_blank"
                 rel="noopener noreferrer"
               >
@@ -356,7 +356,7 @@ export default function Privacy() {
           <H2>Contact</H2>
           <P>
             Privacy questions and everything else: write through the{' '}
-            <a href="/find-a-fallen?subject=privacy" className="text-bridge underline">
+            <a href="/find-a-fallen?subject=privacy" className="text-ember underline">
               Find a Fallen
             </a>{' '}
             form. Every message is read and answered.

@@ -306,7 +306,7 @@ export default function EllaRae({ locale = 'en' }: { locale?: Locale }) {
                 <button
                   type="button"
                   onClick={() => setMessages([])}
-                  className="font-display text-[10px] tracking-[0.2em] uppercase text-bone/50 hover:text-glow px-2 py-1"
+                  className="font-display text-xs tracking-[0.2em] uppercase text-bone/70 hover:text-glow px-2 py-2"
                 >
                   {t.newChat}
                 </button>
@@ -408,7 +408,7 @@ export default function EllaRae({ locale = 'en' }: { locale?: Locale }) {
               {t.send}
             </button>
           </form>
-          <p className="px-5 pb-3 font-body text-[11px] text-bone/60">
+          <p className="px-5 pb-3 font-body text-xs text-bone/70">
             {t.footnote}{' '}<a href={t.privacyHref} className="underline">{t.privacy}</a>
           </p>
         </div>

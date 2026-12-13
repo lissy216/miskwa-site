@@ -75,7 +75,7 @@ export default function MoreBooks({ current, locale = 'en' }: { current: string;
                 />
               </div>
               {book.release && (
-                <p className="font-display text-[11px] tracking-[0.2em] uppercase text-glow/85 mb-2">
+                <p className="font-display text-xs tracking-[0.2em] uppercase text-glow/85 mb-2">
                   <span className="whitespace-nowrap">{t.fafDateLong}</span>
                 </p>
               )}

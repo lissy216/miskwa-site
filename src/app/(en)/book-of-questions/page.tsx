@@ -58,7 +58,7 @@ export default function BookOfQuestions() {
       <section className="bg-parchment py-section-sm md:py-section">
         <div className="section-container grid grid-cols-1 md:grid-cols-2 gap-12 lg:gap-20 items-center">
           <div>
-            <p className="font-display text-xs tracking-[0.25em] uppercase text-bridge mb-6">
+            <p className="font-display text-xs tracking-[0.25em] uppercase text-ember mb-6">
               For the Dark
             </p>
             <h1 className="font-serif text-display-sm md:text-display text-night mb-2">
@@ -119,7 +119,7 @@ export default function BookOfQuestions() {
               </p>
               <a
                 href="/wholesale"
-                className="font-display text-xs tracking-[0.2em] uppercase text-glow/85 hover:text-glow transition-colors mt-2 inline-block"
+                className="font-display text-xs tracking-[0.2em] uppercase text-ember hover:text-night transition-colors mt-2 inline-block py-2"
               >
                 Wholesale for 5+ copies &rarr;
               </a>
@@ -282,7 +282,7 @@ export default function BookOfQuestions() {
           <p className="font-serif italic text-body-lg text-night/75 mb-10">
             You do not have to be broken to need this. You only have to be honest.
           </p>
-          <div className="space-y-5 font-body text-body text-night/70 leading-relaxed">
+          <div className="space-y-5 max-w-[50ch] font-body text-body text-night/75 leading-relaxed">
             <p>
               This book was written for people who have grown tired of being told what their healing is supposed to look like.
             </p>

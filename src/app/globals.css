@@ -31,6 +31,9 @@
   --text-heading--letter-spacing: 0.04em;
   --text-subheading: 1.75rem;
   --text-subheading--line-height: 1.3;
+  /* Small labels: a touch above the default so caps stay legible on phones. */
+  --text-xs: 0.8125rem;
+  --text-xs--line-height: 1.5;
   --text-body-lg: 1.3125rem;
   --text-body-lg--line-height: 1.75;
   --text-body: 1.1875rem;
@@ -466,9 +469,15 @@
 @media (min-width: 768px) {
   .story .story-title { font-size: 2.1rem; }
 }
+/* On phones, a slightly smaller reading size gives each line more words. */
+@media (max-width: 639px) {
+  .story .story-p { font-size: 1.2rem; }
+}
 .story .story-p { color: var(--text); }
 .story .story-p strong { color: var(--accent); }
-.story .story-note { color: var(--text); opacity: 0.8; border-left: 1px solid rgba(224, 85, 58, 0.6); }
+/* Safety lines carry full weight: the most important words on a page should
+   never be the faintest. */
+.story .story-note { color: var(--text); border-left: 2px solid rgba(224, 85, 58, 0.9); }
 .story .story-door { color: var(--accent); border-color: color-mix(in srgb, var(--accent) 45%, transparent); }
 .story .story-door:hover { color: #ffffff; border-color: #ffffff; }
 .story .story-alt {
@@ -527,6 +536,7 @@
 }
 .story[data-story='dawn'] .story-head {
   background:
+    radial-gradient(ellipse 70% 48% at 50% 50%, rgba(20, 10, 5, 0.72), transparent 78%),
     linear-gradient(180deg, rgba(20, 10, 5, 0.15), rgba(20, 10, 5, 0.55)),
     url('/images/all-healed.png') center 35% / cover no-repeat;
   min-height: 78vh;
@@ -539,6 +549,16 @@
 }
 .story[data-story='dawn'] .story-p,
 .story[data-story='dawn'] .story-note { text-shadow: 0 1px 14px rgba(60, 25, 5, 0.55); }
+/* As the dawn brightens, the words keep a soft pool of dusk behind them so
+   they stay readable on the gold. Its edges feather into the light. */
+.story[data-story='dawn'] .story-part {
+  background: radial-gradient(ellipse 75% 85% at 50% 50%, rgba(42, 20, 6, 0.6) 60%, rgba(42, 20, 6, 0) 100%);
+}
+@media (max-width: 767px) {
+  .story[data-story='dawn'] .story-part {
+    background: radial-gradient(ellipse 140% 90% at 50% 50%, rgba(42, 20, 6, 0.6) 60%, rgba(42, 20, 6, 0) 100%);
+  }
+}
 
 /* Lineage, circles and contact: a steady hearth, the same on every visit. */
 .story[data-story='hearth'] {

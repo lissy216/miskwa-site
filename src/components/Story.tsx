@@ -134,7 +134,7 @@ export default function Story({ page }: { page: StoryPage }) {
             {(part.numeral || part.title) && (
               <div className="mb-8 text-center">
                 {part.numeral && (
-                  <p className="story-numeral font-display tracking-[0.3em]">{part.numeral}</p>
+                  <p className="story-numeral font-display tracking-[0.06em]">{part.numeral}</p>
                 )}
                 {part.title && (
                   <h2 className="story-title font-serif italic normal-case tracking-normal mt-3">{part.title}</h2>
@@ -151,7 +151,7 @@ export default function Story({ page }: { page: StoryPage }) {
                   )
                 if (b.kind === 'note')
                   return (
-                    <p key={j} className="story-note font-body italic text-caption pl-5">
+                    <p key={j} className="story-note font-body text-body pl-5">
                       {inline(b.text)}
                     </p>
                   )

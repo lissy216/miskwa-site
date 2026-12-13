@@ -538,7 +538,12 @@
   background:
     radial-gradient(ellipse 70% 48% at 50% 50%, rgba(20, 10, 5, 0.72), transparent 78%),
     linear-gradient(180deg, rgba(20, 10, 5, 0.15), rgba(20, 10, 5, 0.55)),
-    url('/images/all-healed.png') center 35% / cover no-repeat;
+    url('/images/all-healed.webp') center 35% / cover no-repeat;
+  /* The artwork as AVIF where supported (about 115 KB, down from a 3.4 MB PNG). */
+  background-image:
+    radial-gradient(ellipse 70% 48% at 50% 50%, rgba(20, 10, 5, 0.72), transparent 78%),
+    linear-gradient(180deg, rgba(20, 10, 5, 0.15), rgba(20, 10, 5, 0.55)),
+    image-set(url('/images/all-healed.avif') type('image/avif'), url('/images/all-healed.webp') type('image/webp'));
   min-height: 78vh;
 }
 .story[data-story='dawn'] .story-h1 {

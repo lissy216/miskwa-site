@@ -81,13 +81,13 @@ export default function Wholesale() {
             <table className="w-full border-collapse">
               <thead>
                 <tr className="border-b border-night/20">
-                  <th className="text-left py-4 pr-4 font-display text-xs tracking-[0.15em] uppercase text-night/75">
+                  <th className="text-left py-4 pr-2 sm:pr-4 font-display text-xs tracking-[0.06em] sm:tracking-[0.15em] uppercase text-night/75">
                     Title
                   </th>
-                  <th className="text-right py-4 px-4 font-display text-xs tracking-[0.15em] uppercase text-night/75">
+                  <th className="text-right py-4 px-2 sm:px-4 font-display text-xs tracking-[0.06em] sm:tracking-[0.15em] uppercase text-night/75">
                     Retail
                   </th>
-                  <th className="text-right py-4 pl-4 font-display text-xs tracking-[0.15em] uppercase text-night/75">
+                  <th className="text-right py-4 pl-2 sm:pl-4 font-display text-xs tracking-[0.06em] sm:tracking-[0.15em] uppercase text-night/75">
                     Wholesale
                   </th>
                 </tr>
@@ -95,14 +95,14 @@ export default function Wholesale() {
               <tbody>
                 {books.map((b) => (
                   <tr key={b.title} className="border-b border-night/10">
-                    <td className="py-5 pr-4">
+                    <td className="py-5 pr-2 sm:pr-4">
                       <p className="font-serif text-body-lg text-night">{b.title}</p>
                       <p className="font-serif italic text-body text-night/75">{b.subtitle}</p>
                     </td>
-                    <td className="py-5 px-4 text-right font-body text-body text-night/75">
+                    <td className="py-5 px-2 sm:px-4 text-right font-body text-body text-night/75">
                       {fmt(b.retail)}
                     </td>
-                    <td className="py-5 pl-4 text-right font-body text-body-lg text-night font-semibold">
+                    <td className="py-5 pl-2 sm:pl-4 text-right font-body text-body-lg text-night font-semibold">
                       {fmt(b.wholesale)}
                     </td>
                   </tr>

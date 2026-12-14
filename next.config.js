@@ -1,5 +1,10 @@
 /** @type {import('next').NextConfig} */
 const nextConfig = {
+  // A full-frame 404 (menu, footer, copyright) for addresses that match no page.
+  experimental: {
+    globalNotFound: true,
+  },
+
   images: {
     remotePatterns: [
       {

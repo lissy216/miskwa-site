@@ -6,7 +6,7 @@ import { usePathname } from 'next/navigation'
 import { CHAPTERS, DOORS } from '@/content/storybook'
 
 // The storybook's header: the name on the left, and on the right Find a Fallen
-// and a Contents button. Contents opens the whole book: the five chapters in
+// (wider screens), the Bookstore, and a Contents button. Contents opens the whole book: the five chapters in
 // reading order, the doors that open from the story, and the practical pages.
 
 const PRACTICAL = [
@@ -51,22 +51,29 @@ export default function Navigation() {
     <>
     <nav className="fixed top-0 left-0 right-0 z-50 bg-night/70 backdrop-blur-md border-b border-ash/30">
       <div className="section-container flex items-center justify-between h-16 md:h-20">
-        <Link href="/" className="font-display text-base md:text-lg tracking-[0.25em] uppercase text-bone">
+        <Link href="/" className="font-display text-xs min-[360px]:text-sm sm:text-base md:text-lg tracking-[0.12em] min-[360px]:tracking-[0.18em] sm:tracking-[0.25em] uppercase text-bone">
           Miskwa Kimiwan
         </Link>
-        <div className="flex items-center gap-6 md:gap-10">
+        <div className="flex items-center gap-4 sm:gap-6 md:gap-10">
           <Link
             href="/find-a-fallen"
-            className="hidden sm:inline-block py-2 font-display text-xs md:text-sm tracking-[0.25em] uppercase text-bone/70 hover:text-bone"
+            className="hidden md:inline-block py-2 font-display text-xs md:text-sm tracking-[0.25em] uppercase text-bone/70 hover:text-bone"
           >
             Find a Fallen
+          </Link>
+          <Link
+            href="/bookstore"
+            aria-current={pathname === '/bookstore' ? 'page' : undefined}
+            className={`hidden min-[360px]:inline-block py-2 font-display text-xs md:text-sm tracking-[0.15em] sm:tracking-[0.25em] uppercase ${pathname === '/bookstore' ? 'text-glow' : 'text-bone/70 hover:text-bone'}`}
+          >
+            Bookstore
           </Link>
           <button
             type="button"
             onClick={() => setOpen(true)}
             aria-haspopup="dialog"
             aria-expanded={open}
-            className="font-display text-xs md:text-sm tracking-[0.25em] uppercase text-glow border border-glow/50 px-3 py-1.5 hover:bg-glow/10"
+            className="font-display text-xs md:text-sm tracking-[0.15em] sm:tracking-[0.25em] uppercase text-glow border border-glow/50 px-2.5 sm:px-3 py-1.5 hover:bg-glow/10"
           >
             Contents
           </button>

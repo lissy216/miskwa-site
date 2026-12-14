@@ -76,7 +76,7 @@ export default function MoreBooks({ current, locale = 'en' }: { current: string;
               </div>
               {book.release && (
                 <p className="font-display text-xs tracking-[0.2em] uppercase text-glow/85 mb-2">
-                  <span className="whitespace-nowrap">{t.fafDateLong}</span>
+                  <span className="min-[360px]:whitespace-nowrap">{t.fafDateLong}</span>
                 </p>
               )}
               {/* A hyphen in a title is deliberate (The Re-Membering) and must never

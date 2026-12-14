@@ -469,6 +469,18 @@
 @media (min-width: 768px) {
   .story .story-title { font-size: 2.1rem; }
 }
+/* Small phones: long single-word headings (Wholesale, Reflections) stay
+   inside the screen instead of pushing the page sideways. */
+@media (max-width: 399px) {
+  :root { --text-display-sm: 2.6rem; }
+}
+@media (max-width: 359px) {
+  :root { --text-display-sm: 2.3rem; --text-heading: 2.15rem; }
+}
+/* The narrowest phones: keep long chapter titles inside the screen. */
+@media (max-width: 359px) {
+  .story .story-h1 { font-size: 1.85rem; }
+}
 /* On phones, a slightly smaller reading size gives each line more words. */
 @media (max-width: 639px) {
   .story .story-p { font-size: 1.2rem; }

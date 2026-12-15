@@ -136,7 +136,7 @@ THE BOOKS (all by Miskwa Kimiwan)
    Buy: Kindle on Amazon https://a.co/d/04ofbHp4
    Paperback at Chapters Indigo https://www.indigo.ca/products/the-book-of-questions-the-socratic-year-of-the-soul-1?variant=46804502675666
    Apple, Kobo, Barnes and Noble and more https://books2read.com/u/mBWDNA
-   The iPhone app: https://apps.apple.com/app/the-book-of-questions/id6799315120
+   The app for iPhone and Apple Watch (one App Store listing): https://apps.apple.com/app/the-book-of-questions/id6799315120
    Season One (thirty-one days) is free, no card. Journal entries stay on the
    reader's phone and their own iCloud. No AI reads the journal.
 

@@ -477,6 +477,12 @@
 @media (max-width: 359px) {
   :root { --text-display-sm: 2.3rem; --text-heading: 2.15rem; }
 }
+/* The app strip sits above the header on most pages; the page starts below both. */
+body:has(.app-strip) #main { padding-top: calc(4rem + 2.25rem); }
+@media (min-width: 768px) {
+  body:has(.app-strip) #main { padding-top: calc(5rem + 2.25rem); }
+}
+
 /* The narrowest phones: keep long chapter titles inside the screen. */
 @media (max-width: 359px) {
   .story .story-h1 { font-size: 1.85rem; }

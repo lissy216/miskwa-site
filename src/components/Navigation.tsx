@@ -4,6 +4,7 @@ import { useEffect, useState } from 'react'
 import Link from 'next/link'
 import { usePathname } from 'next/navigation'
 import { CHAPTERS, DOORS } from '@/content/storybook'
+import AppStrip from '@/components/AppStrip'
 
 // The storybook's header: the name on the left, and on the right Find a Fallen
 // (wider screens), the Bookstore, and a Contents button. Contents opens the whole book: the five chapters in
@@ -50,6 +51,7 @@ export default function Navigation() {
   return (
     <>
     <nav className="fixed top-0 left-0 right-0 z-50 bg-night/70 backdrop-blur-md border-b border-ash/30">
+      <AppStrip />
       <div className="section-container flex items-center justify-between h-16 md:h-20">
         <Link href="/" className="font-display text-xs min-[360px]:text-sm sm:text-base md:text-lg tracking-[0.12em] min-[360px]:tracking-[0.18em] sm:tracking-[0.25em] uppercase text-bone">
           Miskwa Kimiwan

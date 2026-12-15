@@ -88,7 +88,7 @@ export default function BookOfQuestions() {
                 rel="noopener noreferrer"
                 className="btn-light inline-flex items-center gap-3 w-fit"
               >
-                The App for iPhone, Season One Free
+                The App for iPhone and Apple Watch, Season One Free
               </a>
               <a
                 href="https://a.co/d/04ofbHp4"
@@ -174,7 +174,7 @@ export default function BookOfQuestions() {
               Download on the App Store
             </a>
             <p className="font-serif italic text-caption text-bone/60 mt-4">
-              Free to begin &middot; For iPhone
+              Free to begin &middot; For iPhone and Apple Watch
             </p>
           </div>
         </div>

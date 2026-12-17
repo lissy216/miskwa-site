@@ -1,25 +1,13 @@
 import type { Metadata } from 'next'
 import { alternates } from '@/lib/i18n'
+import { H2, P, LI } from '@/components/PrivacyText'
+import { CURRENT_DATE } from '@/content/privacy-archive'
 
 export const metadata: Metadata = {
   alternates: alternates('en', '/privacy'),
   title: 'Privacy Policy',
   description:
     'Privacy policy for The Book of Questions app and MiskwaKimiwan.com. Your journal stays on your device. No accounts, no analytics, no tracking. The website receives only what you choose to send.',
-}
-
-const EFFECTIVE_DATE = 'December 16, 2026'
-
-function H2({ children }: { children: React.ReactNode }) {
-  return <h2 className="font-serif text-heading text-night mt-12 mb-4">{children}</h2>
-}
-
-function P({ children }: { children: React.ReactNode }) {
-  return <p className="max-w-[50ch] font-body text-body text-night/75 leading-relaxed mb-4">{children}</p>
-}
-
-function LI({ children }: { children: React.ReactNode }) {
-  return <li className="max-w-[48ch] font-body text-body text-night/75 leading-relaxed mb-3">{children}</li>
 }
 
 export default function Privacy() {
@@ -34,7 +22,7 @@ export default function Privacy() {
             Your journal is yours.
           </h1>
           <p className="font-body text-body text-night/70 mb-2">
-            Effective date: {EFFECTIVE_DATE}
+            Effective date: {CURRENT_DATE}
           </p>
           <p className="font-body text-body text-night/70">
             Covers: The Book of Questions: The Socratic Year of the Soul (iOS and
@@ -264,7 +252,7 @@ export default function Privacy() {
             work along those lines. For the app, every one of those rights is
             already in your hands: your journal is on your device, export gives you
             a complete copy on demand, and deletion is yours alone to perform.
-            For the app, there is nothing on our side to request deletion of. For
+            The app leaves nothing on our side to delete. For
             messages and release sign-ups you send us, the rights are ordinary ones and we honour them. In
             Quebec, the CEO of The 8th Fire, Inc. is the person in charge of the
             protection of personal information. If you are in Canada and unsatisfied with how we
@@ -352,7 +340,11 @@ export default function Privacy() {
             when. If a change is material, affecting what is collected, where your
             writing goes, or who can reach it, the app will tell you before the
             change takes effect. No change will ever apply backwards to reduce the
-            privacy of what you have already written.
+            privacy of what you have already written.{' '}
+            <a href="/privacy/archive" className="text-ember underline">
+              Read the earlier versions
+            </a>
+            .
           </P>
 
           <H2>Contact</H2>

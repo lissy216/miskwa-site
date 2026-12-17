@@ -17,9 +17,9 @@ export const metadata: Metadata = {
       'Not a tale of easy redemption. A field guide for walking through darkness with dignity.',
     images: [
       {
-        url: '/images/red-rain-front-cover.png',
-        width: 402,
-        height: 611,
+        url: '/images/red-rain-front.jpg',
+        width: 683,
+        height: 1024,
         alt: 'Red Rain: A Soul Shattered, Front Cover',
       },
     ],
@@ -29,7 +29,7 @@ export const metadata: Metadata = {
     title: 'Red Rain: A Soul Shattered',
     description:
       'Not a tale of easy redemption. A field guide for walking through darkness with dignity.',
-    images: ['/images/red-rain-front-cover.png'],
+    images: ['/images/red-rain-front.jpg'],
   },
 }
 
@@ -110,7 +110,7 @@ export default function RedRain() {
           <div className="order-1 md:order-2 flex justify-center">
             <div className="relative w-72 md:w-80 lg:w-96 aspect-2/3 rounded-sm overflow-hidden shadow-2xl">
               <Image
-                src="/images/red-rain-front-cover.png"
+                src="/images/red-rain-front.jpg"
                 alt="Red Rain: A Soul Shattered - Front Cover"
                 fill
                 className="object-cover"

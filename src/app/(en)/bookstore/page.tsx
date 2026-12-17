@@ -42,7 +42,7 @@ const books: Book[] = [
     slug: '/red-rain',
     title: 'Red Rain',
     subtitle: 'A Soul Shattered',
-    cover: '/images/red-rain-front-cover.png',
+    cover: '/images/red-rain-front.jpg',
     chapter: 'For the Fall',
     blurb:
       'A life told from the bottom of the fall, without polish and without pretending. Not a tale of easy redemption. A field guide for walking through darkness with dignity.',

@@ -38,7 +38,7 @@ const books: Book[] = [
     slug: '/red-rain',
     title: 'Red Rain',
     subtitle: 'A Soul Shattered',
-    cover: '/images/red-rain-cover.png',
+    cover: '/images/red-rain-front-cover.png',
   },
   {
     slug: '/book-of-questions',

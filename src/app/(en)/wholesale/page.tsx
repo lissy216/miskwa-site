@@ -147,7 +147,8 @@ export default function Wholesale() {
             Explore the books
           </p>
           <div className="flex flex-wrap gap-4 justify-center">
-            <Link href="/the-signal" className="btn-primary">The Signal</Link>
+            <Link href="/the-re-membering" className="btn-primary">The Re-Membering</Link>
+            <Link href="/the-signal" className="btn-primary border-bone/30 hover:border-bone hover:bg-bone hover:text-night">The Signal</Link>
             <Link href="/red-rain" className="btn-primary border-bone/30 hover:border-bone hover:bg-bone hover:text-night">Red Rain</Link>
             <Link href="/book-of-questions" className="btn-primary border-bone/30 hover:border-bone hover:bg-bone hover:text-night">The Book of Questions</Link>
           </div>

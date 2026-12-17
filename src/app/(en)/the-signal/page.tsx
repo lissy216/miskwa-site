@@ -103,12 +103,12 @@ export default function TheSignal() {
                 Paperback and Ebook, on Amazon
               </a>
               <a
-                href="https://books.by/miskwa-kimiwan/the-signal"
+                href="https://bookspace.com/miskwa-kimiwan/the-signal"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="btn-primary border-bone/30 hover:border-bone hover:bg-bone hover:text-night inline-flex items-center gap-3 w-fit"
               >
-                Buy on Books.by
+                Buy on BookSpace
               </a>
               <a
                 href="https://books2read.com/u/4NMJaz"
@@ -132,12 +132,12 @@ export default function TheSignal() {
 
           {/* Book Cover */}
           <div className="order-1 md:order-2 flex justify-center">
-            <div className="relative w-64 md:w-72 lg:w-80 aspect-2/3 bg-black rounded-sm overflow-hidden shadow-2xl">
+            <div className="relative w-64 md:w-72 lg:w-80 aspect-[5/8] rounded-sm overflow-hidden shadow-2xl">
               <Image
                 src="/images/the-signal-cover.jpg"
                 alt="The Signal: Why Life and People Keep Happening to You - Front Cover"
                 fill
-                className="object-contain"
+                className="object-cover"
                 priority
                 sizes="(max-width: 768px) 256px, (max-width: 1024px) 288px, 320px"
               />
@@ -314,12 +314,12 @@ export default function TheSignal() {
               Paperback and Ebook, on Amazon
             </a>
             <a
-              href="https://books.by/miskwa-kimiwan/the-signal"
+              href="https://bookspace.com/miskwa-kimiwan/the-signal"
               target="_blank"
               rel="noopener noreferrer"
               className="btn-primary border-bone/30 hover:border-bone hover:bg-bone hover:text-night inline-flex items-center gap-3 w-fit"
             >
-              Buy on Books.by
+              Buy on BookSpace
             </a>
             <a
               href="https://books2read.com/u/4NMJaz"

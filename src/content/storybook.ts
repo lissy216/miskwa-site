@@ -7,6 +7,7 @@
 //   *words*                italic        **words**  bold
 //   -> [Label](/path)      a door: a quiet button to another page
 //   !! words               a small note set apart (used for safety lines)
+//   [words](tel:988)       inside a line: a number to tap, to call (tel:) or text (sms:)
 //
 // Voice rules hold everywhere: no em dashes, no contractions in prose,
 // Canadian spelling, and examples kept general so every reader can find
@@ -96,7 +97,7 @@ If you have no one tonight, you are not as alone as it feels.
 
 -> [Find a Fallen](/find-a-fallen)
 
-!! If you are in danger right now, please call your local emergency number.
+!! If you are in danger right now, please call your local emergency number. If you are thinking about ending your life, and you are in Canada or the United States, you can [call 988](tel:988) or [text 988](sms:988), at any hour.
 
 ### IX. Turn the Page
 
@@ -228,7 +229,7 @@ The nights when the house is too quiet and your thoughts are too loud. When you 
 
 If you are in that night right now, I will not look away from it, and I am asking you not to sit in it alone.
 
-!! If you are thinking about ending your life, or you are in danger, please call your local emergency number or a crisis line where you live, right now. You deserve a living voice on the other end tonight.
+!! If you are thinking about ending your life, or you are in danger, please call your local emergency number or a crisis line where you live, right now. You deserve a living voice on the other end tonight. In Canada or the United States, [call 988](tel:988) or [text 988](sms:988), at any hour.
 
 ### V.
 
@@ -863,6 +864,8 @@ You do not need a reason, a plan, or the right words. You do not need to know wh
 
 Someone who has been in the dark will read what you send, and will write back.
 
+!! If you are in danger tonight, please do not wait for our reply. In Canada or the United States, [call 988](tel:988) or [text 988](sms:988), at any hour. Anywhere else, call your local emergency number.
+
 [[form]]
 
 ### III. If You Are in Danger Tonight
@@ -870,6 +873,8 @@ Someone who has been in the dark will read what you send, and will write back.
 A message here cannot reach you as fast as you may need tonight.
 
 If you are thinking about ending your life, or you are in danger right now, please call your local emergency number or a crisis line where you live. You deserve a living voice on the other end, right now.
+
+!! In Canada or the United States, [call 988](tel:988) or [text 988](sms:988), at any hour.
 
 And when you are through the night, we will still be here.
 

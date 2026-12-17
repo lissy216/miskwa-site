@@ -5,10 +5,10 @@ export const metadata: Metadata = {
   alternates: alternates('en', '/privacy'),
   title: 'Privacy Policy',
   description:
-    'Privacy policy for The Book of Questions app and MiskwaKimiwan.com. Your journal stays on your device. No accounts, no analytics, no tracking, nothing collected.',
+    'Privacy policy for The Book of Questions app and MiskwaKimiwan.com. Your journal stays on your device. No accounts, no analytics, no tracking. The website receives only what you choose to send.',
 }
 
-const EFFECTIVE_DATE = 'December 4, 2026'
+const EFFECTIVE_DATE = 'December 16, 2026'
 
 function H2({ children }: { children: React.ReactNode }) {
   return <h2 className="font-serif text-heading text-night mt-12 mb-4">{children}</h2>
@@ -212,8 +212,10 @@ export default function Privacy() {
 
           <H2>When you contact us</H2>
           <P>
-            A message is the one place we receive information about you, and only
-            because you chose to send it. Messages sent through the{' '}
+            There are two places on this website where we receive information about
+            you, and only because you chose to send it: a message through the contact
+            form, and the release notice described above under Ella Rae. The website
+            uses no analytics and no tracking cookies. Messages sent through the{' '}
             <a href="/find-a-fallen" className="text-ember underline">
               Find a Fallen
             </a>{' '}
@@ -262,8 +264,8 @@ export default function Privacy() {
             work along those lines. For the app, every one of those rights is
             already in your hands: your journal is on your device, export gives you
             a complete copy on demand, and deletion is yours alone to perform.
-            There is nothing on our side to request deletion of. For messages
-            you send us, the rights are ordinary ones and we honour them. In
+            For the app, there is nothing on our side to request deletion of. For
+            messages and release sign-ups you send us, the rights are ordinary ones and we honour them. In
             Quebec, the CEO of The 8th Fire, Inc. is the person in charge of the
             protection of personal information. If you are in Canada and unsatisfied with how we
             handled a request, you may complain to the Office of the Privacy
@@ -326,7 +328,7 @@ export default function Privacy() {
             bookseller’s site, which operates under its own privacy policy from
             that point. We receive no referral fee and no data back from that link.
             It is there because the book exists. No analytics provider, advertising
-            network, or data broker is involved in the app.
+            network, or data broker is involved in the app or on this website.
           </P>
 
           <H2>Children</H2>

@@ -4,7 +4,7 @@ Place the following images in this folder (public/images/). The filenames must m
 
 ## Required Images
 
-1. **red-rain-cover.png** - Red Rain front book cover
+1. **red-rain-front-cover.png** - Red Rain front book cover (red-rain-cover.png is the older file with print trim marks)
    Source: Use your existing Red Rain front cover image
 
 2. **red-rain-bg.jpg** - Red Rain artwork for hero background (dark, atmospheric)

@@ -100,7 +100,7 @@ THE BOOKS (all by Miskwa Kimiwan)
    neuroscience, epigenetics and heart-brain research. Eighteen chapters of
    teaching, felt-sense practice and honest accounting of what the work costs.
    Buy: Amazon https://a.co/d/020dzwrJ
-   Books.by https://books.by/miskwa-kimiwan/the-signal
+   BookSpace https://bookspace.com/miskwa-kimiwan/the-signal
    Apple, Kobo, Barnes and Noble and more https://books2read.com/u/4NMJaz
 
 4. Red Rain: A Soul Shattered

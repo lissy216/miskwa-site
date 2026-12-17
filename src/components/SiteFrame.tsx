@@ -2,8 +2,6 @@ import { Cinzel, Lora, Crimson_Pro } from 'next/font/google'
 import Navigation from '@/components/Navigation'
 import Footer from '@/components/Footer'
 import EllaRae from '@/components/EllaRae'
-import { Analytics } from '@vercel/analytics/next'
-import { SpeedInsights } from '@vercel/speed-insights/next'
 import type { Locale } from '@/lib/i18n'
 import '@/app/globals.css'
 
@@ -50,13 +48,11 @@ export default function SiteFrame({
           {{ en: 'Skip to content', es: 'Ir al contenido', fr: 'Aller au contenu', de: 'Zum Inhalt springen' }[locale]}
         </a>
         <Navigation />
-        <main id="main" className="flex-1 pt-16 md:pt-20">
+        <main id="main" className="flex-1 pt-[5.5rem] md:pt-20">
           {children}
         </main>
         <Footer locale={locale} />
         <EllaRae locale={locale} />
-        <Analytics />
-        <SpeedInsights />
       </body>
     </html>
   )

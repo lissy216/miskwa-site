@@ -29,7 +29,7 @@ Timing (when needed):
 Notes:`
 
 const field =
-  'w-full bg-charcoal border border-ash/60 text-bone font-body text-body px-4 py-3 rounded-sm focus:outline-none focus:border-glow/70'
+  'w-full bg-charcoal border border-bone/50 text-bone font-body text-body px-4 py-3 rounded-sm focus:outline-none focus:border-glow/70'
 const label = 'block font-display text-xs tracking-[0.2em] uppercase text-bone/70 mb-2'
 
 export default function FindAFallenForm() {
@@ -107,7 +107,7 @@ export default function FindAFallenForm() {
         <label htmlFor="ff-website">Website</label>
         <input id="ff-website" tabIndex={-1} autoComplete="off" value={website} onChange={(e) => setWebsite(e.target.value)} />
       </div>
-      {status === 'error' && <p className="font-body text-caption text-heartfire" role="alert">{error}</p>}
+      {status === 'error' && <p className="font-body text-caption text-[#f59a6b]" role="alert">{error}</p>}
       <button
         type="submit"
         disabled={status === 'sending'}

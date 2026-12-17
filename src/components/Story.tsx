@@ -41,16 +41,26 @@ function parse(body: string): Part[] {
   return parts
 }
 
-// *italic* and **bold**, nothing else.
+// *italic*, **bold**, and [words](tel:...) or [words](sms:...) to call or text.
 function inline(text: string) {
   const out: React.ReactNode[] = []
-  const re = /(\*\*(.+?)\*\*|\*(.+?)\*)/g
+  const re = /(\*\*(.+?)\*\*|\*(.+?)\*|\[([^\]]+)\]\(((?:tel|sms):\d+)\))/g
   let last = 0
   let m: RegExpExecArray | null
   let i = 0
   while ((m = re.exec(text))) {
     if (m.index > last) out.push(text.slice(last, m.index))
     if (m[2]) out.push(<strong key={i++} className="font-semibold text-bone">{m[2]}</strong>)
+    else if (m[5])
+      out.push(
+        <a
+          key={i++}
+          href={m[5]}
+          className="inline-block py-0.5 whitespace-nowrap font-semibold text-glow underline underline-offset-4 hover:text-bone"
+        >
+          {m[4]}
+        </a>,
+      )
     else out.push(<em key={i++}>{m[3]}</em>)
     last = m.index + m[0].length
   }

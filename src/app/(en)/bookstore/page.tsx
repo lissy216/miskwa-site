@@ -42,7 +42,7 @@ const books: Book[] = [
     slug: '/red-rain',
     title: 'Red Rain',
     subtitle: 'A Soul Shattered',
-    cover: '/images/red-rain-cover.png',
+    cover: '/images/red-rain-front-cover.png',
     chapter: 'For the Fall',
     blurb:
       'A life told from the bottom of the fall, without polish and without pretending. Not a tale of easy redemption. A field guide for walking through darkness with dignity.',
@@ -86,7 +86,7 @@ const books: Book[] = [
       'The same kind of person. The same kind of night. The same ending, again. You are broadcasting something right now, and it has been quietly assembling your life around you.',
     retailers: [
       { label: 'Amazon, paperback and ebook', href: 'https://a.co/d/020dzwrJ', primary: true },
-      { label: 'Books.by', href: 'https://books.by/miskwa-kimiwan/the-signal' },
+      { label: 'BookSpace', href: 'https://bookspace.com/miskwa-kimiwan/the-signal' },
       { label: 'Apple, Kobo, Barnes and Noble', href: 'https://books2read.com/u/4NMJaz' },
     ],
   },
@@ -231,7 +231,7 @@ export default function Bookstore() {
                 <p className="mt-6">
                   <Link
                     href={book.slug}
-                    className="font-display text-xs tracking-[0.2em] uppercase text-bridge hover:text-glow transition-colors"
+                    className="inline-block py-2 font-display text-xs tracking-[0.2em] uppercase text-bridge hover:text-glow transition-colors"
                   >
                     About this book &rarr;
                   </Link>

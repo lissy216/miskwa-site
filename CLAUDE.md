@@ -165,7 +165,7 @@ Source images are in the parent directory of this project. Map them by visual co
 - [ ] Replace Substack placeholder with actual URL when ready
 - [ ] Add favicon and OG image
 - [ ] Connect custom domain on Vercel
-- [ ] Set up analytics (Vercel Analytics or Plausible recommended over Google Analytics)
+- Analytics: none, by decision (Dec 16, 2026). The privacy page promises no analytics on the app or the website. Do not add any without changing that page first.
 
 ## Deployment
 

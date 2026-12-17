@@ -196,7 +196,7 @@ function ReleaseAlertForm({ t }: { t: (typeof COPY)[Locale] }) {
         autoComplete="email"
         value={email}
         onChange={(e) => setEmail(e.target.value)}
-        className="w-full bg-night border border-ash px-3 py-2 text-bone font-body text-base focus:outline-none focus:border-glow"
+        className="w-full bg-night border border-bone/50 px-3 py-2 text-bone font-body text-base focus:outline-none focus:border-glow"
       />
       <input
         type="text"
@@ -219,7 +219,7 @@ function ReleaseAlertForm({ t }: { t: (typeof COPY)[Locale] }) {
           {t.alertConsent}{' '}<a href={t.privacyHref.split('#')[0]} className="underline text-glow">{t.alertPolicy}</a>.
         </span>
       </label>
-      {error && <p className="text-caption text-heartfire">{error}</p>}
+      {error && <p className="text-caption text-[#f59a6b]">{error}</p>}
       <button
         type="submit"
         disabled={state === 'sending'}
@@ -275,10 +275,12 @@ export default function EllaRae({ locale = 'en' }: { locale?: Locale }) {
           type="button"
           onClick={() => setOpen(true)}
           aria-haspopup="dialog"
-          className="fixed bottom-4 right-4 md:bottom-6 md:right-6 z-50 flex items-center gap-3 bg-charcoal/95 border border-glow/60 px-4 py-3 text-left shadow-lg shadow-black/50 hover:border-glow transition-colors"
+          aria-label={`Ella Rae, ${t.role}`}
+          className="fixed bottom-4 right-4 md:bottom-6 md:right-6 z-50 flex items-center justify-center gap-3 bg-charcoal/95 border border-glow/60 w-12 h-12 lg:w-auto lg:h-auto lg:px-4 lg:py-3 text-left shadow-lg shadow-black/50 hover:border-glow transition-colors"
         >
           <span aria-hidden className="text-glow text-lg leading-none">&#10022;</span>
-          <span className="flex flex-col">
+          {/* Phones and tablets show the star alone, so the button does not cover the story. */}
+          <span className="hidden lg:flex flex-col">
             <span className="font-display text-sm tracking-[0.18em] uppercase text-bone">Ella Rae</span>
             <span className="font-body text-xs text-bone/60">{t.role}</span>
           </span>
@@ -368,7 +370,7 @@ export default function EllaRae({ locale = 'en' }: { locale?: Locale }) {
 
             {status === 'submitted' && <p className="text-bone/50 italic">{t.writing}&hellip;</p>}
             {error && (
-              <p className="text-caption text-heartfire">
+              <p className="text-caption text-[#f59a6b]">
                 {t.error}
               </p>
             )}
@@ -398,7 +400,7 @@ export default function EllaRae({ locale = 'en' }: { locale?: Locale }) {
                 }
               }}
               placeholder={t.placeholder}
-              className="flex-1 resize-none bg-night border border-ash px-3 py-2 text-bone font-body text-base placeholder:text-bone/50 focus:outline-none focus:border-glow max-h-32"
+              className="flex-1 resize-none bg-night border border-bone/50 px-3 py-2 text-bone font-body text-base placeholder:text-bone/50 focus:outline-none focus:border-glow max-h-32"
             />
             <button
               type="submit"

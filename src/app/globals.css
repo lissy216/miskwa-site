@@ -478,7 +478,7 @@
   :root { --text-display-sm: 2.3rem; --text-heading: 2.15rem; }
 }
 /* The app strip sits above the header on most pages; the page starts below both. */
-body:has(.app-strip) #main { padding-top: calc(4rem + 2.25rem); }
+body:has(.app-strip) #main { padding-top: calc(5.5rem + 2.25rem); }
 @media (min-width: 768px) {
   body:has(.app-strip) #main { padding-top: calc(5rem + 2.25rem); }
 }

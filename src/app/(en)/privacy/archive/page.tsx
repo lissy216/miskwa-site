@@ -24,6 +24,10 @@ export default function PrivacyArchive() {
             Read the current policy
           </Link>
         </P>
+        <P>
+          Until December 16, 2026, this website used two Vercel tools that counted visits and measured
+          page speed. Earlier versions did not name them. They have been removed.
+        </P>
         <div className="divider-cool my-8" />
         <ul className="space-y-8">
           {PRIVACY_ARCHIVE.map((v) => (

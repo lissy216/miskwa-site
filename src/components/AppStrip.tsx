@@ -5,12 +5,9 @@ import { usePathname } from 'next/navigation'
 // A quiet line above the header on every page except Find a Fallen, pointing
 // to The Book of Questions app. One App Store listing carries both the iPhone
 // and the Apple Watch app.
-//
-// When the Android app is approved, put its Google Play address in
-// GOOGLE_PLAY_URL and a "Google Play" link appears beside the App Store one.
 
 export const APP_STORE_URL = 'https://apps.apple.com/app/the-book-of-questions/id6799315120'
-export const GOOGLE_PLAY_URL = ''
+export const GOOGLE_PLAY_URL = 'https://play.google.com/store/apps/details?id=com.miskwakimiwan.bookofquestions'
 
 const HIDDEN_ON = ['/find-a-fallen']
 
@@ -27,7 +24,7 @@ export default function AppStrip() {
         <p className="font-body text-caption text-bone/85 leading-none">
           <span className="sm:hidden">The Book of Questions app</span>
           <span className="hidden sm:inline">
-            The Book of Questions app for iPhone and Apple Watch
+            The Book of Questions app for iPhone, Apple Watch and Android
             <span className="hidden md:inline"> &middot; Season One is free</span>
           </span>
         </p>

@@ -8,7 +8,7 @@ import { alternates } from '@/lib/i18n'
 export const metadata: Metadata = {
   alternates: alternates('en', '/book-of-questions'),
   title: 'The Book of Questions: The Socratic Year of the Soul',
-  description: '372 questions. Twelve months of territory. One full year of learning to trust what is already alive in you. In paperback, ebook, and as an iPhone app, with Season One free.',
+  description: '372 questions. Twelve months of territory. One full year of learning to trust what is already alive in you. In paperback, ebook, and as an app for iPhone and Android, with Season One free.',
   openGraph: {
     type: 'book',
     url: 'https://www.miskwakimiwan.com/book-of-questions',
@@ -91,6 +91,14 @@ export default function BookOfQuestions() {
                 The App for iPhone and Apple Watch, Season One Free
               </a>
               <a
+                href="https://play.google.com/store/apps/details?id=com.miskwakimiwan.bookofquestions"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="btn-light inline-flex items-center gap-3 w-fit"
+              >
+                The App for Android, Season One Free
+              </a>
+              <a
                 href="https://a.co/d/04ofbHp4"
                 target="_blank"
                 rel="noopener noreferrer"
@@ -148,33 +156,43 @@ export default function BookOfQuestions() {
       <section className="mood-shadow py-section-sm md:py-section">
         <div className="section-narrow">
           <p className="font-display text-xs tracking-[0.25em] uppercase text-glow/80 mb-4">
-            Now on iPhone
+            Now on iPhone and Android
           </p>
           <h2 className="font-serif text-heading text-bone mb-10">
             The Year, In Your Pocket
           </h2>
           <div className="space-y-6 font-body text-body-lg text-bone/70 leading-relaxed">
             <p>
-              The full year now lives as an app. Each dawn, the day&rsquo;s question is waiting: on your home screen, on your lock screen, before you open anything else. Read it in the morning. Let it walk with you. In the evening, write. Even one honest sentence counts, and it saves by itself.
+              The full year now lives as an app. Each dawn, the day&rsquo;s question is waiting: in your morning reminder, on your home screen and lock screen on iPhone, on your wrist if you wear an Apple Watch, before you open anything else. Read it in the morning. Let it walk with you. In the evening, write. Even one honest sentence counts, and it saves by itself.
             </p>
             <p>
-              When a season closes, the Mirror reflects your own words back to you. No AI reads your journal. No summary is written by a machine. Everything you write lives on your phone and in your own iCloud. There is no server of ours for it to go to. No accounts, no analytics, no ads.
+              When a season closes, the Mirror reflects your own words back to you. No AI reads your journal. No summary is written by a machine. Everything you write lives on your phone and in your own backup. There is no server of ours for it to go to. No accounts, no analytics, no ads.
             </p>
             <p>
               Season One, thirty-one days and your first Mirror, is free. No card, no clock. The paperback and the app are two doors into the same year.
             </p>
           </div>
           <div className="mt-10">
-            <a
-              href="https://apps.apple.com/app/the-book-of-questions/id6799315120"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="btn-primary"
-            >
-              Download on the App Store
-            </a>
+            <div className="flex flex-wrap gap-4">
+              <a
+                href="https://apps.apple.com/app/the-book-of-questions/id6799315120"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="btn-primary"
+              >
+                Download on the App Store
+              </a>
+              <a
+                href="https://play.google.com/store/apps/details?id=com.miskwakimiwan.bookofquestions"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="btn-primary"
+              >
+                Get it on Google Play
+              </a>
+            </div>
             <p className="font-serif italic text-caption text-bone/60 mt-4">
-              Free to begin &middot; For iPhone and Apple Watch
+              Free to begin &middot; For iPhone, Apple Watch and Android
             </p>
           </div>
         </div>

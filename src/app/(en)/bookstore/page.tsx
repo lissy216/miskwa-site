@@ -113,7 +113,7 @@ const books: Book[] = [
       'Telling the truth about what happened. Drawing the line. Setting down the rope. Coming back to your own life. None of it needs them.',
     retailers: [],
     comingSoon: true,
-    release: 'Coming Soon · Winter Solstice · December 21, 2026',
+    release: 'Coming Soon',
   },
 ]
 

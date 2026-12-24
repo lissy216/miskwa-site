@@ -9,14 +9,14 @@ export const metadata: Metadata = {
   alternates: alternates('en', '/forgiveness-as-freedom'),
   title: 'Forgiveness as Freedom',
   description:
-    'A self process for release, boundary, and return. Forthcoming from Miskwa Kimiwan on the Winter Solstice, December 21, 2026.',
+    'A self process for release, boundary, and return. Forthcoming from Miskwa Kimiwan.',
   openGraph: {
     type: 'book',
     url: 'https://www.miskwakimiwan.com/forgiveness-as-freedom',
     siteName: 'Miskwa Kimiwan',
     title: 'Forgiveness as Freedom: A Self Process for Release, Boundary, and Return',
     description:
-      'A self process for release, boundary, and return. Forthcoming from Miskwa Kimiwan on the Winter Solstice, December 21, 2026.',
+      'A self process for release, boundary, and return. Forthcoming from Miskwa Kimiwan.',
     images: [
       {
         url: '/images/forgiveness-as-freedom-cover.jpg',
@@ -30,7 +30,7 @@ export const metadata: Metadata = {
     card: 'summary_large_image',
     title: 'Forgiveness as Freedom: A Self Process for Release, Boundary, and Return',
     description:
-      'A self process for release, boundary, and return. Forthcoming from Miskwa Kimiwan on the Winter Solstice, December 21, 2026.',
+      'A self process for release, boundary, and return. Forthcoming from Miskwa Kimiwan.',
     images: ['/images/forgiveness-as-freedom-cover.jpg'],
   },
 }
@@ -62,7 +62,7 @@ export default function ForgivenessAsFreedom() {
       <section className="mood-shadow py-section-sm md:py-section">
         <div className="section-container grid grid-cols-1 md:grid-cols-2 gap-12 lg:gap-20 items-center">
           <div className="order-2 md:order-1">
-            <p className="text-label mb-4">Coming Soon &middot; Winter Solstice &middot; <span className="whitespace-nowrap">December 21, 2026</span></p>
+            <p className="text-label mb-4">Coming Soon</p>
             {/* "Forgiveness" is one long unbreakable word, so it must fit the column at every
                 width. It needs about 7.7px per pixel of font size. Measured columns: 263px at
                 320, 318px at 375, 305px at 768 (where the two column split starts, so md steps

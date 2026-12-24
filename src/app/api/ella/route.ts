@@ -125,7 +125,7 @@ export async function POST(req: Request) {
         description:
           'Show the reader a small form to leave their email and be told when Forgiveness as Freedom is released.',
         inputSchema: z.object({}),
-        execute: async () => ({ book: 'Forgiveness as Freedom', release: '2026-12-21' }),
+        execute: async () => ({ book: 'Forgiveness as Freedom', release: 'to be announced' }),
       },
     },
   })

@@ -67,8 +67,8 @@ export const UI = {
     contact: 'Contact',
     wholesale: 'Wholesale for Retailers',
     toggleMenu: 'Toggle menu',
-    fafDate: 'December 21',
-    fafDateLong: 'December 21, 2026',
+    fafDate: 'Coming Soon',
+    fafDateLong: 'Coming Soon',
     navigate: 'Navigate',
     connect: 'Connect',
     footerBio:
@@ -96,8 +96,8 @@ export const UI = {
     contact: 'Contacto',
     wholesale: 'Venta al por mayor',
     toggleMenu: 'Abrir o cerrar el menú',
-    fafDate: '21 de diciembre',
-    fafDateLong: '21 de diciembre de 2026',
+    fafDate: 'Próximamente',
+    fafDateLong: 'Próximamente',
     navigate: 'Navegar',
     connect: 'Redes',
     footerBio:
@@ -125,8 +125,8 @@ export const UI = {
     contact: 'Contact',
     wholesale: 'Vente en gros',
     toggleMenu: 'Ouvrir ou fermer le menu',
-    fafDate: '21 décembre',
-    fafDateLong: '21 décembre 2026',
+    fafDate: 'À paraître',
+    fafDateLong: 'À paraître',
     navigate: 'Naviguer',
     connect: 'Réseaux',
     footerBio:
@@ -154,8 +154,8 @@ export const UI = {
     contact: 'Kontakt',
     wholesale: 'Großhandel',
     toggleMenu: 'Menü öffnen oder schließen',
-    fafDate: '21. Dezember',
-    fafDateLong: '21. Dezember 2026',
+    fafDate: 'Erscheint bald',
+    fafDateLong: 'Erscheint bald',
     navigate: 'Navigation',
     connect: 'Netzwerke',
     footerBio:

@@ -34,7 +34,7 @@ const COPY = {
     alertPolicy: 'privacy policy',
     alertSend: 'Tell me',
     alertSending: 'Sending',
-    alertDone: 'Thank you. One email will come to you when Forgiveness as Freedom is released on December 21.',
+    alertDone: 'Thank you. One email will come to you when Forgiveness as Freedom is released.',
     alertFail: 'That did not go through.',
   },
   es: {
@@ -62,7 +62,7 @@ const COPY = {
     alertPolicy: 'política de privacidad',
     alertSend: 'Avísame',
     alertSending: 'Enviando',
-    alertDone: 'Gracias. Recibirás un correo cuando salga Forgiveness as Freedom, el 21 de diciembre.',
+    alertDone: 'Gracias. Recibirás un correo cuando salga Forgiveness as Freedom.',
     alertFail: 'No se pudo enviar.',
   },
   fr: {
@@ -90,7 +90,7 @@ const COPY = {
     alertPolicy: 'politique de confidentialité',
     alertSend: 'Prévenez-moi',
     alertSending: 'Envoi',
-    alertDone: 'Merci. Vous recevrez un seul courriel à la parution de Forgiveness as Freedom, le 21 décembre.',
+    alertDone: 'Merci. Vous recevrez un seul courriel à la parution de Forgiveness as Freedom.',
     alertFail: 'L’envoi n’a pas abouti.',
   },
   de: {
@@ -118,7 +118,7 @@ const COPY = {
     alertPolicy: 'Datenschutzerklärung',
     alertSend: 'Benachrichtigen',
     alertSending: 'Wird gesendet',
-    alertDone: 'Danke. Sie erhalten eine einzige E-Mail, wenn Forgiveness as Freedom am 21. Dezember erscheint.',
+    alertDone: 'Danke. Sie erhalten eine einzige E-Mail, wenn Forgiveness as Freedom erscheint.',
     alertFail: 'Das hat nicht geklappt.',
   },
 }

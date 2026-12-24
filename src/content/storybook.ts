@@ -733,7 +733,7 @@ You can drink the water without owing me the well.
 
 ### VI. Forgiveness as Freedom
 
-*For the mending. Arriving December 21, 2026.*
+*For the mending. Arriving soon.*
 
 For anyone carrying what someone did to them, or what they did to someone else, and tired of the weight.
 

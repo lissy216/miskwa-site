@@ -8,7 +8,8 @@ import { useEffect, useState } from 'react'
 // the message with the subject "The Circles". ?subject=speaking arrives from The
 // One Who Fell First and sends it as "An Invitation to Speak". ?subject=wholesale
 // arrives from Wholesale with the order details ready to fill in, and
-// ?subject=permissions and ?subject=privacy arrive from the footer and Privacy.
+// ?subject=permissions, privacy, copyright, refunds and security arrive from the
+// footer and the policy pages.
 // The address itself is never shown on the site.
 
 const WHOLESALE_TEMPLATE = `I would like to inquire about wholesale ordering. Please quote me for the following.
@@ -47,6 +48,9 @@ export default function FindAFallenForm() {
     if (asked === 'speaking') setSubject('An Invitation to Speak')
     if (asked === 'permissions') setSubject('Permissions')
     if (asked === 'privacy') setSubject('Privacy')
+    if (asked === 'copyright') setSubject('Copyright')
+    if (asked === 'refunds') setSubject('Orders and Refunds')
+    if (asked === 'security') setSubject('Website Security')
     if (asked === 'wholesale') {
       setSubject('Wholesale Inquiry')
       setMessage(WHOLESALE_TEMPLATE)

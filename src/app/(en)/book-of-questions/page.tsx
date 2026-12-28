@@ -36,18 +36,18 @@ export const metadata: Metadata = {
 
 export default function BookOfQuestions() {
   const months = [
-    { number: 'One', title: 'Who Were You Before They Named You' },
-    { number: 'Two', title: 'What You Carry Without Knowing' },
-    { number: 'Three', title: 'The Body Remembers' },
-    { number: 'Four', title: 'What Grief Has Been Trying to Say' },
-    { number: 'Five', title: 'Where You Abandoned Yourself' },
-    { number: 'Six', title: 'The Faces of Your Power' },
-    { number: 'Seven', title: 'What Forgiveness Has Never Meant' },
-    { number: 'Eight', title: 'Belonging and Its Costs' },
-    { number: 'Nine', title: 'The Stories That Run You' },
-    { number: 'Ten', title: 'What You Would Do If No One Was Watching' },
-    { number: 'Eleven', title: 'The Lineage You Did Not Choose' },
-    { number: 'Twelve', title: 'The Return' },
+    { number: 'One', title: 'Awakening and Self-Knowledge' },
+    { number: 'Two', title: 'Purpose and Destiny' },
+    { number: 'Three', title: 'Love and Relationship' },
+    { number: 'Four', title: 'Creativity and Expression' },
+    { number: 'Five', title: 'Truth and Integrity' },
+    { number: 'Six', title: 'Mortality and Impermanence' },
+    { number: 'Seven', title: 'Nature and Belonging' },
+    { number: 'Eight', title: 'Compassion and Service' },
+    { number: 'Nine', title: 'Suffering and Transformation' },
+    { number: 'Ten', title: 'Wisdom and Silence' },
+    { number: 'Eleven', title: 'Forgiveness and Freedom' },
+    { number: 'Twelve', title: 'Gratitude and Renewal' },
   ]
 
   return (
@@ -105,6 +105,14 @@ export default function BookOfQuestions() {
                 className="btn-light inline-flex items-center gap-3 w-fit"
               >
                 Kindle Edition, on Amazon
+              </a>
+              <a
+                href="https://www.amazon.ca/dp/1777747821"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="btn-light inline-flex items-center gap-3 w-fit"
+              >
+                Paperback, on Amazon
               </a>
               <a
                 href="https://www.indigo.ca/products/the-book-of-questions-the-socratic-year-of-the-soul-1?variant=46804502675666"
@@ -248,7 +256,7 @@ export default function BookOfQuestions() {
               A year is not a long time. Unless you spend it honestly.
             </p>
             <p>
-              Each month carries its own theme. Its own territory. The twelve months are not arranged to follow the calendar but to follow the soul, moving through inquiry, identity, grief, belonging, power, forgiveness, and return.
+              Each month carries its own theme. Its own territory. The twelve months are not arranged to follow the calendar but to follow the soul, moving through awakening, purpose, love, truth, mortality, belonging, forgiveness, and gratitude.
             </p>
             <p>
               Each day, one question. Sometimes it will feel simple. You will write a few words and set it down. On another day, that same style of question will open something you have carried for twenty years and did not know still had weight.
@@ -340,6 +348,14 @@ export default function BookOfQuestions() {
               className="btn-primary"
             >
               Kindle Edition, on Amazon
+            </a>
+            <a
+              href="https://www.amazon.ca/dp/1777747821"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="btn-primary border-bone/30 hover:border-bone hover:bg-bone hover:text-night"
+            >
+              Paperback, on Amazon
             </a>
             <a
               href="https://www.indigo.ca/products/the-book-of-questions-the-socratic-year-of-the-soul-1?variant=46804502675666"

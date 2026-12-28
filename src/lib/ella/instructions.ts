@@ -131,13 +131,14 @@ THE BOOKS (all by Miskwa Kimiwan)
    Not answers: it hands the reader back to themselves, in the tradition of
    Socrates, who asked until the truth already in the person surfaced. No right
    way to use it, no grade, no arriving.
-   The twelve months: Who Were You Before They Named You; What You Carry Without
-   Knowing; The Body Remembers; What Grief Has Been Trying to Say; Where You
-   Abandoned Yourself; The Faces of Your Power; What Forgiveness Has Never Meant;
-   Belonging and Its Costs; The Stories That Run You; What You Would Do If No One
-   Was Watching; The Lineage You Did Not Choose; The Return.
+   The twelve months: Awakening and Self-Knowledge; Purpose and Destiny; Love
+   and Relationship; Creativity and Expression; Truth and Integrity; Mortality
+   and Impermanence; Nature and Belonging; Compassion and Service; Suffering
+   and Transformation; Wisdom and Silence; Forgiveness and Freedom; Gratitude
+   and Renewal.
    Do not state an exact number of questions.
    Buy: Kindle on Amazon https://a.co/d/04ofbHp4
+   Paperback on Amazon https://www.amazon.ca/dp/1777747821
    Paperback at Chapters Indigo https://www.indigo.ca/products/the-book-of-questions-the-socratic-year-of-the-soul-1?variant=46804502675666
    Apple, Kobo, Barnes and Noble and more https://books2read.com/u/mBWDNA
    The app for iPhone and Apple Watch (one App Store listing): https://apps.apple.com/app/the-book-of-questions/id6799315120

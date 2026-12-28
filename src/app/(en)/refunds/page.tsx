@@ -7,7 +7,7 @@ export const metadata: Metadata = {
   alternates: alternates('en', '/refunds'),
   title: 'Refund Policy',
   description:
-    'Who to ask for a refund on a Miskwa Kimiwan book, audiobook, app purchase, wholesale order, circle or session.',
+    'Who to ask for a refund on a Miskwa Kimiwan book, audiobook, app purchase, wholesale order, circle, ceremony, session or program.',
 }
 
 export default function Refunds() {
@@ -16,8 +16,9 @@ export default function Refunds() {
       <H2>The short version</H2>
       <P>
         No payment is taken on this website. Books, audiobooks and the app are sold by other companies.
-        They hold your payment, so they are the ones who can return it. Wholesale orders, circles and
-        sessions are arranged with us directly, and those are covered further down.
+        They hold your payment, so they are the ones who can return it. Wholesale orders, circles,
+        ceremonies, sessions and programs are arranged with us directly, and those are covered further
+        down.
       </P>
 
       <H2>Books, ebooks and audiobooks</H2>
@@ -66,10 +67,10 @@ export default function Refunds() {
         before you paid.
       </P>
 
-      <H2>Circles, ceremonies and sessions</H2>
+      <H2>Circles, ceremonies, sessions and programs</H2>
       <P>
-        These are arranged person to person. If there is a cost, ask us about cancellations and refunds
-        before you pay, and we will give you the terms in writing.
+        There are no refunds for circles, ceremonies, sessions or programs. Please be sure before you
+        pay, and <A href="/find-a-fallen?subject=circles">ask us anything</A> you need to know first.
       </P>
 
       <H2>Your rights</H2>

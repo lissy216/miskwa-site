@@ -1,6 +1,7 @@
 import Link from 'next/link'
 import type { Locale } from '@/lib/i18n'
 import { NEWSLETTER_URL } from '@/components/NewsletterSignup'
+import { POLICIES } from '@/components/PolicyPage'
 
 // The same footer closes every page: the closing words, the copyright, and
 // the quiet doors back into the story.
@@ -27,12 +28,23 @@ export default function Footer({ locale = 'en' }: { locale?: Locale }) {
         <div className="mt-2 flex flex-wrap justify-center gap-x-6 gap-y-1">
           <Link href="/bookstore" className={linkClass}>Bookstore</Link>
           <Link href="/wholesale" className={linkClass}>Wholesale</Link>
-          <Link href="/privacy" className={linkClass}>Privacy</Link>
           <a href="https://www.facebook.com/MiskwaKimiwan" target="_blank" rel="noopener noreferrer" className={linkClass}>Facebook</a>
           <a href="https://www.instagram.com/miskwakimiwan" target="_blank" rel="noopener noreferrer" className={linkClass}>Instagram</a>
         </div>
 
-        <p className="mt-12 mx-auto max-w-[62ch] font-body text-caption text-bone/70 leading-relaxed">
+        <nav aria-label="Policies" className="mt-8 flex flex-wrap justify-center gap-x-6 gap-y-1">
+          {POLICIES.map((p) => (
+            <Link
+              key={p.path}
+              href={p.path}
+              className="inline-block py-2 font-body text-caption text-bone/70 underline decoration-bone/30 underline-offset-4 hover:text-bone transition-colors"
+            >
+              {p.label}
+            </Link>
+          ))}
+        </nav>
+
+        <p className="mt-8 mx-auto max-w-[62ch] font-body text-caption text-bone/70 leading-relaxed">
           &copy; 2026 Miskwa Kimiwan. All rights reserved. No part of this site may be reproduced, shared or sold in
           any form without written permission from the author, except for educational or spiritual studies that
           honour the spirit of the work. For permissions, write through{' '}

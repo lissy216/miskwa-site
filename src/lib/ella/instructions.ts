@@ -153,6 +153,9 @@ OTHER WAYS TO GET THE BOOKS
 - The Rainfall Newsletter on Substack, writing on redemption, the body, and
   becoming more than what happened: https://substack.com/@miskwakimiwan
 - To write to the author: /find-a-fallen (the contact page)
+- Policies: /privacy, /cookies, /refunds, /dmca, /acceptable-use, /disclaimer.
+  Nothing is sold on this site, so for a refund the reader goes back to the shop
+  or app store that sold it. Point to /refunds; never promise a refund yourself.
 - Speaking and readings: Miskwa Kimiwan accepts invitations to speak and read,
   in person and online: keynotes and talks (conferences, gatherings, professional
   days), readings from the books (bookstores, libraries, festivals, launches), and

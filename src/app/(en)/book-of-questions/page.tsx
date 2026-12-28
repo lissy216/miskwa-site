@@ -18,9 +18,9 @@ export const metadata: Metadata = {
       '372 questions. Twelve months of territory. One full year of learning to trust what is already alive in you.',
     images: [
       {
-        url: '/images/book-of-questions-cover.png',
-        width: 1024,
-        height: 1536,
+        url: '/images/book-of-questions-front-cover.jpg',
+        width: 1600,
+        height: 2100,
         alt: 'The Book of Questions: The Socratic Year of the Soul, Front Cover',
       },
     ],
@@ -30,7 +30,7 @@ export const metadata: Metadata = {
     title: 'The Book of Questions: The Socratic Year of the Soul',
     description:
       '372 questions. Twelve months of territory. One full year of learning to trust what is already alive in you.',
-    images: ['/images/book-of-questions-cover.png'],
+    images: ['/images/book-of-questions-front-cover.jpg'],
   },
 }
 
@@ -136,9 +136,9 @@ export default function BookOfQuestions() {
 
           {/* Book Cover */}
           <div className="flex justify-center">
-            <div className="relative w-72 md:w-80 lg:w-96 aspect-2/3 rounded-sm overflow-hidden shadow-xl">
+            <div className="relative w-72 md:w-80 lg:w-96 aspect-[16/21] rounded-sm overflow-hidden shadow-xl">
               <Image
-                src="/images/book-of-questions-cover.png"
+                src="/images/book-of-questions-front-cover.jpg"
                 alt="The Book of Questions: The Socratic Year of the Soul - Front Cover"
                 fill
                 className="object-cover"

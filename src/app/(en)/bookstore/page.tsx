@@ -63,7 +63,7 @@ const books: Book[] = [
     slug: '/book-of-questions',
     title: 'The Book of Questions',
     subtitle: 'The Socratic Year of the Soul',
-    cover: '/images/book-of-questions-cover.png',
+    cover: '/images/book-of-questions-front-cover.jpg',
     chapter: 'For the Dark',
     blurb:
       'In the dark, answers rarely help. 372 questions, one a day for a year, across twelve months of soul territory. Most books hand you answers. This one hands you back to yourself.',

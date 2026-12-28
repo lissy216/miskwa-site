@@ -44,7 +44,7 @@ const books: Book[] = [
     slug: '/book-of-questions',
     title: 'The Book of Questions',
     subtitle: 'The Socratic Year of the Soul',
-    cover: '/images/book-of-questions-cover.png',
+    cover: '/images/book-of-questions-front-cover.jpg',
   },
 ]
 

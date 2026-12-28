@@ -11,7 +11,7 @@ Place the following images in this folder (public/images/). The filenames must m
    Source: Use the dark cover art from Red Rain (the shadowy figures/ember artwork)
    Note: This is used at low opacity as a background texture on the shadow side of the split hero
 
-3. **book-of-questions-cover.png** - Book of Questions front cover
+3. **book-of-questions-front-cover.jpg** - Book of Questions front cover
    Source: Use your existing Book of Questions cover (the mandala/sun/river design)
 
 4. **book-of-questions-bg.jpg** - Book of Questions artwork for hero background

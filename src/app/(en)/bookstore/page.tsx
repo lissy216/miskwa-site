@@ -69,6 +69,7 @@ const books: Book[] = [
       'In the dark, answers rarely help. 372 questions, one a day for a year, across twelve months of soul territory. Most books hand you answers. This one hands you back to yourself.',
     retailers: [
       { label: 'Amazon, Kindle edition', href: 'https://a.co/d/04ofbHp4', primary: true },
+      { label: 'Amazon, paperback', href: 'https://www.amazon.ca/dp/1777747821' },
       {
         label: 'Chapters Indigo, paperback',
         href: 'https://www.indigo.ca/products/the-book-of-questions-the-socratic-year-of-the-soul-1?variant=46804502675666',

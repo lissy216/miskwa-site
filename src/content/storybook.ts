@@ -65,7 +65,7 @@ You are a person who fell. So am I.
 
 ### V. The Red Rain
 
-Miskwa Kimiwan means Red Rain.
+Miskwa Kimiwan / Red Rain
 
 Rain that has been through something. Tears with blood in them, running down a face that no one wiped. Rain for the children and the languages and the ways of life that were taken. Rain for every part of a person that someone decided to throw away.
 
@@ -563,11 +563,11 @@ We honour where this lineage came from, and we speak for no tradition but our ow
 const theName: StoryPage = {
   slug: '/the-name',
   title: 'The Name',
-  description: 'Miskwa Kimiwan means Red Rain. What the rain carries, who gave the name, and why every part is honoured.',
+  description: 'Miskwa Kimiwan / Red Rain. What the rain carries, who gave the name, and why every part is honoured.',
   body: `
 ### I.
 
-Miskwa Kimiwan means Red Rain.
+Miskwa Kimiwan / Red Rain
 
 It was not given to me at a traditional naming ceremony. It was given by someone who saw my pain and did not look away from it. In *Red Rain*, I call her Vicky.
 

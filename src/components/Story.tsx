@@ -122,13 +122,15 @@ const THEMES: Record<string, string> = {
 
 // The home page passes its own `opening`, which already speaks the first
 // `skip` parts, and `beforeLast`, which is set just ahead of the final part.
+// With an opening the parts carry no numerals, since the first ones are not
+// shown as parts, and the page takes the opening's look (.story-home).
 type Props = { page: StoryPage; opening?: React.ReactNode; skip?: number; beforeLast?: React.ReactNode }
 
 export default function Story({ page, opening, skip = 0, beforeLast }: Props) {
   const parts = parse(page.body).slice(skip)
   const theme = THEMES[page.slug] ?? 'hearth'
   return (
-    <article data-story={theme} className="story relative isolate bg-night text-bone">
+    <article data-story={theme} className={`story relative isolate bg-night text-bone${opening ? ' story-home' : ''}`}>
       {opening ?? (
       <>
       <RedRain />
@@ -151,9 +153,9 @@ export default function Story({ page, opening, skip = 0, beforeLast }: Props) {
           }`}
         >
           <div className="section-narrow w-full">
-            {(part.numeral || part.title) && (
+            {((part.numeral && !opening) || part.title) && (
               <div className="mb-8 text-center">
-                {part.numeral && (
+                {part.numeral && !opening && (
                   <p className="story-numeral font-display tracking-[0.06em]">{part.numeral}</p>
                 )}
                 {part.title && (

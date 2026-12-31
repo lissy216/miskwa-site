@@ -719,3 +719,25 @@ body:has(.app-strip) #main { padding-top: calc(5.5rem + 2.25rem); }
   .land-scene { --head: 7.25rem; }
   .home-books ul { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 2rem; }
 }
+
+/* After the opening, the rest of the home story keeps its look: the same dark
+   shore, the same type, and a low warm light instead of the crimson sky. */
+.story.story-home {
+  --sky:
+    radial-gradient(120% 60% at 50% 108%, rgba(190, 108, 52, 0.3), transparent 70%),
+    linear-gradient(180deg, #0b0807 35%, #1a0f0b);
+  --alt: transparent;
+  --text: #fffaf0;
+}
+.story-home .story-part { padding-block: clamp(4rem, 11vh, 7rem); }
+.story-home .section-narrow { max-width: 37rem; }
+.story-home .story-title {
+  font-style: normal;
+  font-size: clamp(1.9rem, 4.6vw, 3rem);
+  line-height: 1.3;
+  color: #fffaf0;
+  margin: 0;
+  text-wrap: balance;
+}
+.story-home .story-p,
+.story-home .story-note { font-size: 1.375rem; line-height: 1.65; }

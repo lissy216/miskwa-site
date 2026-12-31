@@ -4,6 +4,7 @@ import Link from 'next/link'
 import MoreBooks from '@/components/MoreBooks'
 import NewsletterSignup from '@/components/NewsletterSignup'
 import { alternates } from '@/lib/i18n'
+import { SHARE } from '@/lib/share'
 
 export const metadata: Metadata = {
   alternates: alternates('en', '/the-re-membering'),
@@ -17,21 +18,14 @@ export const metadata: Metadata = {
     title: 'The Re-Membering: Six Turns Back to the Part of You That Never Forgot',
     description:
       'You have not been broken. You have been living. Six turns back to the part of you that never forgot. A new book by Miskwa Kimiwan.',
-    images: [
-      {
-        url: '/images/the-re-membering-cover.jpg',
-        width: 1600,
-        height: 2560,
-        alt: 'The Re-Membering, Front Cover',
-      },
-    ],
+    images: [SHARE.theReMembering],
   },
   twitter: {
     card: 'summary_large_image',
     title: 'The Re-Membering: Six Turns Back to the Part of You That Never Forgot',
     description:
       'You have not been broken. You have been living. A new book by Miskwa Kimiwan.',
-    images: ['/images/the-re-membering-cover.jpg'],
+    images: [SHARE.theReMembering],
   },
 }
 

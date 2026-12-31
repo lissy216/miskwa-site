@@ -3,6 +3,7 @@ import Image from 'next/image'
 import MoreBooks from '@/components/MoreBooks'
 import NewsletterSignup from '@/components/NewsletterSignup'
 import { alternates } from '@/lib/i18n'
+import { SHARE } from '@/lib/share'
 
 export const metadata: Metadata = {
   alternates: alternates('en', '/the-signal'),
@@ -16,21 +17,14 @@ export const metadata: Metadata = {
     title: 'The Signal: Why Life and People Keep Happening to You',
     description:
       'You are broadcasting something right now, and it has been quietly assembling your life around you. A book by Miskwa Kimiwan.',
-    images: [
-      {
-        url: '/images/the-signal-cover.jpg',
-        width: 1600,
-        height: 2560,
-        alt: 'The Signal, Front Cover',
-      },
-    ],
+    images: [SHARE.theSignal],
   },
   twitter: {
     card: 'summary_large_image',
     title: 'The Signal: Why Life and People Keep Happening to You',
     description:
       'A book by Miskwa Kimiwan on the frequency the body carries, and the life it assembles.',
-    images: ['/images/the-signal-cover.jpg'],
+    images: [SHARE.theSignal],
   },
 }
 

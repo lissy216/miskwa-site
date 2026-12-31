@@ -18,7 +18,7 @@ export function HomeOpening() {
   return (
     <LandScene>
       <header className="land-first">
-        <p className="font-serif italic">Miskwa Kimiwan means Red Rain.</p>
+        <p className="font-serif italic">Miskwa Kimiwan / Red Rain</p>
         <h1 className="story-h1 font-display uppercase">You Fell</h1>
         <p className="land-say font-body">Books that walk through darkness with dignity.</p>
         <p className="land-doors">

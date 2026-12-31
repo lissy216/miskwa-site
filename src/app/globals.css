@@ -635,3 +635,87 @@ body:has(.app-strip) #main { padding-top: calc(5.5rem + 2.25rem); }
   pointer-events: none;
 }
 .story[data-story='dawn'] .story-kicker { text-shadow: 0 1px 10px rgba(60, 25, 5, 0.8); letter-spacing: 0.5em; }
+
+/* ============================================
+   HOME OPENING
+   One land, held behind the words while its light moves from night to dawn
+   (--dawn, set by lib/startLand.ts). See components/LandScene.tsx.
+   ============================================ */
+.land-scene {
+  --dawn: 0;
+  --head: 7.75rem; /* the app strip and header the picture runs behind */
+  position: relative;
+  margin-top: calc(-1 * var(--head));
+}
+.land { position: sticky; top: 0; height: 100vh; height: 100lvh; overflow: hidden; background: #0b0807; }
+.land img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 100%; }
+.land .land-dawn { opacity: calc(var(--dawn) * 0.92); }
+.land-words { position: relative; overflow-x: clip; z-index: 10; margin-top: -100vh; margin-top: -100lvh; }
+/* The near bank melts into the page that follows. */
+.land-scene::after {
+  content: '';
+  position: absolute;
+  inset: auto 0 -45vh;
+  height: 90vh;
+  background: linear-gradient(transparent, #0b0807 48%, #0b0807 54%, transparent);
+  pointer-events: none;
+}
+.land-first {
+  min-height: 100svh;
+  padding: calc(var(--head) + 7svh) 1.5rem 34svh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  color: #f4ece0;
+}
+.land-first > p:first-child { font-size: clamp(1.05rem, 4.8vw, 1.25rem); }
+.story .land-first .story-h1 { font-size: clamp(3.2rem, 9.5vw, 7.5rem); line-height: 1.05; letter-spacing: 0.05em; margin: 1rem 0 1.25rem; }
+.land-say { font-size: 1.375rem; line-height: 1.5; max-width: 26rem; text-wrap: balance; }
+.land-doors { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 0.75rem 2rem; margin-top: 2.25rem; }
+.land-doors a { display: inline-flex; align-items: center; min-height: 3rem; font-size: 0.875rem; letter-spacing: 0.16em; transition: background-color 200ms, color 200ms; }
+.land-begin { padding: 0 1.75rem; background: var(--color-glow); color: var(--color-night); font-weight: 600; }
+.land-begin:hover { background: #f3d58a; }
+.land-books { color: #f3d58a; text-decoration: underline; text-underline-offset: 0.4em; text-decoration-thickness: 1px; }
+.land-books:hover { color: #ffffff; }
+
+.land-line { min-height: 95svh; display: grid; place-items: center; padding: var(--head) 1.5rem 4rem; }
+.land-pool { position: relative; isolation: isolate; max-width: 46rem; text-align: center; color: #fffaf0; }
+.land-pool::before {
+  content: '';
+  position: absolute;
+  z-index: -1;
+  inset: -7rem -9rem;
+  background: radial-gradient(closest-side, rgba(16, 7, 6, 0.8) 45%, rgba(16, 7, 6, 0));
+}
+.land-big { font-size: clamp(1.9rem, 4.6vw, 3.4rem); line-height: 1.3; text-wrap: balance; }
+.land-after { font-size: 1.375rem; margin-top: 1.25rem; }
+.land-read { max-width: 34rem; margin-inline: auto; text-align: left; font-size: 1.375rem; line-height: 1.65; }
+.land-read p + p { margin-top: 1.5rem; }
+.rain-toggle {
+  position: fixed;
+  z-index: 20;
+  bottom: 1rem;
+  left: 1rem;
+  min-height: 2.75rem;
+  padding: 0 0.9rem;
+  font-size: 1rem;
+  color: #f4ece0;
+  background: rgba(10, 7, 6, 0.72);
+  border: 1px solid rgba(244, 236, 224, 0.28);
+}
+.rain-toggle:hover { border-color: #f3d58a; color: #f3d58a; }
+@media (prefers-reduced-motion: reduce) { .rain-toggle { display: none; } }
+
+.home-books { max-width: 72rem; margin-inline: auto; padding: 5rem 1.5rem; text-align: center; scroll-margin-top: 5rem; }
+.home-books-say { font-size: 1.3125rem; margin: 0.75rem auto 3rem; max-width: 32rem; text-wrap: balance; }
+.home-books ul { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 2.5rem 1.25rem; }
+.home-books a { display: block; }
+.home-books img { width: 100%; aspect-ratio: 5 / 8; object-fit: contain; object-position: 50% 100%; margin-bottom: 1rem; filter: drop-shadow(0 14px 22px rgba(0, 0, 0, 0.6)); }
+.home-books span { display: block; font-size: 1.1875rem; line-height: 1.35; }
+.home-books em { display: block; font-size: 1.125rem; color: var(--accent); margin-top: 0.25rem; }
+.home-books a:hover span { color: var(--accent); }
+@media (min-width: 768px) {
+  .land-scene { --head: 7.25rem; }
+  .home-books ul { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 2rem; }
+}

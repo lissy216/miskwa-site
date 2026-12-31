@@ -1,3 +1,4 @@
+import { Fragment } from 'react'
 import Link from 'next/link'
 import type { StoryPage } from '@/content/storybook'
 import FindAFallenForm from '@/components/FindAFallenForm'
@@ -119,11 +120,17 @@ const THEMES: Record<string, string> = {
   '/the-first-reading': 'illuminated',
 }
 
-export default function Story({ page }: { page: StoryPage }) {
-  const parts = parse(page.body)
+// The home page passes its own `opening`, which already speaks the first
+// `skip` parts, and `beforeLast`, which is set just ahead of the final part.
+type Props = { page: StoryPage; opening?: React.ReactNode; skip?: number; beforeLast?: React.ReactNode }
+
+export default function Story({ page, opening, skip = 0, beforeLast }: Props) {
+  const parts = parse(page.body).slice(skip)
   const theme = THEMES[page.slug] ?? 'hearth'
   return (
     <article data-story={theme} className="story relative isolate bg-night text-bone">
+      {opening ?? (
+      <>
       <RedRain />
       <header className="story-head story-screen relative z-10 flex flex-col items-center justify-center text-center px-6 pt-14 pb-10 md:pt-20 md:pb-14 border-b border-ash/30">
         {page.kicker && (
@@ -132,10 +139,13 @@ export default function Story({ page }: { page: StoryPage }) {
         <h1 className="story-h1 font-display text-display-sm md:text-display uppercase">{page.title}</h1>
         <div className="story-rule mt-8" aria-hidden />
       </header>
+      </>
+      )}
 
       {parts.map((part, idx) => (
+        <Fragment key={idx}>
+        {idx === parts.length - 1 && beforeLast}
         <section
-          key={idx}
           className={`story-part story-screen relative z-10 flex items-center ${idx === 0 ? 'pt-10 md:pt-14' : 'pt-16 md:pt-24'} pb-16 md:pb-24 ${
             idx % 2 === 1 ? 'story-alt' : ''
           }`}
@@ -175,6 +185,7 @@ export default function Story({ page }: { page: StoryPage }) {
             </div>
           </div>
         </section>
+        </Fragment>
       ))}
     </article>
   )

@@ -4,6 +4,7 @@ import Image from 'next/image'
 import MoreBooks from '@/components/MoreBooks'
 import NewsletterSignup from '@/components/NewsletterSignup'
 import { alternates } from '@/lib/i18n'
+import { SHARE } from '@/lib/share'
 
 export const metadata: Metadata = {
   alternates: alternates('en', '/book-of-questions'),
@@ -16,21 +17,14 @@ export const metadata: Metadata = {
     title: 'The Book of Questions: The Socratic Year of the Soul',
     description:
       '372 questions. Twelve months of territory. One full year of learning to trust what is already alive in you.',
-    images: [
-      {
-        url: '/images/book-of-questions-front-cover.jpg',
-        width: 1600,
-        height: 2100,
-        alt: 'The Book of Questions: The Socratic Year of the Soul, Front Cover',
-      },
-    ],
+    images: [SHARE.bookOfQuestions],
   },
   twitter: {
     card: 'summary_large_image',
     title: 'The Book of Questions: The Socratic Year of the Soul',
     description:
       '372 questions. Twelve months of territory. One full year of learning to trust what is already alive in you.',
-    images: ['/images/book-of-questions-front-cover.jpg'],
+    images: [SHARE.bookOfQuestions],
   },
 }
 

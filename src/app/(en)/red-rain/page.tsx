@@ -3,6 +3,7 @@ import Image from 'next/image'
 import MoreBooks from '@/components/MoreBooks'
 import NewsletterSignup from '@/components/NewsletterSignup'
 import { alternates } from '@/lib/i18n'
+import { SHARE } from '@/lib/share'
 
 export const metadata: Metadata = {
   alternates: alternates('en', '/red-rain'),
@@ -15,21 +16,14 @@ export const metadata: Metadata = {
     title: 'Red Rain: A Soul Shattered',
     description:
       'Not a tale of easy redemption. A field guide for walking through darkness with dignity.',
-    images: [
-      {
-        url: '/images/red-rain-front.jpg',
-        width: 683,
-        height: 1024,
-        alt: 'Red Rain: A Soul Shattered, Front Cover',
-      },
-    ],
+    images: [SHARE.redRain],
   },
   twitter: {
     card: 'summary_large_image',
     title: 'Red Rain: A Soul Shattered',
     description:
       'Not a tale of easy redemption. A field guide for walking through darkness with dignity.',
-    images: ['/images/red-rain-front.jpg'],
+    images: [SHARE.redRain],
   },
 }
 

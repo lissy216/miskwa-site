@@ -4,6 +4,7 @@ import Link from 'next/link'
 import { Fragment } from 'react'
 import NewsletterSignup from '@/components/NewsletterSignup'
 import { alternates } from '@/lib/i18n'
+import { SHARE } from '@/lib/share'
 
 export const metadata: Metadata = {
   alternates: alternates('en', '/bookstore'),
@@ -16,6 +17,7 @@ export const metadata: Metadata = {
     title: 'Bookstore | Miskwa Kimiwan',
     description:
       'Every book by Miskwa Kimiwan and where to buy it.',
+    images: [SHARE.site],
   },
 }
 
